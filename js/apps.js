@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:9d49075397fa)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:3c7748402ef0)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -178,6 +178,71 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
+    "id": "chords",
+    "name": "Maprisma Chords",
+    "version": "v1.4.1",
+    "repoSlug": "maprisma/chords",
+    "tagline": "Turn any song or YouTube link into playable chords, tabs, notation & multi-instrument practice lanes",
+    "tagline_de": "Mach aus jedem Song oder YouTube-Link spielbare Akkorde, Tabs, Noten & Mehrspur-Übungslanes",
+    "description": "Drop an audio file, paste a YouTube link, or record desktop audio directly — Maprisma Chords analyses harmony, tempo, key, solos, bass, and drums with its own pure-Rust engine and bundled neural instrument tagger (zero ffmpeg or yt-dlp required). Practise along on drag-and-drop scrollable multi-instrument lanes with Guitar, Piano, and 4-string Bass chord diagrams, per-instrument musical notation, per-channel audio muting, slow-down without pitch shift, A–B loops, PDF/ChordPro export, and Ask AI coaching.",
+    "description_de": "Ziehe eine Audiodatei hinein, füge einen YouTube-Link ein oder nimm den Desktop-Ton direkt auf — Maprisma Chords erkennt Akkorde, Tempo, Tonart, Solos, Bass und Schlagzeug komplett lokal mit seiner eigenen Pure-Rust-Engine samt neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp). Übe auf sortierbaren Mehrspur-Zeitachsen mit Gitarren-, Klavier- und 4-Saiter-Bass-Akkorddiagrammen, Notenschrift pro Instrument, einzeln stummschaltbaren Audiokanälen, Temporeduktion ohne Tonhöhenänderung, A–B-Schleifen, PDF-/ChordPro-Export und Ask-AI-Unterstützung.",
+    "category": "desktop",
+    "categoryLabel": "Desktop Apps",
+    "categoryLabel_de": "Desktop-Apps",
+    "featured": true,
+    "tech": "Flutter · Rust · ONNX",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Linux"
+    ],
+    "icon": "assets/icons/chords.svg",
+    "github": "https://github.com/maprisma/chords",
+    "releases": "https://github.com/maprisma/chords/releases",
+    "installCmd": "# Clone & install locally (builds the pure-Rust audio/MIR engine, Flutter desktop app, and tray icon):\ngit clone https://github.com/maprisma/chords.git maprisma-chords\ncd maprisma-chords\n./tools/install-local",
+    "highlights": [
+      "New in 1.4: filter and group the library by artist, style, and your own categories; export printable notes PDFs per instrument",
+      "Pure-Rust audio & MIR engine with bundled neural instrument tagger (no ffmpeg or yt-dlp)",
+      "Switchable Guitar, Piano & 4-string Bass chord previews across Practice and Sheet",
+      "Multi-instrument lanes (Guitar, Keys, Saxophone, Trumpet, Flute, Violin, Bass, Drums) with per-channel mute",
+      "Standard musical notation (treble 8vb, concert treble & bass F-clef) filterable per instrument",
+      "Live (0 s) / 2 s / 4 s / 8 s / 16 s zoom, 50/75/100 % pitch-preserved speed, A–B loops & PDF/ChordPro export",
+      "Available in 8 languages (EN, DE, ES, FR, IT, NL, PL, PT) with native desktop theming"
+    ],
+    "highlights_de": [
+      "Neu in 1.4: Bibliothek nach Interpret, Stil und eigenen Kategorien filtern und gruppieren; druckbare Noten-PDFs pro Instrument exportieren",
+      "Pure-Rust-Audio- & MIR-Engine mit gebündeltem neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp)",
+      "Umschaltbare Gitarren-, Klavier- & 4-Saiter-Bass-Akkordvorschau in Üben und Songblatt",
+      "Mehrspur-Zeitachsen (Gitarre, Tasten, Saxophon, Trompete, Flöte, Violine, Bass, Schlagzeug) mit Kanal-Stummschaltung",
+      "Notenschrift (Gitarren-, Konzert-Violinschlüssel & Bassschlüssel) direkt pro Instrument filterbar",
+      "Live (0 s) / 2 s / 4 s / 8 s / 16 s Zoom, 50/75/100 % Tempo ohne Tonhöhenänderung, A–B-Schleife & PDF-/ChordPro-Export",
+      "In 8 Sprachen verfügbar (DE, EN, ES, FR, IT, NL, PL, PT) mit nativem Desktop-Theme"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/chords-timeline.webp",
+        "caption": "Multi-instrument Practice Timeline with Piano chord diagrams, Saxophone & Keys lanes, Notation, and per-channel audio mute",
+        "caption_de": "Mehrspur-Übungszeitachse mit Klavier-Akkorddiagrammen, Saxophon- & Tasten-Spuren, Noten und Kanal-Stummschaltung"
+      },
+      {
+        "src": "assets/screenshots/chords-bass-mode.webp",
+        "caption": "4-string Bass chord preview, Guitar & Bass tab lanes, and Bass F-clef notation with inline instrument filter",
+        "caption_de": "4-Saiter-Bass-Akkordvorschau, Gitarren- & Bass-Tabs sowie Notenschrift im Bassschlüssel mit Direktfilter"
+      },
+      {
+        "src": "assets/screenshots/chords-sheet.webp",
+        "caption": "Interactive Chord Sheet with Guitar/Piano/Bass diagrams, Capo/Transpose/Easy controls, and finger-by-finger chord preview",
+        "caption_de": "Interaktives Songblatt mit Gitarren-/Klavier-/Bass-Diagrammen, Kapo/Transponieren/Einfach und Griffvorschau"
+      },
+      {
+        "src": "assets/screenshots/chords-library.webp",
+        "caption": "Private local song library with YouTube link paste, audio file drop, live desktop Listen capture, and Ask AI",
+        "caption_de": "Private lokale Song-Bibliothek mit YouTube-Import, Audio-Drop, Desktop-Aufnahme und Ask AI"
+      }
+    ]
+  },
+  {
     "id": "wlan-monitor",
     "name": "Maprisma WLAN Monitor",
     "version": "v0.2.0",
@@ -313,13 +378,13 @@ window.MAPRISMA_APPS = [
   },
   {
     "id": "hue-lights",
-    "name": "Maprisma Lights",
-    "version": "v0.5.0",
+    "name": "Maprisma Hue Lights",
+    "version": "v0.2.0",
     "repoSlug": "maprisma/hue-lights",
-    "tagline": "Multi-brand local smart lighting, Floorplan Studio v2, schedules, wired rules & Audio Light Synth",
-    "tagline_de": "Markenübergreifende lokale Lichtsteuerung, Grundriss-Studio v2, Zeitpläne, Regeln & Audio-Licht-Synth",
-    "description": "Control Philips Hue Bridges alongside local Home Assistant, WLED, WiZ, LIFX, Govee LAN, Nanoleaf, Shelly, and IKEA DIRIGERA lights in one local-first studio — 100% free and open source on Linux and macOS. Design multi-floor 2D Floorplan Studio layouts with polygon rooms, 12 lamp icons, lighting planner, typed dependency wires, 1-click Bridge sync, schedules, visual rules, Audio-Reactive Light Synthesizer, and 8 languages.",
-    "description_de": "Steuere Philips Hue Bridges zusammen mit lokalem Home Assistant, WLED, WiZ, LIFX, Govee LAN, Nanoleaf, Shelly und IKEA DIRIGERA in einem lokalen Studio — 100 % kostenlos und Open Source für Linux und macOS. Gestalte mehrstöckige 2D-Grundrisse mit Polygon-Räumen, 12 Lampen-Icons, Lichtplaner, Abhängigkeits-Leitungen, 1-Klick-Bridge-Sync, Zeitplänen, visuellen Regeln, Echtzeit-Audio-Licht-Synthesizer und 8 Sprachen.",
+    "tagline": "Local-only Philips Hue rooms, zones, dimmers & scenes in panel & menu bar",
+    "tagline_de": "Philips Hue Räume, Zonen, Dimmer & Szenen lokal aus Leiste & Menüleiste",
+    "description": "Control Philips Hue rooms, zones, individual bulbs, and scenes straight from a Linux panel applet/tray or native macOS (Apple Silicon) menu bar app. Communicates strictly over local HTTPS with pinned bridge certificates — zero cloud account required, translated into 8 languages.",
+    "description_de": "Steuere Philips-Hue-Räume, Zonen, einzelne Lampen und Szenen direkt über dein Linux-Panel/Tray oder die native macOS-Menüleisten-App (Apple Silicon). Kommuniziert ausschließlich lokal per HTTPS mit deiner Hue Bridge — komplett ohne Cloud-Konto und in 8 Sprachen übersetzt.",
     "category": "monitors",
     "categoryLabel": "Panel Monitors",
     "categoryLabel_de": "Panel-Monitore",
@@ -333,45 +398,40 @@ window.MAPRISMA_APPS = [
     ],
     "icon": "assets/icons/hue.svg",
     "github": "https://github.com/maprisma/hue-lights",
-    "releases": "https://github.com/maprisma/hue-lights/releases",
+    "releases": null,
     "installCmd": "git clone https://github.com/maprisma/hue-lights.git maprisma-hue-lights\ncd maprisma-hue-lights\n./install.sh",
     "highlights": [
-      "Multi-brand local control: Philips Hue, Home Assistant, WLED, WiZ, LIFX, Govee LAN, Nanoleaf, Shelly & IKEA DIRIGERA",
-      "Floorplan Studio v2: polygon rooms, multi-floor layouts, lighting planner, dependency wires & 1-click Bridge sync",
-      "Native Linux panel/tray app & SwiftUI macOS (Apple Silicon) app — 100% local & free in 8 languages"
+      "Room & zone cards glowing in their live light color",
+      "100% local HTTPS to bridge · 8 UI languages",
+      "Available for Linux panels & native macOS (Apple Silicon) menu bar"
     ],
     "highlights_de": [
-      "Markenübergreifend lokal: Philips Hue, Home Assistant, WLED, WiZ, LIFX, Govee LAN, Nanoleaf, Shelly & IKEA DIRIGERA",
-      "Grundriss-Studio v2: Polygon-Räume, mehrere Etagen, Lichtplaner, Abhängigkeits-Linien & 1-Klick-Bridge-Sync",
-      "Native Linux-Panel-/Tray-App & SwiftUI-App für macOS (Apple Silicon) — 100 % lokal & kostenlos in 8 Sprachen"
+      "Raum- & Zonenkarten leuchten in ihrer aktuellen Lichtfarbe",
+      "100 % lokal über deine Bridge · 8 Oberflächensprachen",
+      "Für Linux-Panels & native macOS-Menüleiste (Apple Silicon)"
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/hue-map.webp",
-        "caption": "Interactive Floorplan Studio with polygon rooms, 12 lamp icons, typed dependency wires, and 1-click Bridge sync",
-        "caption_de": "Interaktives Grundriss-Studio mit Polygon-Räumen, 12 Lampen-Icons, Abhängigkeits-Linien und 1-Klick-Bridge-Sync"
-      },
-      {
         "src": "assets/screenshots/hue-rooms.webp",
-        "caption": "Rooms, Favorites, filters, and 5 studio tabs (Lights, Map, Schedules, Rules, Synth)",
-        "caption_de": "Räume, Favoriten, Filter und 5 Studio-Tabs (Lichter, Karte, Zeitpläne, Regeln, Synth)"
+        "caption": "Room and zone brightness cards with live status count",
+        "caption_de": "Raum- und Zonenkarten mit Helligkeitsreglern und Live-Status"
       },
       {
         "src": "assets/screenshots/hue-scenes.webp",
-        "caption": "Maprisma Lights overview pairing the Floorplan Studio and Rooms view",
-        "caption_de": "Maprisma Lights im Überblick mit Grundriss-Studio und Raumansicht"
+        "caption": "Expanded room card with individual light sliders and one-click scenes",
+        "caption_de": "Aufgeklappter Raum mit Einzellampen und Szenenauswahl"
       }
     ]
   },
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.9.1",
+    "version": "v0.12.1",
     "repoSlug": "maprisma/settings",
     "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
     "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
-    "description": "The central app manager and control hub for the Maprisma family and your installed Linux apps. Manage all installed non-Maprisma apps on the top Apps page, install, update, and cleanly remove any Maprisma app (including Maprisma Clipboard and Maprisma Lights), place or reorder panel/tray icons on COSMIC, KDE Plasma, and Maprisma Shell, and configure shared Ask AI permissions, Voice, and Notifications. The Optimize page ranks the download mirrors on any Arch-based system (cachyos-rate-mirrors, rate-mirrors or reflector), tunes DNS, TCP (BBR) and Wi-Fi power saving, and sets Bluetooth options; the sidebar can be dragged into your own order with movable separators.",
-    "description_de": "Die zentrale Verwaltung für alle Maprisma-Apps und deine installierten Linux-Programme. Verwalte alle installierten Nicht-Maprisma-Apps auf der Apps-Seite ganz oben, installiere, aktualisiere und entferne jede Maprisma-App (inkl. Maprisma Clipboard und Maprisma Lights) per Klick, platziere Leisten- und Tray-Symbole unter COSMIC, KDE Plasma und Maprisma Shell und steuere gemeinsame Ask-AI-Regeln, Spracheingabe und Benachrichtigungen. Die Seite „Optimieren“ bewertet die Download-Spiegelserver auf jedem Arch-basierten System (cachyos-rate-mirrors, rate-mirrors oder reflector), stimmt DNS, TCP (BBR) und WLAN-Energiesparen ab und setzt Bluetooth-Optionen; die Seitenleiste lässt sich samt verschiebbarer Trennlinien in deine eigene Reihenfolge ziehen.",
+    "description": "The central control hub for the Maprisma family and your Linux desktop. Install, update, and cleanly remove any Maprisma app, manage your other installed apps, place panel and tray icons on COSMIC, KDE Plasma, and Maprisma Shell, and see and change every keyboard shortcut of your desktop on one Shortcuts page — on Hyprland, KDE Plasma, and COSMIC alike. Shared Ask AI rules, Voice, Notifications, Presets, and Optimize live here too.",
+    "description_de": "Die zentrale Steuerung für alle Maprisma-Apps und deinen Linux-Desktop. Installiere, aktualisiere und entferne Maprisma-Apps per Klick, verwalte deine übrigen Programme, platziere Leisten- und Tray-Symbole unter COSMIC, KDE Plasma und Maprisma Shell und sieh und ändere alle Tastenkürzel deines Desktops auf einer Seite — unter Hyprland, KDE Plasma und COSMIC. Gemeinsame Ask-AI-Regeln, Spracheingabe, Benachrichtigungen, Presets und Optimieren gibt es hier auch.",
     "category": "desktop",
     "categoryLabel": "Desktop Apps",
     "categoryLabel_de": "Desktop-Apps",
@@ -388,32 +448,27 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/settings/releases",
     "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/settings/releases):\nsha256sum -c Maprisma-Settings-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Settings-*-x86_64.AppImage\n./Maprisma-Settings-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/settings.git maprisma-settings\ncd maprisma-settings\n./tools/install-local",
     "highlights": [
-      "New in 0.9: Optimize page – rank mirrors on any Arch-based system, tune DNS, BBR, Wi-Fi & Bluetooth",
-      "Drag the sidebar entries and separators into your own order",
-      "Top Apps page to launch, update, and remove installed non-Maprisma apps",
-      "One-click install, atomic updates, panel/tray icon placement & shared Ask AI rules"
+      "New in 0.12: Shortcuts page lists every desktop shortcut with readable names — add, change, switch off, and test them",
+      "Shortcuts work on Hyprland, KDE Plasma (kglobalaccel), and COSMIC, saved in the desktop's own settings",
+      "One-click install & atomic updates for all Maprisma apps",
+      "Panel & system tray icon placement + shared Ask AI safety rules"
     ],
     "highlights_de": [
-      "Neu in 0.9: Seite „Optimieren“ – Spiegelserver auf jedem Arch-System bewerten, DNS, BBR, WLAN & Bluetooth abstimmen",
-      "Seitenleisten-Einträge und Trennlinien per Drag & Drop selbst anordnen",
-      "Apps-Seite ganz oben zum Starten, Aktualisieren & Entfernen installierter Nicht-Maprisma-Apps",
-      "1-Klick-Installation, atomare Updates, Leisten-/Tray-Icons & gemeinsame Ask-AI-Regeln"
+      "Neu in 0.12: Die Seite Tastenkürzel zeigt alle Kürzel des Desktops mit lesbaren Namen — hinzufügen, ändern, abschalten und testen",
+      "Tastenkürzel funktionieren unter Hyprland, KDE Plasma (kglobalaccel) und COSMIC und werden in den Einstellungen des Desktops gespeichert",
+      "1-Klick-Installation & atomare Updates für alle Maprisma-Apps",
+      "Leisten- und System-Tray-Icons + gemeinsame Ask-AI-Sicherheitsregeln"
     ],
     "screenshots": [
+      {
+        "src": "assets/screenshots/settings-shortcuts.webp",
+        "caption": "Every keyboard shortcut of the desktop in one place, sorted into categories, with search and filters",
+        "caption_de": "Alle Tastenkürzel des Desktops an einem Ort, nach Kategorien sortiert, mit Suche und Filtern"
+      },
       {
         "src": "assets/screenshots/settings-apps.webp",
         "caption": "Manage installed Maprisma apps, updates, bar icons, and Ask AI rules",
         "caption_de": "Installierte Maprisma-Apps, Updates, Leisten-Icons und Ask-AI-Regeln verwalten"
-      },
-      {
-        "src": "assets/screenshots/settings-optimize.webp",
-        "caption": "Optimize: rank the mirrors now or automatically (here with CachyOS), with the fastest mirrors listed",
-        "caption_de": "Optimieren: Spiegelserver jetzt oder automatisch bewerten (hier mit CachyOS), mit den schnellsten Servern"
-      },
-      {
-        "src": "assets/screenshots/settings-optimize-network.webp",
-        "caption": "Optimize: DNS speed test and servers, TCP BBR, Wi-Fi power saving and Bluetooth options",
-        "caption_de": "Optimieren: DNS-Geschwindigkeitstest und -Server, TCP BBR, WLAN-Energiesparen und Bluetooth-Optionen"
       }
     ]
   },
@@ -614,52 +669,6 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/notifier-history.webp",
         "caption": "Notification history grouped by app, with unread markers",
         "caption_de": "Benachrichtigungsverlauf nach App gruppiert, mit Ungelesen-Markierung"
-      }
-    ]
-  },
-  {
-    "id": "clipboard",
-    "name": "Maprisma Clipboard",
-    "version": "v0.1.0",
-    "repoSlug": "maprisma/clipboard",
-    "tagline": "Fast Wayland clipboard manager with bar icon, image previews, color swatches & pinning",
-    "tagline_de": "Schneller Wayland-Zwischenablage-Manager mit Leisten-Icon, Bildvorschau, Farbfeldern & Anheften",
-    "description": "A fast, 100% local Rust clipboard manager and bar icon for COSMIC, KDE Plasma, and Hyprland. Captures text, code, links, CSS colors, emails, and images over Wayland with live thumbnails, color swatches, instant search, category filters, pinned favorites, keyboard shortcuts (Ctrl+1–9), pause mode, and automatic password-manager secret filtering in 8 languages.",
-    "description_de": "Ein schneller, 100 % lokaler Zwischenablage-Manager in Rust mit Leisten-Icon für COSMIC, KDE Plasma und Hyprland. Erfasst Text, Code, Links, CSS-Farben, E-Mails und Bilder unter Wayland mit Live-Vorschaubildern, Farbfeldern, Sofortsuche, Kategoriefiltern, angehefteten Favoriten, Tastenkürzeln (Strg+1–9), Pause-Modus und automatischem Passwortmanager-Filter in 8 Sprachen.",
-    "category": "monitors",
-    "categoryLabel": "Panel Monitors",
-    "categoryLabel_de": "Panel-Monitore",
-    "featured": false,
-    "tech": "Rust (libcosmic) · Wayland",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland"
-    ],
-    "icon": "assets/icons/clipboard.svg",
-    "github": "https://github.com/maprisma/clipboard",
-    "releases": "https://github.com/maprisma/clipboard/releases",
-    "installCmd": "git clone https://github.com/maprisma/clipboard.git maprisma-clipboard\ncd maprisma-clipboard\n./install.sh",
-    "highlights": [
-      "Live image thumbnails, CSS color swatches, monospace code cards, URL domain badges & bottom inspector",
-      "Keyboard-first speed (↑/↓, Enter, Ctrl+1–9, Ctrl+P pin, Esc) + tray icon with top 5 recent clips",
-      "100% local private storage (0600), pause toggle, password-manager secret filter & 8 languages"
-    ],
-    "highlights_de": [
-      "Live-Bildvorschauen, CSS-Farbfelder, Monospace-Codekarten, Link-Badges & Detail-Vorschau",
-      "Tastatur-Schnellzugriff (↑/↓, Enter, Strg+1–9, Strg+P Anheften, Esc) + Tray-Icon mit den letzten 5 Einträgen",
-      "100 % lokal & privat gespeichert (0600), Pause-Schalter, Passwortmanager-Filter & 8 Sprachen"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/clipboard-main.webp",
-        "caption": "Searchable clipboard history with category filters, live color swatches, image thumbnails, code snippets, and bottom inspector",
-        "caption_de": "Durchsuchbarer Zwischenablage-Verlauf mit Filtern, Live-Farbfeldern, Bildvorschau, Code-Snippets und Detail-Ansicht"
-      },
-      {
-        "src": "assets/screenshots/clipboard-settings.webp",
-        "caption": "Maprisma Clipboard settings: 8 languages, corners, history limit, image capture & password-manager filtering",
-        "caption_de": "Maprisma-Clipboard-Einstellungen: 8 Sprachen, Ecken, Verlaufslimit, Bilderfassung & Passwortmanager-Filter"
       }
     ]
   },
