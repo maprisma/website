@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "pack": "Odd Meters & Jazz Classics (5/4, 7/8, 9/8)",
+  "description": "Essential asymmetrical jazz and prog meters including 9/8 Blue Rondo, 5/4 pulse, 7/8 fusion, and jazz waltz.",
+  "presets": [
+    {
+      "version": 1,
+      "id": "web_blue_rondo_9_8",
+      "name": "Blue Rondo 9/8",
+      "description": "Classic 9/8 jazz-folk grouping (2+2+2+3) with accents on beats 1, 3, 5 & 7.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/odd-meters-jazz.json",
+      "style": "jazz",
+      "kit": "acoustic",
+      "tags": [
+        "9/8",
+        "odd-meter",
+        "jazz",
+        "2+2+2+3"
+      ],
+      "favourite": false,
+      "bpm": 168.0,
+      "beats_per_bar": 9,
+      "beat_unit": 8,
+      "subdivision": 1,
+      "swing": 0.0,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 0.95,
+          "snare": 0.0,
+          "hat": 0.85,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.5,
+          "hat": 0.45,
+          "click": 0.35,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.78,
+          "snare": 0.0,
+          "hat": 0.75,
+          "click": 0.8,
+          "accent": true
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.55,
+          "hat": 0.45,
+          "click": 0.35,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.8,
+          "snare": 0.0,
+          "hat": 0.75,
+          "click": 0.8,
+          "accent": true
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.55,
+          "hat": 0.45,
+          "click": 0.35,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.92,
+          "snare": 0.0,
+          "hat": 0.88,
+          "click": 0.88,
+          "accent": true
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.6,
+          "hat": 0.48,
+          "click": 0.35,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.72,
+          "hat": 0.55,
+          "click": 0.4,
+          "accent": false
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "web_mission_5_4",
+      "name": "Driving 5/4 Pulse",
+      "description": "Energetic 5/4 rock-jazz groove with punchy 3+2 bassline pulse.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/odd-meters-jazz.json",
+      "style": "jazz",
+      "kit": "acoustic",
+      "tags": [
+        "5/4",
+        "odd-meter",
+        "driving"
+      ],
+      "favourite": false,
+      "bpm": 144.0,
+      "beats_per_bar": 5,
+      "beat_unit": 4,
+      "subdivision": 2,
+      "swing": 0.0,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 1.0,
+          "snare": 0.0,
+          "hat": 0.85,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.5,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.85,
+          "hat": 0.75,
+          "click": 0.55,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.78,
+          "snare": 0.0,
+          "hat": 0.55,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.78,
+          "click": 0.55,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.5,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.85,
+          "snare": 0.0,
+          "hat": 0.82,
+          "click": 0.85,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.5,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.65,
+          "snare": 0.9,
+          "hat": 0.75,
+          "click": 0.55,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.55,
+          "click": 0.0,
+          "accent": false
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "web_jazz_waltz_3_4",
+      "name": "Jazz Waltz 3/4",
+      "description": "Swung 3/4 jazz ride feel with crisp hi-hat chick on beat 2.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/odd-meters-jazz.json",
+      "style": "jazz",
+      "kit": "acoustic",
+      "tags": [
+        "3/4",
+        "jazz",
+        "waltz",
+        "swing"
+      ],
+      "favourite": false,
+      "bpm": 148.0,
+      "beats_per_bar": 3,
+      "beat_unit": 4,
+      "subdivision": 2,
+      "swing": 0.33,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 0.65,
+          "snare": 0.0,
+          "hat": 0.85,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.0,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.45,
+          "hat": 0.9,
+          "click": 0.65,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.65,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.35,
+          "snare": 0.42,
+          "hat": 0.8,
+          "click": 0.6,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.38,
+          "hat": 0.62,
+          "click": 0.0,
+          "accent": false
+        }
+      ]
+    }
+  ]
+}

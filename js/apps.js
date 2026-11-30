@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:3c7748402ef0)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:36de7a661321)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -180,12 +180,12 @@ window.MAPRISMA_APPS = [
   {
     "id": "chords",
     "name": "Maprisma Chords",
-    "version": "v1.4.1",
+    "version": "v1.6.1",
     "repoSlug": "maprisma/chords",
-    "tagline": "Turn any song or YouTube link into playable chords, tabs, notation & multi-instrument practice lanes",
-    "tagline_de": "Mach aus jedem Song oder YouTube-Link spielbare Akkorde, Tabs, Noten & Mehrspur-Übungslanes",
-    "description": "Drop an audio file, paste a YouTube link, or record desktop audio directly — Maprisma Chords analyses harmony, tempo, key, solos, bass, and drums with its own pure-Rust engine and bundled neural instrument tagger (zero ffmpeg or yt-dlp required). Practise along on drag-and-drop scrollable multi-instrument lanes with Guitar, Piano, and 4-string Bass chord diagrams, per-instrument musical notation, per-channel audio muting, slow-down without pitch shift, A–B loops, PDF/ChordPro export, and Ask AI coaching.",
-    "description_de": "Ziehe eine Audiodatei hinein, füge einen YouTube-Link ein oder nimm den Desktop-Ton direkt auf — Maprisma Chords erkennt Akkorde, Tempo, Tonart, Solos, Bass und Schlagzeug komplett lokal mit seiner eigenen Pure-Rust-Engine samt neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp). Übe auf sortierbaren Mehrspur-Zeitachsen mit Gitarren-, Klavier- und 4-Saiter-Bass-Akkorddiagrammen, Notenschrift pro Instrument, einzeln stummschaltbaren Audiokanälen, Temporeduktion ohne Tonhöhenänderung, A–B-Schleifen, PDF-/ChordPro-Export und Ask-AI-Unterstützung.",
+    "tagline": "Chords, tabs, notation, Beat & Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song",
+    "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
+    "description": "Drop an audio file, paste a YouTube link, or record desktop audio directly — Maprisma Chords analyses harmony, tempo, time signature (2/4, 3/4, 4/4, 5/4, 6/8, 7/4, 7/8), key, solos, bass, and drums with its own pure-Rust engine and bundled neural instrument tagger (zero ffmpeg or yt-dlp required). Practise along on drag-and-drop scrollable multi-instrument lanes with a live Beat lane, hideable chord & controls sidebar, Guitar/Piano/Bass chord diagrams, per-instrument notation, dedicated Rhythm Practice with a sample-accurate Rust sequencer, animated Guitar/Violin/Bass Tuner, PDF/ChordPro export, and Ask AI coaching.",
+    "description_de": "Ziehe eine Audiodatei hinein, füge einen YouTube-Link ein oder nimm den Desktop-Ton direkt auf — Maprisma Chords erkennt Akkorde, Tempo, Taktart (2/4, 3/4, 4/4, 5/4, 6/8, 7/4, 7/8), Tonart, Solos, Bass und Schlagzeug komplett lokal mit seiner eigenen Pure-Rust-Engine samt neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp). Übe auf sortierbaren Mehrspur-Zeitachsen mit Beat-Spur, ausblendbarer Seitenleiste, Gitarren-/Klavier-/Bass-Akkorddiagrammen, Notenschrift pro Instrument, eigener Rhythmus-Übung mit samplegenauem Rust-Sequenzer, animiertem Stimmgerät für Gitarre/Violine/Bass, PDF-/ChordPro-Export und Ask-AI-Coaching.",
     "category": "desktop",
     "categoryLabel": "Desktop Apps",
     "categoryLabel_de": "Desktop-Apps",
@@ -202,21 +202,21 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/chords/releases",
     "installCmd": "# Clone & install locally (builds the pure-Rust audio/MIR engine, Flutter desktop app, and tray icon):\ngit clone https://github.com/maprisma/chords.git maprisma-chords\ncd maprisma-chords\n./tools/install-local",
     "highlights": [
-      "New in 1.4: filter and group the library by artist, style, and your own categories; export printable notes PDFs per instrument",
+      "New in 1.6: real time signature detection (2/4–7/8, fixing 5/4 songs like Take Five), Rhythm Practice page with 5-lane Rust sequencer, Circular Groove Wheel, Strumming Pendulum, song extraction, Ask AI presets & Web Packs, plus hideable Practice sidebar",
+      "Animated Guitar, Violin & Bass Tuner with live PipeWire microphone YIN pitch detection and Karplus–Strong / bowed reference tones",
       "Pure-Rust audio & MIR engine with bundled neural instrument tagger (no ffmpeg or yt-dlp)",
-      "Switchable Guitar, Piano & 4-string Bass chord previews across Practice and Sheet",
-      "Multi-instrument lanes (Guitar, Keys, Saxophone, Trumpet, Flute, Violin, Bass, Drums) with per-channel mute",
-      "Standard musical notation (treble 8vb, concert treble & bass F-clef) filterable per instrument",
-      "Live (0 s) / 2 s / 4 s / 8 s / 16 s zoom, 50/75/100 % pitch-preserved speed, A–B loops & PDF/ChordPro export",
+      "Live Beat timeline lane alongside multi-instrument lanes (Guitar, Keys, Saxophone, Trumpet, Flute, Violin, Bass, Drums) with per-channel mute",
+      "Switchable Guitar, Piano & 4-string Bass chord diagrams and standard notation (treble 8vb, concert treble & bass F-clef)",
+      "Library manages both Songs (artist, style & category groups) and Rhythm Presets, with PDF/ChordPro export, slow-down & A–B loops",
       "Available in 8 languages (EN, DE, ES, FR, IT, NL, PL, PT) with native desktop theming"
     ],
     "highlights_de": [
-      "Neu in 1.4: Bibliothek nach Interpret, Stil und eigenen Kategorien filtern und gruppieren; druckbare Noten-PDFs pro Instrument exportieren",
+      "Neu in 1.6: echte Taktart-Erkennung (2/4–7/8, inkl. 5/4 wie Take Five), Rhythmus-Übung mit 5-Spur-Rust-Sequenzer, Groove-Rad, Schlaghand-Pendel, Song-Extraktion, KI-Presets & Web-Paketen sowie ausblendbarer Übungs-Seitenleiste",
+      "Animiertes Stimmgerät für Gitarre, Violine & Bass mit Live-PipeWire-Mikrofon-YIN-Erkennung und authentischen Referenztönen",
       "Pure-Rust-Audio- & MIR-Engine mit gebündeltem neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp)",
-      "Umschaltbare Gitarren-, Klavier- & 4-Saiter-Bass-Akkordvorschau in Üben und Songblatt",
-      "Mehrspur-Zeitachsen (Gitarre, Tasten, Saxophon, Trompete, Flöte, Violine, Bass, Schlagzeug) mit Kanal-Stummschaltung",
-      "Notenschrift (Gitarren-, Konzert-Violinschlüssel & Bassschlüssel) direkt pro Instrument filterbar",
-      "Live (0 s) / 2 s / 4 s / 8 s / 16 s Zoom, 50/75/100 % Tempo ohne Tonhöhenänderung, A–B-Schleife & PDF-/ChordPro-Export",
+      "Live-Beat-Zeitachse neben Mehrspur-Spuren (Gitarre, Tasten, Saxophon, Trompete, Flöte, Violine, Bass, Schlagzeug) mit Kanal-Stummschaltung",
+      "Umschaltbare Gitarren-, Klavier- & 4-Saiter-Bass-Diagramme und Notenschrift (Gitarren-, Konzert-Violinschlüssel & Bassschlüssel)",
+      "Bibliothek verwaltet Songs (Interpret-, Stil- & Kategoriengruppen) und Rhythmus-Presets mit PDF-/ChordPro-Export, Slow-Down & A–B-Schleifen",
       "In 8 Sprachen verfügbar (DE, EN, ES, FR, IT, NL, PL, PT) mit nativem Desktop-Theme"
     ],
     "screenshots": [

@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "pack": "Latin & World Grooves",
+  "description": "Vibrant percussion-driven grooves: Rumba Flamenca, Tango Habanera, and 12/8 Afrobeat.",
+  "presets": [
+    {
+      "version": 1,
+      "id": "web_rumba_flamenca",
+      "name": "Rumba Flamenca",
+      "description": "Energetic Spanish rumba with golpe accents on beat 2& and beat 4.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/latin-world.json",
+      "style": "flamenco",
+      "kit": "acoustic",
+      "tags": [
+        "4/4",
+        "flamenco",
+        "rumba",
+        "latin"
+      ],
+      "favourite": false,
+      "bpm": 116.0,
+      "beats_per_bar": 4,
+      "beat_unit": 4,
+      "subdivision": 2,
+      "swing": 0.0,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 0.92,
+          "snare": 0.0,
+          "hat": 0.72,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.5,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.0,
+          "snare": 0.88,
+          "hat": 0.78,
+          "click": 0.65,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.75,
+          "snare": 0.0,
+          "hat": 0.58,
+          "click": 0.0,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.62,
+          "click": 0.75,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.45,
+          "hat": 0.52,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.8,
+          "snare": 0.9,
+          "hat": 0.78,
+          "click": 0.65,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.55,
+          "click": 0.0,
+          "accent": false
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "web_tango_habanera",
+      "name": "Tango Habanera",
+      "description": "Classic habanera dotted-rhythm pulse (1, 2&, 3, 4) with dramatic articulation.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/latin-world.json",
+      "style": "latin",
+      "kit": "acoustic",
+      "tags": [
+        "4/4",
+        "latin",
+        "tango",
+        "habanera"
+      ],
+      "favourite": false,
+      "bpm": 108.0,
+      "beats_per_bar": 4,
+      "beat_unit": 4,
+      "subdivision": 2,
+      "swing": 0.0,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 1.0,
+          "snare": 0.0,
+          "hat": 0.7,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.45,
+          "click": 0.55,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.78,
+          "snare": 0.62,
+          "hat": 0.68,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.85,
+          "snare": 0.0,
+          "hat": 0.65,
+          "click": 0.75,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.7,
+          "snare": 0.88,
+          "hat": 0.75,
+          "click": 0.65,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.4,
+          "click": 0.0,
+          "accent": false
+        }
+      ]
+    }
+  ]
+}

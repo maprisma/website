@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "pack": "Acoustic Strumming Essentials",
+  "description": "Versatile acoustic guitar grooves from sunny island strums to 16th-note folk and slow 6/8 ballads.",
+  "presets": [
+    {
+      "version": 1,
+      "id": "web_island_strum",
+      "name": "Island Strum",
+      "description": "Upbeat acoustic island/ukulele groove with airy syncopation on the 2& and 3&.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/acoustic-strumming.json",
+      "style": "folk",
+      "kit": "acoustic",
+      "tags": [
+        "4/4",
+        "acoustic",
+        "island",
+        "ukulele"
+      ],
+      "favourite": false,
+      "bpm": 106.0,
+      "beats_per_bar": 4,
+      "beat_unit": 4,
+      "subdivision": 2,
+      "swing": 0.0,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 0.82,
+          "snare": 0.0,
+          "hat": 0.65,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.4,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.52,
+          "hat": 0.6,
+          "click": 0.55,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.55,
+          "snare": 0.0,
+          "hat": 0.52,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.55,
+          "click": 0.7,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.62,
+          "snare": 0.0,
+          "hat": 0.52,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.58,
+          "hat": 0.6,
+          "click": 0.55,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.45,
+          "click": 0.0,
+          "accent": false
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "web_folk_16th_drive",
+      "name": "Driving Folk 16th",
+      "description": "Crisp sixteenth-note acoustic strumming pattern with subtle muted accents.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/acoustic-strumming.json",
+      "style": "folk",
+      "kit": "acoustic",
+      "tags": [
+        "4/4",
+        "folk",
+        "16th",
+        "acoustic"
+      ],
+      "favourite": false,
+      "bpm": 94.0,
+      "beats_per_bar": 4,
+      "beat_unit": 4,
+      "subdivision": 4,
+      "swing": 0.0,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 0.88,
+          "snare": 0.0,
+          "hat": 0.65,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.3,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.5,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.72,
+          "hat": 0.6,
+          "click": 0.55,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.3,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.45,
+          "snare": 0.0,
+          "hat": 0.5,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.78,
+          "snare": 0.0,
+          "hat": 0.62,
+          "click": 0.7,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.3,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.5,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.76,
+          "hat": 0.6,
+          "click": 0.55,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.3,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.45,
+          "snare": 0.0,
+          "hat": 0.52,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.38,
+          "click": 0.0,
+          "accent": false
+        }
+      ]
+    }
+  ]
+}

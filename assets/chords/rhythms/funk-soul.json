@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "pack": "Funk & Soul Pocket",
+  "description": "Deep pocket grooves: Motown four-on-the-floor, Neo-Soul swung 16ths, and Gospel 6/8.",
+  "presets": [
+    {
+      "version": 1,
+      "id": "web_motown_soul",
+      "name": "Motown Four-on-the-Floor",
+      "description": "Joyful 1960s Detroit soul beat with kick on every quarter note and tambourine backbeat.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/funk-soul.json",
+      "style": "soul",
+      "kit": "acoustic",
+      "tags": [
+        "4/4",
+        "soul",
+        "motown",
+        "groove"
+      ],
+      "favourite": false,
+      "bpm": 118.0,
+      "beats_per_bar": 4,
+      "beat_unit": 4,
+      "subdivision": 2,
+      "swing": 0.0,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 0.95,
+          "snare": 0.0,
+          "hat": 0.75,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.55,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.82,
+          "snare": 0.95,
+          "hat": 0.88,
+          "click": 0.7,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.55,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.9,
+          "snare": 0.0,
+          "hat": 0.75,
+          "click": 0.75,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.55,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.82,
+          "snare": 0.98,
+          "hat": 0.88,
+          "click": 0.7,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.6,
+          "click": 0.0,
+          "accent": false
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "web_neosoul_16th",
+      "name": "Neo-Soul Swung 16th",
+      "description": "Laid-back swung 16th-note neo-soul pocket with syncopated kick and soft ghosted snare.",
+      "source": "web",
+      "source_url": "https://maprisma.com/chords/rhythms/funk-soul.json",
+      "style": "soul",
+      "kit": "acoustic",
+      "tags": [
+        "4/4",
+        "soul",
+        "neo-soul",
+        "16th",
+        "swing"
+      ],
+      "favourite": false,
+      "bpm": 86.0,
+      "beats_per_bar": 4,
+      "beat_unit": 4,
+      "subdivision": 4,
+      "swing": 0.24,
+      "bars": 1,
+      "steps": [
+        {
+          "strum": "D",
+          "kick": 0.95,
+          "snare": 0.0,
+          "hat": 0.72,
+          "click": 1.0,
+          "accent": true
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.58,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.62,
+          "snare": 0.0,
+          "hat": 0.42,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.0,
+          "snare": 0.92,
+          "hat": 0.7,
+          "click": 0.62,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.58,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.52,
+          "snare": 0.3,
+          "hat": 0.4,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.72,
+          "click": 0.72,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.85,
+          "snare": 0.0,
+          "hat": 0.58,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.42,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "D",
+          "kick": 0.0,
+          "snare": 0.95,
+          "hat": 0.7,
+          "click": 0.62,
+          "accent": false
+        },
+        {
+          "strum": "-",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.35,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "U",
+          "kick": 0.0,
+          "snare": 0.28,
+          "hat": 0.62,
+          "click": 0.0,
+          "accent": false
+        },
+        {
+          "strum": "X",
+          "kick": 0.0,
+          "snare": 0.0,
+          "hat": 0.45,
+          "click": 0.0,
+          "accent": false
+        }
+      ]
+    }
+  ]
+}

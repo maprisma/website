@@ -22,7 +22,11 @@ Options -Indexes
   RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
   RewriteRule ^ https://maprisma.com%{REQUEST_URI} [R=301,L]
 
-  # 3. /index.html → / (only when the client asked for it; query string is kept)
+  # 3. Maprisma Chords rhythm packs: the apps fetch /chords/rhythms/<pack>.json; the files live in
+  #    assets/chords/rhythms/ (deploy uploads only css/, js/ and assets/). Internal rewrite, no redirect.
+  RewriteRule ^chords/rhythms/([a-z0-9-]+\.json)$ assets/chords/rhythms/$1 [L]
+
+  # 4. /index.html → / (only when the client asked for it; query string is kept)
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
   RewriteRule ^index\.html$ https://maprisma.com/ [R=301,L]
 </IfModule>
