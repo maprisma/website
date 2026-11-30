@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:36de7a661321)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:f14bb40b56c9)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -180,7 +180,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "chords",
     "name": "Maprisma Chords",
-    "version": "v1.6.1",
+    "version": "v1.6.5",
     "repoSlug": "maprisma/chords",
     "tagline": "Chords, tabs, notation, Beat & Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song",
     "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
@@ -202,7 +202,7 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/chords/releases",
     "installCmd": "# Clone & install locally (builds the pure-Rust audio/MIR engine, Flutter desktop app, and tray icon):\ngit clone https://github.com/maprisma/chords.git maprisma-chords\ncd maprisma-chords\n./tools/install-local",
     "highlights": [
-      "New in 1.6: real time signature detection (2/4–7/8, fixing 5/4 songs like Take Five), Rhythm Practice page with 5-lane Rust sequencer, Circular Groove Wheel, Strumming Pendulum, song extraction, Ask AI presets & Web Packs, plus hideable Practice sidebar",
+      "New in 1.6: real time signature detection (2/4–7/8, e.g. Take Five in 5/4), a Rhythm Practice page with a sample-accurate Rust sequencer, 14 grooves and 10 percussion kits (Acoustic, Cajón, Latin, Jazz Brushes, 808, Woodblock, Tabla, Djembe, Darbuka, Taiko), song rhythm extraction, Ask AI presets and free Web Rhythm Packs, plus a hideable Practice sidebar",
       "Animated Guitar, Violin & Bass Tuner with live PipeWire microphone YIN pitch detection and Karplus–Strong / bowed reference tones",
       "Pure-Rust audio & MIR engine with bundled neural instrument tagger (no ffmpeg or yt-dlp)",
       "Live Beat timeline lane alongside multi-instrument lanes (Guitar, Keys, Saxophone, Trumpet, Flute, Violin, Bass, Drums) with per-channel mute",
@@ -211,7 +211,7 @@ window.MAPRISMA_APPS = [
       "Available in 8 languages (EN, DE, ES, FR, IT, NL, PL, PT) with native desktop theming"
     ],
     "highlights_de": [
-      "Neu in 1.6: echte Taktart-Erkennung (2/4–7/8, inkl. 5/4 wie Take Five), Rhythmus-Übung mit 5-Spur-Rust-Sequenzer, Groove-Rad, Schlaghand-Pendel, Song-Extraktion, KI-Presets & Web-Paketen sowie ausblendbarer Übungs-Seitenleiste",
+      "Neu in 1.6: echte Taktart-Erkennung (2/4–7/8, z. B. Take Five in 5/4), Rhythmus-Übung mit samplegenauem Rust-Sequenzer, 14 Grooves und 10 Percussion-Sets (Akustik, Cajón, Latin, Jazz-Besen, 808, Woodblock, Tabla, Djembe, Darbuka, Taiko), Rhythmus aus Songs übernehmen, KI-Presets und kostenlose Web-Rhythmuspakete sowie ausblendbare Übungs-Seitenleiste",
       "Animiertes Stimmgerät für Gitarre, Violine & Bass mit Live-PipeWire-Mikrofon-YIN-Erkennung und authentischen Referenztönen",
       "Pure-Rust-Audio- & MIR-Engine mit gebündeltem neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp)",
       "Live-Beat-Zeitachse neben Mehrspur-Spuren (Gitarre, Tasten, Saxophon, Trompete, Flöte, Violine, Bass, Schlagzeug) mit Kanal-Stummschaltung",
@@ -220,6 +220,21 @@ window.MAPRISMA_APPS = [
       "In 8 Sprachen verfügbar (DE, EN, ES, FR, IT, NL, PL, PT) mit nativem Desktop-Theme"
     ],
     "screenshots": [
+      {
+        "src": "assets/screenshots/chords-practice-beat-164.webp",
+        "caption": "Practice with the Beat lane right under Chords: detected time signature, bar starts, beats and off-beats, synced with tab and notation",
+        "caption_de": "Üben mit Beat-Spur direkt unter den Akkorden: erkannte Taktart, Taktanfänge, Schläge und Off-Beats, synchron zu Tab und Noten"
+      },
+      {
+        "src": "assets/screenshots/chords-tuner-164.webp",
+        "caption": "Animated Guitar, Violin & Bass Tuner: live microphone pitch, cents gauge, tighten/loosen hints and per-string Tuned ✓",
+        "caption_de": "Animiertes Stimmgerät für Gitarre, Violine & Bass: Live-Tonhöhe vom Mikrofon, Cent-Anzeige, Spannen-/Lockern-Hinweise und Gestimmt ✓ pro Saite"
+      },
+      {
+        "src": "assets/screenshots/chords-rhythm-164.webp",
+        "caption": "Rhythm Practice: Groove Wheel, strumming hand and 5-lane step sequencer, here a Balkan 7/8 groove with the Darbuka & Riq kit",
+        "caption_de": "Rhythmus-Übung: Groove-Rad, Schlaghand und 5-spuriger Step-Sequenzer, hier ein Balkan-7/8-Groove mit dem Darbuka-&-Riq-Kit"
+      },
       {
         "src": "assets/screenshots/chords-timeline.webp",
         "caption": "Multi-instrument Practice Timeline with Piano chord diagrams, Saxophone & Keys lanes, Notation, and per-channel audio mute",
