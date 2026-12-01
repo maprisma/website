@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:73b376d39c8b)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:62b3f32450dd)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -260,7 +260,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "radio",
     "name": "Maprisma Radio",
-    "version": "v0.1.2",
+    "version": "v0.2.0",
     "repoSlug": "maprisma/radio",
     "tagline": "Stream thousands of international radio stations on an interactive 3D Earth globe",
     "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
@@ -286,16 +286,18 @@ window.MAPRISMA_APPS = [
       "Thousands of international stations via radio-browser.info with mirror failover, atomic local disk cache, live remote search, and built-in starter stations",
       "Instant category filtering across both globe and station list: News, Jazz, Rock, Pop, Classical, Electronic, Chill & Lo-Fi, Hip-Hop & Soul, Blues, Metal, Folk & Country, World & Latin, Talk & Culture, and Sports",
       "Manageable, searchable Favorites sidebar with drag-to-reorder, custom nicknames, Show on globe, Undo on removal, and 1–9 keyboard quick-play",
+      "Background playback & on-air bar icon: closing the window while playing keeps streaming until stopped; active broadcast icon indicator and right-click Play, Pause & Stop menu on Hyprland/KDE + COSMIC applet",
       "Isolated system mpv JSON IPC streaming with strict HTTP(S) URL validation, live ICY track titles, codec/bitrate readout, and automatic reconnect backoff",
-      "Native Linux bar icon (SNI tray for Hyprland/KDE Plasma + COSMIC panel applet), see-through/glassy window support, light & dark globe themes, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
+      "Freely resizable responsive layout (440×400 to 4K) with draggable side-panel splitters, see-through/glassy window support, light & dark globe themes, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
     ],
     "highlights_de": [
       "Interaktiver 3D-Globus (GLSL-Raycast-Shader + Natural-Earth-50m-Küstenlinien) mit Maus-Drehung samt Nachlauf, Mausrad-Zoom (bis 6×), Doppelklick-Anflug und pulsierendem Live-Sender-Signal",
       "Tausende internationale Sender über radio-browser.info mit Spiegelserver-Failover, lokalem Cache, Live-Suche und eingebauter Startliste",
       "Sofortiger Kategoriefilter für Globus und Senderliste: Nachrichten, Jazz, Rock, Pop, Klassik, Elektronisch, Chill & Lo-Fi, Hip-Hop & Soul, Blues, Metal, Folk & Country, Welt & Latin, Talk & Kultur sowie Sport",
       "Verwaltbare, durchsuchbare Favoriten-Seitenleiste mit Drag-and-Drop-Sortierung, eigenen Namen, Auf-Globus-zeigen, Rückgängig-Funktion und 1–9 Schnellstart-Tasten",
+      "Hintergrund-Wiedergabe & On-Air-Bar-Icon: Schließen des Fensters spielt weiter bis zum Stopp; aktives Sende-Symbol und Rechtsklick-Menü mit Play, Pause & Stopp unter Hyprland/KDE + COSMIC-Applet",
       "Isoliertes mpv-JSON-IPC-Streaming mit strikter HTTP(S)-Prüfung, Live-ICY-Titelanzeige, Codec-/Bitraten-Info und automatischer Wiederverbindung",
-      "Natives Linux-Bar-Icon (SNI-Tray für Hyprland/KDE Plasma + COSMIC-Panel-Applet), transparente/Glassy-Fenster, helles & dunkles Globus-Design und 8 Sprachen (DE, EN, FR, ES, IT, PT, NL, PL)"
+      "Frei skalierbares responsives Fenster (440×400 bis 4K) mit ziehbaren Seitenleisten, transparenten/Glassy-Fenstern, hellem & dunklem Globus-Design und 8 Sprachen (DE, EN, FR, ES, IT, PT, NL, PL)"
     ],
     "screenshots": [
       {
@@ -499,7 +501,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.12.1",
+    "version": "v0.12.2",
     "repoSlug": "maprisma/settings",
     "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
     "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
