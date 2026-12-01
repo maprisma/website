@@ -91,6 +91,7 @@ $defaultSlugs = [
     'maprisma/maprisma',
     'maprisma/theme',
     'maprisma/chords',
+    'maprisma/radio',
     'maprisma/wlan-monitor',
     'maprisma/llm-monitor',
     'maprisma/bluetooth-monitor',

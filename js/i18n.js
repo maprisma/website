@@ -17,7 +17,7 @@ window.MAPRISMA_I18N = {
     heroTitleAccent: "crafted as one family.",
     heroLead:
       "<strong>Maprisma</strong> brings local-first AI workflows and native desktop utilities together on Linux — with native <strong>macOS (Apple Silicon)</strong> ports for Maprisma, Dictation, LLM Monitor, and Lights. Every app respects your privacy and installs straight from GitHub.",
-    ctaBrowse: "Browse All 15 Apps",
+    ctaBrowse: "Browse All 16 Apps",
     ctaReleases: "Download Maprisma Releases",
     ctaInstall: "How to Install",
     statAppsLabel: "Apps, Applets & Add-ons",
@@ -103,7 +103,7 @@ window.MAPRISMA_I18N = {
     heroTitleAccent: "vereint in einer Familie.",
     heroLead:
       "<strong>Maprisma</strong> verbindet lokale KI-Workflows und native Desktop-Werkzeuge unter Linux — plus native <strong>macOS-Versionen (Apple Silicon)</strong> für Maprisma, Dictation, LLM Monitor und Lights. Jede App schützt deine Privatsphäre und lässt sich direkt von GitHub installieren.",
-    ctaBrowse: "Alle 15 Apps entdecken",
+    ctaBrowse: "Alle 16 Apps entdecken",
     ctaReleases: "Maprisma Releases laden",
     ctaInstall: "Installationsanleitung",
     statAppsLabel: "Apps, Applets & Add-ons",

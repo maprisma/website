@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:f14bb40b56c9)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:73b376d39c8b)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -254,6 +254,64 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/chords-library.webp",
         "caption": "Private local song library with YouTube link paste, audio file drop, live desktop Listen capture, and Ask AI",
         "caption_de": "Private lokale Song-Bibliothek mit YouTube-Import, Audio-Drop, Desktop-Aufnahme und Ask AI"
+      }
+    ]
+  },
+  {
+    "id": "radio",
+    "name": "Maprisma Radio",
+    "version": "v0.1.2",
+    "repoSlug": "maprisma/radio",
+    "tagline": "Stream thousands of international radio stations on an interactive 3D Earth globe",
+    "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
+    "description": "Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Radio renders an interactive GPU-accelerated 3D Earth globe with Natural Earth coastlines and glowing city beacons backed by the open radio-browser.info directory. Filter both the globe and station list by genre (News, Jazz, Rock, Pop, Classical, Electronic, Chill & Lo-Fi, World, Talk, and more), search across stations, countries, and cities, manage a searchable drag-to-reorder Favorites list with 1–9 quick-play slots, and stream reliably over isolated mpv IPC with live ICY track titles and a native bar icon.",
+    "description_de": "Drehe die Erdkugel mit der Maus und höre Live-Radiosender aus aller Welt. Maprisma Radio rendert einen interaktiven GPU-beschleunigten 3D-Globus mit Natural-Earth-Küstenlinien und leuchtenden Sender-Punkten auf Basis des offenen radio-browser.info-Verzeichnisses. Filtere Globus und Senderliste sofort nach Kategorie (Nachrichten, Jazz, Rock, Pop, Klassik, Elektronisch, Chill & Lo-Fi, Welt, Talk u. v. m.), suche nach Sendern, Ländern und Städten, verwalte deine durchsuchbare, per Drag-and-Drop sortierbare Favoritenliste mit 1–9 Schnellstart und streame stabil über isoliertes mpv-IPC mit Live-ICY-Titelanzeige und eigenem Bar-Icon.",
+    "category": "desktop",
+    "categoryLabel": "Desktop Apps",
+    "categoryLabel_de": "Desktop-Apps",
+    "featured": true,
+    "tech": "Flutter · Rust · GLSL · mpv",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Linux"
+    ],
+    "icon": "assets/icons/radio.svg",
+    "github": "https://github.com/maprisma/radio",
+    "releases": "https://github.com/maprisma/radio/releases",
+    "installCmd": "# Clone & install locally (builds the Flutter desktop app, GLSL 3D globe, and Rust bar icon; requires mpv):\ngit clone https://github.com/maprisma/radio.git maprisma-radio\ncd maprisma-radio\n./tools/install-local",
+    "highlights": [
+      "Interactive 3D Earth globe (GLSL raycast shader + Natural Earth 50m coastlines) with mouse-drag inertia, scroll-wheel zoom (up to 6×), double-click fly-to, and pulsing active broadcast beacon",
+      "Thousands of international stations via radio-browser.info with mirror failover, atomic local disk cache, live remote search, and built-in starter stations",
+      "Instant category filtering across both globe and station list: News, Jazz, Rock, Pop, Classical, Electronic, Chill & Lo-Fi, Hip-Hop & Soul, Blues, Metal, Folk & Country, World & Latin, Talk & Culture, and Sports",
+      "Manageable, searchable Favorites sidebar with drag-to-reorder, custom nicknames, Show on globe, Undo on removal, and 1–9 keyboard quick-play",
+      "Isolated system mpv JSON IPC streaming with strict HTTP(S) URL validation, live ICY track titles, codec/bitrate readout, and automatic reconnect backoff",
+      "Native Linux bar icon (SNI tray for Hyprland/KDE Plasma + COSMIC panel applet), see-through/glassy window support, light & dark globe themes, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
+    ],
+    "highlights_de": [
+      "Interaktiver 3D-Globus (GLSL-Raycast-Shader + Natural-Earth-50m-Küstenlinien) mit Maus-Drehung samt Nachlauf, Mausrad-Zoom (bis 6×), Doppelklick-Anflug und pulsierendem Live-Sender-Signal",
+      "Tausende internationale Sender über radio-browser.info mit Spiegelserver-Failover, lokalem Cache, Live-Suche und eingebauter Startliste",
+      "Sofortiger Kategoriefilter für Globus und Senderliste: Nachrichten, Jazz, Rock, Pop, Klassik, Elektronisch, Chill & Lo-Fi, Hip-Hop & Soul, Blues, Metal, Folk & Country, Welt & Latin, Talk & Kultur sowie Sport",
+      "Verwaltbare, durchsuchbare Favoriten-Seitenleiste mit Drag-and-Drop-Sortierung, eigenen Namen, Auf-Globus-zeigen, Rückgängig-Funktion und 1–9 Schnellstart-Tasten",
+      "Isoliertes mpv-JSON-IPC-Streaming mit strikter HTTP(S)-Prüfung, Live-ICY-Titelanzeige, Codec-/Bitraten-Info und automatischer Wiederverbindung",
+      "Natives Linux-Bar-Icon (SNI-Tray für Hyprland/KDE Plasma + COSMIC-Panel-Applet), transparente/Glassy-Fenster, helles & dunkles Globus-Design und 8 Sprachen (DE, EN, FR, ES, IT, PT, NL, PL)"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/radio-globe-012.webp",
+        "caption": "Interactive 3D Earth globe with 4,500+ glowing radio beacons, searchable Favorites rail (1–9 quick-play), category chips, and live ICY track display",
+        "caption_de": "Interaktiver 3D-Globus mit über 4.500 leuchtenden Sender-Punkten, durchsuchbarer Favoritenleiste (1–9 Schnellstart), Kategorie-Chips und Live-ICY-Titelanzeige"
+      },
+      {
+        "src": "assets/screenshots/radio-search-012.webp",
+        "caption": "Unified search and genre filtering narrow both the 3D globe beacons and the virtualized station drawer simultaneously",
+        "caption_de": "Einheitliche Suche und Genre-Filter filtern gleichzeitig die leuchtenden Globus-Punkte und die Senderliste rechts"
+      },
+      {
+        "src": "assets/screenshots/radio-light-012.webp",
+        "caption": "Adaptive Light & Dark cartographic globe themes matching your Maprisma desktop palette and window transparency",
+        "caption_de": "Adaptives helles und dunkles Globus-Design passend zur Maprisma-Desktop-Palette und Fenstertransparenz"
       }
     ]
   },
