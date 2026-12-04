@@ -318,6 +318,71 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
+    "id": "price-watch",
+    "name": "Maprisma Price Watch",
+    "version": "v0.1.1",
+    "repoSlug": "maprisma/price-watch",
+    "tagline": "Watch product prices in the shops you choose and get told when one drops",
+    "tagline_de": "Produktpreise in Shops deiner Wahl im Blick behalten und bei jeder Preissenkung erfahren",
+    "description": "Type a product or an EAN, or paste a shop's product page: Price Watch searches the web, shows each shop's delivered price (price plus shipping, converted to your currency at the European Central Bank's daily rate), and watches the pages you pick for as long as you like, also while its window is closed. Prices come only from the structured data shops put into their pages (JSON-LD, microdata, Open Graph); nothing is guessed. What is known about a shop (domain age, certificate, Impressum, your own warnings) is shown as evidence, never as a verdict, and the optional Ask AI only proposes products: Price Watch opens every page itself. No account, no shop logins; your watches and prices stay on your PC.",
+    "description_de": "Tippe ein Produkt oder eine EAN ein oder füge die Produktseite eines Shops ein: Price Watch sucht im Web, zeigt für jeden Shop den Lieferpreis (Preis plus Versand, zum Tageskurs der Europäischen Zentralbank in deine Währung umgerechnet) und beobachtet die Seiten, die du auswählst, so lange du willst, auch bei geschlossenem Fenster. Preise stammen nur aus den strukturierten Daten der Shopseiten (JSON-LD, Microdata, Open Graph); nichts wird geraten. Was über einen Shop bekannt ist (Alter der Domain, Zertifikat, Impressum, eigene Warnungen), erscheint als Hinweis, nie als Urteil, und das optionale Ask AI schlägt nur Produkte vor: Price Watch öffnet jede Seite selbst. Kein Konto, kein Shop-Login; deine Watches und Preise bleiben auf deinem PC.",
+    "category": "desktop",
+    "categoryLabel": "Desktop Apps",
+    "categoryLabel_de": "Desktop-Apps",
+    "featured": true,
+    "tech": "Flutter · Dart · Rust",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Linux"
+    ],
+    "icon": "assets/icons/price-watch.svg",
+    "github": "https://github.com/maprisma/price-watch",
+    "releases": "https://github.com/maprisma/price-watch/releases",
+    "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/price-watch/releases), the app window only:\nsha256sum -c Maprisma-Price-Watch-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Price-Watch-*-x86_64.AppImage\n./Maprisma-Price-Watch-*-x86_64.AppImage\n# Or from source, with bar icon and background checks (Flutter, Dart, cargo):\ngit clone https://github.com/maprisma/price-watch.git maprisma-price-watch\ncd maprisma-price-watch\nFLUTTER=/path/to/flutter/bin tools/install-local",
+    "highlights": [
+      "Search, see, pick: type a product, an EAN, or a shop's product page, tick the offers that show your product, and press Watch selected",
+      "Wishes in the same line, read locally in 8 languages: “with PayPal”, “within 3 days”, “for 3 months”, “notify me below 300 €”",
+      "Fair comparison by delivered price in your area's currency (ECB daily rates), with delivery time, payment methods, and stock as the shop's page states them",
+      "Shop evidence, never a verdict: domain age (RDAP), certificate, Impressum, warnings you attach, and lookup links",
+      "Background checks by a systemd user timer, each watch at its own interval, with one desktop notification for price drops; bar icon as KDE/Hyprland tray and COSMIC applet",
+      "Web search via DuckDuckGo, plus Brave Search, Google, or your SearXNG server with your own keys; optional Ask AI with the helper chosen in Maprisma Settings",
+      "Polite and local: https only, robots.txt honoured, one request per shop at a time; watches and prices stay in a local database"
+    ],
+    "highlights_de": [
+      "Suchen, sehen, auswählen: Produkt, EAN oder Produktseite eines Shops eingeben, die passenden Angebote ankreuzen und Ausgewählte beobachten drücken",
+      "Wünsche in derselben Zeile, lokal in 8 Sprachen gelesen: „mit PayPal“, „innerhalb von 3 Tagen“, „für 3 Monate“, „melde dich unter 300 €“",
+      "Fairer Vergleich nach Lieferpreis in der Währung deines Gebiets (EZB-Tageskurse), mit Lieferzeit, Zahlungsarten und Lagerstand, wie die Shopseite sie nennt",
+      "Hinweise zum Shop, nie ein Urteil: Alter der Domain (RDAP), Zertifikat, Impressum, eigene Warnungen und Links zum Nachschlagen",
+      "Prüfung im Hintergrund per systemd-Benutzer-Timer, jede Watch in ihrem eigenen Takt, mit einer Desktop-Benachrichtigung bei Preissenkungen; Leisten-Icon als KDE/Hyprland-Tray und COSMIC-Applet",
+      "Websuche über DuckDuckGo, mit eigenen Schlüsseln auch Brave Search, Google oder dein SearXNG-Server; optional Ask AI mit dem in Maprisma Settings gewählten Helfer",
+      "Rücksichtsvoll und lokal: nur https, robots.txt wird beachtet, eine Anfrage pro Shop zur Zeit; Watches und Preise bleiben in einer lokalen Datenbank"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/price-watch-watches-011.webp",
+        "caption": "Your watches with the best delivered price, the latest drop, and the shops of the selected watch (demo data)",
+        "caption_de": "Deine Watches mit dem besten Lieferpreis, der letzten Preissenkung und den Shops der gewählten Watch (Demodaten)"
+      },
+      {
+        "src": "assets/screenshots/price-watch-search-011.webp",
+        "caption": "One line with your wishes: web results with delivered prices, an accessory flagged, nothing ticked for you",
+        "caption_de": "Eine Zeile mit deinen Wünschen: Web-Treffer mit Lieferpreisen, ein Zubehörteil markiert, nichts vorab angekreuzt"
+      },
+      {
+        "src": "assets/screenshots/price-watch-evidence-011.webp",
+        "caption": "Shop evidence: what was found, what could not be checked, and links to look it up yourself",
+        "caption_de": "Hinweise zum Shop: was gefunden wurde, was nicht geprüft werden konnte, und Links zum Selbstnachschlagen"
+      },
+      {
+        "src": "assets/screenshots/price-watch-ask-ai-011.webp",
+        "caption": "Ask AI proposes products for a vague wish; Price Watch reads every page itself",
+        "caption_de": "Ask AI schlägt Produkte für einen ungefähren Wunsch vor; Price Watch liest jede Seite selbst"
+      }
+    ]
+  },
+  {
     "id": "wlan-monitor",
     "name": "Maprisma WLAN Monitor",
     "version": "v0.2.0",
