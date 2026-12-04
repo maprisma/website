@@ -124,7 +124,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "theme",
     "name": "Maprisma Theme",
-    "version": "v0.8.6",
+    "version": "v0.8.7",
     "repoSlug": "maprisma/theme",
     "tagline": "Unified theme manager, custom palette builder & workspace presets",
     "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
@@ -320,7 +320,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "price-watch",
     "name": "Maprisma Price Watch",
-    "version": "v0.1.3",
+    "version": "v0.1.4",
     "repoSlug": "maprisma/price-watch",
     "tagline": "Watch product prices in the shops you choose and get told when one drops",
     "tagline_de": "Produktpreise in Shops deiner Wahl im Blick behalten und bei jeder Preissenkung erfahren",
@@ -615,7 +615,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "launcher",
     "name": "Maprisma Launcher",
-    "version": "v0.5.5",
+    "version": "v0.5.6",
     "repoSlug": "maprisma/launcher",
     "tagline": "Theme-aware app launcher, AI package advisor, live shortcut map & dock",
     "tagline_de": "Theme-passender App-Starter, KI-Paketberater, Live-Tastenkarte & Dock",
@@ -676,7 +676,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "playground",
     "name": "Maprisma Playground",
-    "version": "v0.4.6",
+    "version": "v0.4.7",
     "repoSlug": "maprisma/playground",
     "tagline": "Benchmark, pit head-to-head, and play chess with your AI agents & LLMs",
     "tagline_de": "KI-Agenten & lokale LLMs testen, blind vergleichen und im Schach fordern",
