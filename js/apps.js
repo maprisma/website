@@ -180,7 +180,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "chords",
     "name": "Maprisma Chords",
-    "version": "v1.7.10",
+    "version": "v1.7.12",
     "repoSlug": "maprisma/chords",
     "tagline": "Chords, tabs, notation, Beat & Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song",
     "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
@@ -203,7 +203,7 @@ window.MAPRISMA_APPS = [
     "installCmd": "# Clone & install locally (builds the pure-Rust audio/MIR engine, Flutter desktop app, and tray icon):\ngit clone https://github.com/maprisma/chords.git maprisma-chords\ncd maprisma-chords\n./tools/install-local",
     "highlights": [
       "New in 1.6: real time signature detection (2/4–7/8, e.g. Take Five in 5/4), a Rhythm Practice page with a sample-accurate Rust sequencer, 14 grooves and 10 percussion kits (Acoustic, Cajón, Latin, Jazz Brushes, 808, Woodblock, Tabla, Djembe, Darbuka, Taiko), song rhythm extraction, Ask AI presets and free Web Rhythm Packs, plus a hideable Practice sidebar",
-      "Animated Guitar, Violin & Bass Tuner with live PipeWire microphone YIN pitch detection and Karplus–Strong / bowed reference tones",
+      "Animated Guitar, Violin & Bass Tuner with live PipeWire microphone pitch detection (hybrid YIN + spectral: no octave jumps, no mains hum) and Karplus–Strong / bowed reference tones",
       "Pure-Rust audio & MIR engine with bundled neural instrument tagger (no ffmpeg or yt-dlp)",
       "Live Beat timeline lane alongside multi-instrument lanes (Guitar, Keys, Saxophone, Trumpet, Flute, Violin, Bass, Drums) with per-channel mute",
       "Switchable Guitar, Piano & 4-string Bass chord diagrams and standard notation (treble 8vb, concert treble & bass F-clef)",
@@ -212,7 +212,7 @@ window.MAPRISMA_APPS = [
     ],
     "highlights_de": [
       "Neu in 1.6: echte Taktart-Erkennung (2/4–7/8, z. B. Take Five in 5/4), Rhythmus-Übung mit samplegenauem Rust-Sequenzer, 14 Grooves und 10 Percussion-Sets (Akustik, Cajón, Latin, Jazz-Besen, 808, Woodblock, Tabla, Djembe, Darbuka, Taiko), Rhythmus aus Songs übernehmen, KI-Presets und kostenlose Web-Rhythmuspakete sowie ausblendbare Übungs-Seitenleiste",
-      "Animiertes Stimmgerät für Gitarre, Violine & Bass mit Live-PipeWire-Mikrofon-YIN-Erkennung und authentischen Referenztönen",
+      "Animiertes Stimmgerät für Gitarre, Violine & Bass mit Live-PipeWire-Mikrofon-Tonerkennung (hybrid YIN + spektral: keine Oktavsprünge, kein Netzbrummen) und authentischen Referenztönen",
       "Pure-Rust-Audio- & MIR-Engine mit gebündeltem neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp)",
       "Live-Beat-Zeitachse neben Mehrspur-Spuren (Gitarre, Tasten, Saxophon, Trompete, Flöte, Violine, Bass, Schlagzeug) mit Kanal-Stummschaltung",
       "Umschaltbare Gitarren-, Klavier- & 4-Saiter-Bass-Diagramme und Notenschrift (Gitarren-, Konzert-Violinschlüssel & Bassschlüssel)",
