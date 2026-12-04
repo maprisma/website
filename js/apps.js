@@ -48,7 +48,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "maprisma",
     "name": "Maprisma",
-    "version": "v2.2.2",
+    "version": "v2.2.4",
     "repoSlug": "maprisma/maprisma",
     "tagline": "Your AI agents, local LLMs, models & MCP tools on one visual map",
     "tagline_de": "Deine KI-Agenten, lokalen LLMs, Modelle & MCP-Tools auf einer Karte",
@@ -124,7 +124,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "theme",
     "name": "Maprisma Theme",
-    "version": "v0.8.5",
+    "version": "v0.8.6",
     "repoSlug": "maprisma/theme",
     "tagline": "Unified theme manager, custom palette builder & workspace presets",
     "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
@@ -180,7 +180,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "chords",
     "name": "Maprisma Chords",
-    "version": "v1.7.9",
+    "version": "v1.7.10",
     "repoSlug": "maprisma/chords",
     "tagline": "Chords, tabs, notation, Beat & Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song",
     "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
@@ -260,7 +260,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "radio",
     "name": "Maprisma Radio",
-    "version": "v0.9.8",
+    "version": "v0.9.9",
     "repoSlug": "maprisma/radio",
     "tagline": "Stream thousands of international radio stations on an interactive 3D Earth globe",
     "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
@@ -566,7 +566,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.16.3",
+    "version": "v0.16.4",
     "repoSlug": "maprisma/settings",
     "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
     "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
