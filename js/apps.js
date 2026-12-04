@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:62b3f32450dd)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:34729c18ee0c)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -48,7 +48,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "maprisma",
     "name": "Maprisma",
-    "version": "v2.1.5",
+    "version": "v2.2.1",
     "repoSlug": "maprisma/maprisma",
     "tagline": "Your AI agents, local LLMs, models & MCP tools on one visual map",
     "tagline_de": "Deine KI-Agenten, lokalen LLMs, Modelle & MCP-Tools auf einer Karte",
@@ -124,7 +124,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "theme",
     "name": "Maprisma Theme",
-    "version": "v0.6.2",
+    "version": "v0.8.4",
     "repoSlug": "maprisma/theme",
     "tagline": "Unified theme manager, custom palette builder & workspace presets",
     "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
@@ -180,7 +180,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "chords",
     "name": "Maprisma Chords",
-    "version": "v1.6.5",
+    "version": "v1.7.9",
     "repoSlug": "maprisma/chords",
     "tagline": "Chords, tabs, notation, Beat & Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song",
     "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
@@ -260,7 +260,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "radio",
     "name": "Maprisma Radio",
-    "version": "v0.2.0",
+    "version": "v0.9.8",
     "repoSlug": "maprisma/radio",
     "tagline": "Stream thousands of international radio stations on an interactive 3D Earth globe",
     "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
@@ -320,7 +320,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "price-watch",
     "name": "Maprisma Price Watch",
-    "version": "v0.1.1",
+    "version": "v0.1.2",
     "repoSlug": "maprisma/price-watch",
     "tagline": "Watch product prices in the shops you choose and get told when one drops",
     "tagline_de": "Produktpreise in Shops deiner Wahl im Blick behalten und bei jeder Preissenkung erfahren",
@@ -566,12 +566,12 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.12.2",
+    "version": "v0.16.2",
     "repoSlug": "maprisma/settings",
     "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
     "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
-    "description": "The central control hub for the Maprisma family and your Linux desktop. Install, update, and cleanly remove any Maprisma app, manage your other installed apps, place panel and tray icons on COSMIC, KDE Plasma, and Maprisma Shell, and see and change every keyboard shortcut of your desktop on one Shortcuts page — on Hyprland, KDE Plasma, and COSMIC alike. Shared Ask AI rules, Voice, Notifications, Presets, and Optimize live here too.",
-    "description_de": "Die zentrale Steuerung für alle Maprisma-Apps und deinen Linux-Desktop. Installiere, aktualisiere und entferne Maprisma-Apps per Klick, verwalte deine übrigen Programme, platziere Leisten- und Tray-Symbole unter COSMIC, KDE Plasma und Maprisma Shell und sieh und ändere alle Tastenkürzel deines Desktops auf einer Seite — unter Hyprland, KDE Plasma und COSMIC. Gemeinsame Ask-AI-Regeln, Spracheingabe, Benachrichtigungen, Presets und Optimieren gibt es hier auch.",
+    "description": "The central control hub for the Maprisma family and your Linux desktop. Install, update, and cleanly remove any Maprisma app, manage your other installed apps, place panel and tray icons on COSMIC, KDE Plasma, and Maprisma Shell, check desktop compatibility automatically after COSMIC, KDE, Hyprland, or CachyOS upgrades, and see and change every keyboard shortcut of your desktop on one Shortcuts page. Shared Ask AI rules, Appearance, Voice, Notifications, Presets, and Optimize live here too.",
+    "description_de": "Die zentrale Steuerung für alle Maprisma-Apps und deinen Linux-Desktop. Installiere, aktualisiere und entferne Maprisma-Apps per Klick, verwalte deine übrigen Programme, platziere Leisten- und Tray-Symbole unter COSMIC, KDE Plasma und Maprisma Shell, prüfe die Desktop-Kompatibilität automatisch nach COSMIC-, KDE-, Hyprland- oder CachyOS-Upgrades und ändere alle Tastenkürzel auf einer Seite. Gemeinsame Ask-AI-Regeln, Darstellung, Spracheingabe, Benachrichtigungen, Presets und Optimieren gibt es hier auch.",
     "category": "desktop",
     "categoryLabel": "Desktop Apps",
     "categoryLabel_de": "Desktop-Apps",
@@ -588,16 +588,16 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/settings/releases",
     "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/settings/releases):\nsha256sum -c Maprisma-Settings-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Settings-*-x86_64.AppImage\n./Maprisma-Settings-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/settings.git maprisma-settings\ncd maprisma-settings\n./tools/install-local",
     "highlights": [
-      "New in 0.12: Shortcuts page lists every desktop shortcut with readable names — add, change, switch off, and test them",
-      "Shortcuts work on Hyprland, KDE Plasma (kglobalaccel), and COSMIC, saved in the desktop's own settings",
+      "New in 0.16: Background Desktop Compatibility Monitor checks installed Maprisma apps after COSMIC, KDE, Hyprland, or CachyOS upgrades and distinguishes Update available from Update needed",
+      "Shortcuts page lists every desktop shortcut with readable names across Hyprland, KDE Plasma (kglobalaccel), and COSMIC",
       "One-click install & atomic updates for all Maprisma apps",
-      "Panel & system tray icon placement + shared Ask AI safety rules"
+      "Panel & system tray icon placement + shared Appearance, Ask AI safety rules, and Voice settings"
     ],
     "highlights_de": [
-      "Neu in 0.12: Die Seite Tastenkürzel zeigt alle Kürzel des Desktops mit lesbaren Namen — hinzufügen, ändern, abschalten und testen",
-      "Tastenkürzel funktionieren unter Hyprland, KDE Plasma (kglobalaccel) und COSMIC und werden in den Einstellungen des Desktops gespeichert",
+      "Neu in 0.16: Hintergrund-Kompatibilitätsprüfung für installierte Maprisma-Apps nach COSMIC-, KDE-, Hyprland- oder CachyOS-Upgrades mit klarer Unterscheidung zwischen Update verfügbar und Update nötig",
+      "Die Seite Tastenkürzel zeigt alle Kürzel des Desktops mit lesbaren Namen unter Hyprland, KDE Plasma (kglobalaccel) und COSMIC",
       "1-Klick-Installation & atomare Updates für alle Maprisma-Apps",
-      "Leisten- und System-Tray-Icons + gemeinsame Ask-AI-Sicherheitsregeln"
+      "Leisten- und System-Tray-Icons + gemeinsame Darstellungs-, Ask-AI- und Spracheingabe-Einstellungen"
     ],
     "screenshots": [
       {
@@ -615,7 +615,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "launcher",
     "name": "Maprisma Launcher",
-    "version": "v0.4.1",
+    "version": "v0.5.4",
     "repoSlug": "maprisma/launcher",
     "tagline": "Theme-aware app launcher, AI package advisor, live shortcut map & dock",
     "tagline_de": "Theme-passender App-Starter, KI-Paketberater, Live-Tastenkarte & Dock",
@@ -676,7 +676,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "playground",
     "name": "Maprisma Playground",
-    "version": "v0.3.1",
+    "version": "v0.4.5",
     "repoSlug": "maprisma/playground",
     "tagline": "Benchmark, pit head-to-head, and play chess with your AI agents & LLMs",
     "tagline_de": "KI-Agenten & lokale LLMs testen, blind vergleichen und im Schach fordern",
