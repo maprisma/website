@@ -48,7 +48,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "maprisma",
     "name": "Maprisma",
-    "version": "v2.2.1",
+    "version": "v2.2.2",
     "repoSlug": "maprisma/maprisma",
     "tagline": "Your AI agents, local LLMs, models & MCP tools on one visual map",
     "tagline_de": "Deine KI-Agenten, lokalen LLMs, Modelle & MCP-Tools auf einer Karte",
@@ -124,7 +124,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "theme",
     "name": "Maprisma Theme",
-    "version": "v0.8.4",
+    "version": "v0.8.5",
     "repoSlug": "maprisma/theme",
     "tagline": "Unified theme manager, custom palette builder & workspace presets",
     "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
@@ -320,7 +320,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "price-watch",
     "name": "Maprisma Price Watch",
-    "version": "v0.1.2",
+    "version": "v0.1.3",
     "repoSlug": "maprisma/price-watch",
     "tagline": "Watch product prices in the shops you choose and get told when one drops",
     "tagline_de": "Produktpreise in Shops deiner Wahl im Blick behalten und bei jeder Preissenkung erfahren",
@@ -566,7 +566,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.16.2",
+    "version": "v0.16.3",
     "repoSlug": "maprisma/settings",
     "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
     "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
@@ -615,7 +615,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "launcher",
     "name": "Maprisma Launcher",
-    "version": "v0.5.4",
+    "version": "v0.5.5",
     "repoSlug": "maprisma/launcher",
     "tagline": "Theme-aware app launcher, AI package advisor, live shortcut map & dock",
     "tagline_de": "Theme-passender App-Starter, KI-Paketberater, Live-Tastenkarte & Dock",
@@ -676,7 +676,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "playground",
     "name": "Maprisma Playground",
-    "version": "v0.4.5",
+    "version": "v0.4.6",
     "repoSlug": "maprisma/playground",
     "tagline": "Benchmark, pit head-to-head, and play chess with your AI agents & LLMs",
     "tagline_de": "KI-Agenten & lokale LLMs testen, blind vergleichen und im Schach fordern",
