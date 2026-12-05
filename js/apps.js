@@ -389,8 +389,8 @@ window.MAPRISMA_APPS = [
     "repoSlug": "maprisma/ai-monitor",
     "tagline": "See what your AI assistants are working on — across Claude Code, Antigravity, Gemini CLI, OpenCode, and more",
     "tagline_de": "Sieh auf einen Blick, woran deine KI-Assistenten arbeiten — für Claude Code, Antigravity, Gemini CLI, OpenCode und mehr",
-    "description": "Connect your AI assistants on a visual radial map and follow live tasks, daily summaries, searchable history, and time, token, and payment-type breakdowns in plain language — without code snippets or prompts. AI Monitor makes no network connections, runs a write-only stdio MCP server by default (history read access is off unless switched on in Settings), scrubs credentials before saving, and shares its SQLite database cleanly with the Omarchy plugin.",
-    "description_de": "Verbinde deine KI-Assistenten auf einer visuellen Karte und verfolge laufende Aufgaben, Tagesübersichten, durchsuchbaren Verlauf sowie Zeit-, Token- und Abrechnungs-Auswertungen in klarer Alltagssprache — ohne Code oder Prompts. AI Monitor baut keine Netzwerkverbindungen auf, startet einen standardmäßig nur schreibenden stdio-MCP-Server (Lesezugriff auf den Verlauf ist standardmäßig aus), bereinigt Zugangsdaten vor dem Speichern und teilt sich die SQLite-Datenbank nahtlos mit dem Omarchy-Plugin.",
+    "description": "Connect your AI assistants on a visual radial map and follow live tasks, daily summaries, searchable history, and time, token, and payment-type breakdowns in plain language — without code snippets or prompts. AI Monitor makes no network connections, runs a write-only stdio MCP server by default (history read access is off unless switched on in Settings), redacts common secret patterns (API keys, tokens, passwords) before saving, and shares its SQLite database cleanly with the Omarchy plugin.",
+    "description_de": "Verbinde deine KI-Assistenten auf einer visuellen Karte und verfolge laufende Aufgaben, Tagesübersichten, durchsuchbaren Verlauf sowie Zeit-, Token- und Abrechnungs-Auswertungen in klarer Alltagssprache — ohne Code oder Prompts. AI Monitor baut keine Netzwerkverbindungen auf, startet einen standardmäßig nur schreibenden stdio-MCP-Server (Lesezugriff auf den Verlauf ist standardmäßig aus), entfernt gängige Geheimnismuster (API-Schlüssel, Token, Passwörter) vor dem Speichern und teilt sich die SQLite-Datenbank nahtlos mit dem Omarchy-Plugin.",
     "category": "ai",
     "categoryLabel": "AI & Voice",
     "categoryLabel_de": "KI & Sprache",
@@ -405,18 +405,18 @@ window.MAPRISMA_APPS = [
     "icon": "assets/icons/ai-monitor.svg",
     "github": "https://github.com/maprisma/ai-monitor",
     "releases": "https://github.com/maprisma/ai-monitor/releases",
-    "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/ai-monitor/releases):\nsha256sum -c Maprisma-AI-Monitor-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Monitor-*-x86_64.AppImage\n./Maprisma-AI-Monitor-*-x86_64.AppImage\n# Or extract the release archive (includes COSMIC applet & KDE/Hyprland tray):\nsha256sum -c maprisma-ai-monitor-*-x86_64.tar.gz.sha256\ntar -xzf maprisma-ai-monitor-*-x86_64.tar.gz",
+    "installCmd": "# Release archive (recommended — installs app, COSMIC applet & KDE/Hyprland tray):\nsha256sum -c maprisma-ai-monitor-*-x86_64.tar.gz.sha256\ntar -xzf maprisma-ai-monitor-*-x86_64.tar.gz && cd maprisma-ai-monitor-*\n./install.sh\n# Or portable AppImage (add `tray` for the KDE/Hyprland system-tray icon):\nsha256sum -c Maprisma-AI-Monitor-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Monitor-*-x86_64.AppImage\n./Maprisma-AI-Monitor-*-x86_64.AppImage",
     "highlights": [
       "Visual radial Map: drag or click to connect 8 AI assistants (Claude Code, Antigravity, Gemini CLI, OpenCode, Copilot CLI, LM Studio; guided setup for Codex & Goose) with exact-span edits and one-click Undo",
       "Live Today view, searchable History with Markdown export, and Stats by agent, topic, and payment type",
-      "Native stdio MCP server: write-only by default, per-request opt-in for reading history, automatic credential redaction, and topic mute switches",
+      "Native stdio MCP server: write-only by default, per-request opt-in for reading history, redacts common secret patterns (API keys, tokens, passwords) before saving, and topic mute switches",
       "Optional bar icons included: COSMIC panel applet and KDE Plasma / Hyprland system-tray icon that highlight while an agent is working",
       "Full COSMIC, KDE Plasma, and Hyprland theme & window-transparency support in 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
     ],
     "highlights_de": [
       "Visuelle Karte: per Ziehen oder Klick bis zu 8 KI-Assistenten verbinden (Claude Code, Antigravity, Gemini CLI, OpenCode, Copilot CLI, LM Studio; geführte Einrichtung für Codex & Goose) mit zielgenauer Bearbeitung und 1-Klick-Undo",
       "Live-Tagesansicht, durchsuchbarer Verlauf mit Markdown-Export sowie Statistiken nach Agent, Thema und Zahlungsart",
-      "Nativer stdio-MCP-Server: standardmäßig nur schreibend, Lesezugriff per Schalter je Anfrage, automatische Bereinigung von Zugangsdaten und Themen-Stummschaltung",
+      "Nativer stdio-MCP-Server: standardmäßig nur schreibend, Lesezugriff per Schalter je Anfrage, entfernt gängige Geheimnismuster (API-Schlüssel, Token, Passwörter) vor dem Speichern und Themen-Stummschaltung",
       "Optionale Leisten-Icons inklusive: COSMIC-Panel-Applet und KDE-Plasma-/Hyprland-Systembereich-Symbol, die bei aktiven Agenten aufleuchten",
       "Volle COSMIC-, KDE-Plasma- und Hyprland-Unterstützung für Design & Fenstertransparenz in 8 Sprachen (EN, DE, FR, ES, IT, PT, NL, PL)"
     ],
