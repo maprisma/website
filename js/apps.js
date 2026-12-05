@@ -48,7 +48,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "maprisma",
     "name": "Maprisma",
-    "version": "v2.2.5",
+    "version": "v2.2.7",
     "repoSlug": "maprisma/maprisma",
     "tagline": "Your AI agents, local LLMs, models & MCP tools on one visual map",
     "tagline_de": "Deine KI-Agenten, lokalen LLMs, Modelle & MCP-Tools auf einer Karte",
@@ -124,7 +124,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "theme",
     "name": "Maprisma Theme",
-    "version": "v0.8.7",
+    "version": "v0.8.8",
     "repoSlug": "maprisma/theme",
     "tagline": "Unified theme manager, custom palette builder & workspace presets",
     "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
@@ -180,7 +180,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "chords",
     "name": "Maprisma Chords",
-    "version": "v1.7.14",
+    "version": "v1.7.15",
     "repoSlug": "maprisma/chords",
     "tagline": "Chords, tabs, notation, Beat & Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song",
     "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
@@ -260,7 +260,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "radio",
     "name": "Maprisma Radio",
-    "version": "v0.9.11",
+    "version": "v0.9.12",
     "repoSlug": "maprisma/radio",
     "tagline": "Stream thousands of international radio stations on an interactive 3D Earth globe",
     "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
@@ -320,7 +320,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "price-watch",
     "name": "Maprisma Price Watch",
-    "version": "v0.1.4",
+    "version": "v0.1.5",
     "repoSlug": "maprisma/price-watch",
     "tagline": "Watch product prices in the shops you choose and get told when one drops",
     "tagline_de": "Produktpreise in Shops deiner Wahl im Blick behalten und bei jeder Preissenkung erfahren",
@@ -566,7 +566,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.16.4",
+    "version": "v0.16.5",
     "repoSlug": "maprisma/settings",
     "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
     "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
@@ -615,7 +615,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "launcher",
     "name": "Maprisma Launcher",
-    "version": "v0.5.7",
+    "version": "v0.5.8",
     "repoSlug": "maprisma/launcher",
     "tagline": "Theme-aware app launcher, AI package advisor, live shortcut map & dock",
     "tagline_de": "Theme-passender App-Starter, KI-Paketberater, Live-Tastenkarte & Dock",
@@ -676,7 +676,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "playground",
     "name": "Maprisma Playground",
-    "version": "v0.4.7",
+    "version": "v0.4.8",
     "repoSlug": "maprisma/playground",
     "tagline": "Benchmark, pit head-to-head, and play chess with your AI agents & LLMs",
     "tagline_de": "KI-Agenten & lokale LLMs testen, blind vergleichen und im Schach fordern",
@@ -893,7 +893,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "addons",
     "name": "Maprisma Add-ons",
-    "version": "v2.2.5",
+    "version": "v2.2.7",
     "repoSlug": "maprisma/maprisma-addons",
     "tagline": "Cryptographically signed, data-only agent & LLM adapters for Maprisma",
     "tagline_de": "Kryptografisch signierte, reine Daten-Adapter für Agenten & lokale LLMs",
