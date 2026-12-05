@@ -48,7 +48,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "maprisma",
     "name": "Maprisma",
-    "version": "v2.2.7",
+    "version": "v2.2.8",
     "repoSlug": "maprisma/maprisma",
     "tagline": "Your AI agents, local LLMs, models & MCP tools on one visual map",
     "tagline_de": "Deine KI-Agenten, lokalen LLMs, Modelle & MCP-Tools auf einer Karte",
@@ -893,7 +893,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "addons",
     "name": "Maprisma Add-ons",
-    "version": "v2.2.7",
+    "version": "v2.2.8",
     "repoSlug": "maprisma/maprisma-addons",
     "tagline": "Cryptographically signed, data-only agent & LLM adapters for Maprisma",
     "tagline_de": "Kryptografisch signierte, reine Daten-Adapter für Agenten & lokale LLMs",
