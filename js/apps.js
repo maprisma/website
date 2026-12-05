@@ -383,6 +383,62 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
+    "id": "ai-monitor",
+    "name": "Maprisma AI Monitor",
+    "version": "v0.1.0",
+    "repoSlug": "maprisma/ai-monitor",
+    "tagline": "See what your AI assistants are working on — across Claude Code, Antigravity, Gemini CLI, OpenCode, and more",
+    "tagline_de": "Sieh auf einen Blick, woran deine KI-Assistenten arbeiten — für Claude Code, Antigravity, Gemini CLI, OpenCode und mehr",
+    "description": "Connect your AI assistants on a visual radial map and follow live tasks, daily summaries, searchable history, and time, token, and payment-type breakdowns in plain language — without code snippets or prompts. AI Monitor makes no network connections, runs a write-only stdio MCP server by default (history read access is off unless switched on in Settings), scrubs credentials before saving, and shares its SQLite database cleanly with the Omarchy plugin.",
+    "description_de": "Verbinde deine KI-Assistenten auf einer visuellen Karte und verfolge laufende Aufgaben, Tagesübersichten, durchsuchbaren Verlauf sowie Zeit-, Token- und Abrechnungs-Auswertungen in klarer Alltagssprache — ohne Code oder Prompts. AI Monitor baut keine Netzwerkverbindungen auf, startet einen standardmäßig nur schreibenden stdio-MCP-Server (Lesezugriff auf den Verlauf ist standardmäßig aus), bereinigt Zugangsdaten vor dem Speichern und teilt sich die SQLite-Datenbank nahtlos mit dem Omarchy-Plugin.",
+    "category": "ai",
+    "categoryLabel": "AI & Voice",
+    "categoryLabel_de": "KI & Sprache",
+    "featured": true,
+    "tech": "Flutter · Dart · Rust",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Linux"
+    ],
+    "icon": "assets/icons/ai-monitor.svg",
+    "github": "https://github.com/maprisma/ai-monitor",
+    "releases": "https://github.com/maprisma/ai-monitor/releases",
+    "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/ai-monitor/releases):\nsha256sum -c Maprisma-AI-Monitor-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Monitor-*-x86_64.AppImage\n./Maprisma-AI-Monitor-*-x86_64.AppImage\n# Or extract the release archive (includes COSMIC applet & KDE/Hyprland tray):\nsha256sum -c maprisma-ai-monitor-*-x86_64.tar.gz.sha256\ntar -xzf maprisma-ai-monitor-*-x86_64.tar.gz",
+    "highlights": [
+      "Visual radial Map: drag or click to connect 8 AI assistants (Claude Code, Antigravity, Gemini CLI, OpenCode, Copilot CLI, LM Studio; guided setup for Codex & Goose) with exact-span edits and one-click Undo",
+      "Live Today view, searchable History with Markdown export, and Stats by agent, topic, and payment type",
+      "Native stdio MCP server: write-only by default, per-request opt-in for reading history, automatic credential redaction, and topic mute switches",
+      "Optional bar icons included: COSMIC panel applet and KDE Plasma / Hyprland system-tray icon that highlight while an agent is working",
+      "Full COSMIC, KDE Plasma, and Hyprland theme & window-transparency support in 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
+    ],
+    "highlights_de": [
+      "Visuelle Karte: per Ziehen oder Klick bis zu 8 KI-Assistenten verbinden (Claude Code, Antigravity, Gemini CLI, OpenCode, Copilot CLI, LM Studio; geführte Einrichtung für Codex & Goose) mit zielgenauer Bearbeitung und 1-Klick-Undo",
+      "Live-Tagesansicht, durchsuchbarer Verlauf mit Markdown-Export sowie Statistiken nach Agent, Thema und Zahlungsart",
+      "Nativer stdio-MCP-Server: standardmäßig nur schreibend, Lesezugriff per Schalter je Anfrage, automatische Bereinigung von Zugangsdaten und Themen-Stummschaltung",
+      "Optionale Leisten-Icons inklusive: COSMIC-Panel-Applet und KDE-Plasma-/Hyprland-Systembereich-Symbol, die bei aktiven Agenten aufleuchten",
+      "Volle COSMIC-, KDE-Plasma- und Hyprland-Unterstützung für Design & Fenstertransparenz in 8 Sprachen (EN, DE, FR, ES, IT, PT, NL, PL)"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/ai-monitor-map.webp",
+        "caption": "Radial agent map with live active indicators, connection controls, and per-agent payment type (demo data)",
+        "caption_de": "Radiale Agenten-Karte mit Live-Status, Verbindungssteuerung und Zahlungsart pro Agent (Demodaten)"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-today.webp",
+        "caption": "Today view showing running tasks on the left and finished plain-language summaries on the right",
+        "caption_de": "Heute-Ansicht mit laufenden Aufgaben links und fertigen Zusammenfassungen in Alltagssprache rechts"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-stats.webp",
+        "caption": "Stats view with daily stacked activity bars, time by agent and topic, and payment-type breakdown",
+        "caption_de": "Statistik-Ansicht mit gestapelter Tagesaktivität, Zeit nach Agent und Thema sowie Abrechnungsübersicht"
+      }
+    ]
+  },
+  {
     "id": "wlan-monitor",
     "name": "Maprisma WLAN Monitor",
     "version": "v0.2.0",
