@@ -180,7 +180,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "chords",
     "name": "Maprisma Chords",
-    "version": "v1.7.13",
+    "version": "v1.7.14",
     "repoSlug": "maprisma/chords",
     "tagline": "Chords, tabs, notation, Beat & Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song",
     "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
@@ -260,7 +260,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "radio",
     "name": "Maprisma Radio",
-    "version": "v0.9.10",
+    "version": "v0.9.11",
     "repoSlug": "maprisma/radio",
     "tagline": "Stream thousands of international radio stations on an interactive 3D Earth globe",
     "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
@@ -615,7 +615,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "launcher",
     "name": "Maprisma Launcher",
-    "version": "v0.5.6",
+    "version": "v0.5.7",
     "repoSlug": "maprisma/launcher",
     "tagline": "Theme-aware app launcher, AI package advisor, live shortcut map & dock",
     "tagline_de": "Theme-passender App-Starter, KI-Paketberater, Live-Tastenkarte & Dock",
