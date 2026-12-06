@@ -622,7 +622,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.17.1",
+    "version": "v0.17.3",
     "repoSlug": "maprisma/settings",
     "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
     "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
@@ -644,14 +644,14 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/settings/releases",
     "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/settings/releases):\nsha256sum -c Maprisma-Settings-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Settings-*-x86_64.AppImage\n./Maprisma-Settings-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/settings.git maprisma-settings\ncd maprisma-settings\n./tools/install-local",
     "highlights": [
-      "New in 0.17: the sidebar is grouped by topic (Apps & Windows, Network, Appearance & Style, Input & Output, AI & Voice, System); drag groups and pages, make, rename, fold or delete groups",
+      "New in 0.17: the sidebar is grouped by topic (Apps & Windows, Network, Appearance & Style, Input & Output, AI & Voice, System) with a symbol per group; drag groups and pages, make, rename, fold or delete groups; resize the sidebar, which scrolls sideways when names are long",
       "New in 0.16: Background Desktop Compatibility Monitor checks installed Maprisma apps after COSMIC, KDE, Hyprland, or CachyOS upgrades and distinguishes Update available from Update needed",
       "Shortcuts page lists every desktop shortcut with readable names across Hyprland, KDE Plasma (kglobalaccel), and COSMIC",
       "One-click install & atomic updates for all Maprisma apps",
       "Panel & system tray icon placement + shared Appearance, Ask AI safety rules, and Voice settings"
     ],
     "highlights_de": [
-      "Neu in 0.17: Die Seitenleiste ist nach Themen gruppiert (Apps & Fenster, Netzwerk, Erscheinungsbild & Stil, Eingabe & Ausgabe, KI & Sprache, System); Gruppen und Seiten per Drag & Drop verschieben, Gruppen anlegen, umbenennen, einklappen oder löschen",
+      "Neu in 0.17: Die Seitenleiste ist nach Themen gruppiert (Apps & Fenster, Netzwerk, Erscheinungsbild & Stil, Eingabe & Ausgabe, KI & Sprache, System), mit einem Symbol je Gruppe; Gruppen und Seiten per Drag & Drop verschieben, Gruppen anlegen, umbenennen, einklappen oder löschen; die Seitenleiste ist in der Breite verstellbar und scrollt seitlich bei langen Namen",
       "Neu in 0.16: Hintergrund-Kompatibilitätsprüfung für installierte Maprisma-Apps nach COSMIC-, KDE-, Hyprland- oder CachyOS-Upgrades mit klarer Unterscheidung zwischen Update verfügbar und Update nötig",
       "Die Seite Tastenkürzel zeigt alle Kürzel des Desktops mit lesbaren Namen unter Hyprland, KDE Plasma (kglobalaccel) und COSMIC",
       "1-Klick-Installation & atomare Updates für alle Maprisma-Apps",
