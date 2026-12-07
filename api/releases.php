@@ -103,6 +103,12 @@ $defaultSlugs = [
     'maprisma/playground',
     'maprisma/dictation',
     'maprisma/notifier',
+    'maprisma/control',
+    'maprisma/clipboard',
+    'maprisma/home',
+    'maprisma/narrator',
+    'maprisma/video-translator',
+    'maprisma/my-apps',
     'maprisma/shell',
     'maprisma/icons',
     'maprisma/maprisma-addons',
@@ -274,7 +280,7 @@ if ($orgRes['status'] === 403 || $orgRes['status'] === 429) {
         }
         $reposMeta[$slug]['stars'] = isset($repo['stargazers_count']) ? (int) $repo['stargazers_count'] : 0;
 
-        if (empty($repo['archived']) && !in_array($slug, $slugsToCheck, true) && count($slugsToCheck) < 35) {
+        if (empty($repo['archived']) && !in_array($slug, $slugsToCheck, true) && count($slugsToCheck) < 50) {
             $slugsToCheck[] = $slug;
         }
     }
@@ -313,6 +319,26 @@ if (!$rateLimited) {
                 $reposMeta[$slug]['releaseUrl'] = 'https://github.com/maprisma/maprisma-addons/releases';
             } elseif (!empty($res['data']['html_url'])) {
                 $reposMeta[$slug]['releaseUrl'] = (string) $res['data']['html_url'];
+            }
+            if (!empty($res['data']['assets']) && is_array($res['data']['assets'])) {
+                $assetsOut = [];
+                foreach ($res['data']['assets'] as $asset) {
+                    if (!is_array($asset) || empty($asset['name']) || empty($asset['browser_download_url'])) {
+                        continue;
+                    }
+                    $entry = [
+                        'name' => (string) $asset['name'],
+                        'size' => isset($asset['size']) ? (int) $asset['size'] : 0,
+                        'url'  => (string) $asset['browser_download_url'],
+                    ];
+                    if (!empty($asset['digest']) && is_string($asset['digest']) && preg_match('/^sha256:([a-fA-F0-9]{64})$/', $asset['digest'], $dm)) {
+                        $entry['sha256'] = strtolower($dm[1]);
+                    }
+                    $assetsOut[] = $entry;
+                }
+                if (!empty($assetsOut)) {
+                    $reposMeta[$slug]['assets'] = $assetsOut;
+                }
             }
         }
     }

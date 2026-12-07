@@ -119,6 +119,13 @@ else
     [[ -f "${php_file}" ]] && cp -p "${php_file}" "${STAGE_DIR}/api/"
   done
   shopt -u nullglob
+  if [[ -L "${SITE_ROOT}/api/compat.json" ]]; then
+    echo "Refusing symlink: api/compat.json" >&2
+    exit 2
+  fi
+  if [[ -f "${SITE_ROOT}/api/compat.json" ]]; then
+    cp -p "${SITE_ROOT}/api/compat.json" "${STAGE_DIR}/api/compat.json"
+  fi
   if [[ -L "${SITE_ROOT}/api/cache/.htaccess" ]]; then
     echo "Refusing symlink: api/cache/.htaccess" >&2
     exit 2
@@ -136,7 +143,7 @@ fi
 while IFS= read -r -d '' entry; do
   rel="${entry#"${STAGE_DIR}/"}"
   case "${rel}" in
-    index.html|legal.html|robots.txt|sitemap.xml|.htaccess|api|api/cache|api/cache/.htaccess)
+    index.html|legal.html|robots.txt|sitemap.xml|.htaccess|api|api/compat.json|api/cache|api/cache/.htaccess)
       ;;
     api/*.php)
       base_rel="$(basename "${rel}")"

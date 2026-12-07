@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T13:04:03.891628Z",
+  "generated_at": "2026-12-07T14:00:00Z",
   "tested_baselines": {
     "cosmic": {
       "cosmic-session": "1:1.12.0-1.1",
@@ -9,8 +9,8 @@
       "cosmic-applets": "1:1.12.0-1.1"
     },
     "kde": {
-      "plasma-desktop": "6.8.3-1.1",
-      "kwin": "6.8.3-3.1",
+      "plasma-desktop": "6.8.4-1.1",
+      "kwin": "6.8.4-1.1",
       "kglobalaccel": "6.32.0-1.1"
     },
     "hyprland": {
@@ -27,74 +27,5 @@
       "openssl": "4.1.1-1.1"
     }
   },
-  "advisories": [
-    {
-      "id": "cosmic-1.12-libcosmic-applets",
-      "severity": "warning",
-      "status": "investigating",
-      "desktops": [
-        "cosmic"
-      ],
-      "trigger": {
-        "package": "cosmic-comp",
-        "min_version": "1.12.0",
-        "max_version": null
-      },
-      "affected_apps": [
-        {
-          "id": "control",
-          "fixed_in": null
-        },
-        {
-          "id": "launcher",
-          "fixed_in": null
-        },
-        {
-          "id": "bluetooth",
-          "fixed_in": null
-        },
-        {
-          "id": "hue",
-          "fixed_in": null
-        },
-        {
-          "id": "llm",
-          "fixed_in": null
-        },
-        {
-          "id": "wlan",
-          "fixed_in": null
-        },
-        {
-          "id": "display",
-          "fixed_in": null
-        },
-        {
-          "id": "notifier",
-          "fixed_in": null
-        },
-        {
-          "id": "clipboard",
-          "fixed_in": null
-        },
-        {
-          "id": "dictation",
-          "fixed_in": null
-        },
-        {
-          "id": "settings",
-          "fixed_in": null
-        }
-      ],
-      "title": {
-        "en": "COSMIC 1.12 panel applet compatibility check",
-        "de": "COSMIC 1.12 Panel-Applet-Kompatibilität"
-      },
-      "hint": {
-        "en": "COSMIC upgraded to 1.12 while current Maprisma Rust applets target libcosmic 1.11. Check for Maprisma app updates if panel applets misbehave.",
-        "de": "COSMIC wurde auf 1.12 aktualisiert, während aktuelle Maprisma-Rust-Applets noch libcosmic 1.11 nutzen. Prüfe auf Maprisma-App-Updates, falls Panel-Applets Probleme zeigen."
-      },
-      "published_at": "2026-12-03T13:56:00.000Z"
-    }
-  ]
+  "advisories": []
 }
