@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:34729c18ee0c)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:c63b8e5643ac)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -8,8 +8,8 @@ window.MAPRISMA_SITE = {
   "defaultCols": 2,
   "layoutStyle": "bento",
   "motion": "lively",
-  "heroAppId": "maprisma",
-  "heroScreenshot": "assets/screenshots/maprisma-map.webp",
+  "heroAppId": "ai-monitor",
+  "heroScreenshot": "assets/screenshots/ai-monitor-history.webp",
   "categories": [
     {
       "id": "all",
@@ -46,14 +46,74 @@ window.MAPRISMA_SITE = {
 
 window.MAPRISMA_APPS = [
   {
+    "id": "ai-monitor",
+    "name": "Maprisma AI Journal",
+    "version": "v0.3.3",
+    "repoSlug": "maprisma/ai-monitor",
+    "tagline": "Track what your AI agents work on — live map, collapsible topic cards, timelines & local stats",
+    "tagline_de": "Sieh, woran deine KI-Agenten arbeiten — Live-Karte, klappbare Themenkarten, Zeitachsen & lokale Statistiken",
+    "description": "A local-first activity monitor and MCP server for your AI coding assistants (Claude Code, Antigravity, Pi, Gemini CLI, OpenCode, Codex, Goose, Copilot CLI, and LM Studio). Connect agents by dragging them onto the visual map, watch running tasks with live clocks on Today, review History with per-day timelines and collapsible topic group cards that summarize related tasks at a glance, and explore Stats with daily charts, collapsible By topic & By group breakdowns, custom topic-group rules, and Markdown/CSV export — stored privately in local SQLite with a COSMIC panel applet and tray icon.",
+    "description_de": "Ein lokaler Aktivitätsmonitor und MCP-Server für deine KI-Assistenten (Claude Code, Antigravity, Pi, Gemini CLI, OpenCode, Codex, Goose, Copilot CLI und LM Studio). Verbinde Agenten per Drag-and-Drop auf der visuellen Karte, verfolge laufende Aufgaben live unter Heute, durchsuche den Verlauf mit Tages-Zeitachsen und klappbaren Themengruppen-Karten, die verwandte Aufgaben übersichtlich bündeln, und analysiere Statistiken nach Agent, Thema und Gruppe samt eigenen Regeln sowie Markdown-/CSV-Export — alles privat in lokalem SQLite inklusive COSMIC-Panel-Applet und Leistensymbol.",
+    "category": "ai",
+    "categoryLabel": "AI & Voice",
+    "categoryLabel_de": "KI & Sprache",
+    "featured": true,
+    "tech": "Flutter · Dart · SQLite · Rust · MCP",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Linux",
+      "Windows"
+    ],
+    "icon": "assets/icons/ai-monitor.svg",
+    "github": "https://github.com/maprisma/ai-monitor",
+    "releases": "https://github.com/maprisma/ai-monitor/releases",
+    "installCmd": "# Download the latest AppImage from GitHub Releases, verify & run:\nsha256sum -c Maprisma-AI-Monitor-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Monitor-*-x86_64.AppImage\n./Maprisma-AI-Monitor-*-x86_64.AppImage",
+    "highlights": [
+      "New in 0.2.8: collapsible topic group cards in Today, History, and Stats → By topic keep busy days clean and scannable",
+      "Visual agent map with one-click & drag-to-connect MCP setup (including Pi and dynamic add-on agents) + full Undo",
+      "Custom topic groups & rules, per-day 2-lane timelines, payment-type tracking, and Markdown/CSV export",
+      "100% local SQLite storage, 8 interface languages, COSMIC panel applet & KDE/Hyprland tray icon"
+    ],
+    "highlights_de": [
+      "Neu in 0.2.8: klappbare Themengruppen-Karten in Heute, Verlauf und Statistik → Nach Thema sorgen für klare Übersicht",
+      "Visuelle Agenten-Karte mit 1-Klick- & Drag-and-Drop-MCP-Verbindung (inkl. Pi und dynamischer Add-on-Agenten) samt Rückgängig",
+      "Eigene Themengruppen & Regeln, 2-spurige Tages-Zeitachsen, Kosten-/Abo-Übersicht und Markdown-/CSV-Export",
+      "100 % lokale SQLite-Datenbank, 8 Sprachen, COSMIC-Panel-Applet & KDE/Hyprland-Leistensymbol"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/ai-monitor-history.webp",
+        "caption": "History — per-day timelines and collapsible topic group cards summarizing related tasks",
+        "caption_de": "Verlauf — Tages-Zeitachsen und klappbare Themengruppen-Karten für verwandte Aufgaben"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-today.webp",
+        "caption": "Today — live running tasks on the left, finished tasks grouped into collapsible topic cards on the right",
+        "caption_de": "Heute — laufende Aufgaben links, erledigte Aufgaben rechts in klappbaren Themenkarten"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-stats.webp",
+        "caption": "Stats — daily stacked activity chart, By agent, collapsible By topic, and By group breakdowns",
+        "caption_de": "Statistik — tägliches Aktivitätsdiagramm sowie Aufschlüsselungen nach Agent, Thema und Gruppe"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-map.webp",
+        "caption": "Agent Map — drag any AI assistant (including Pi, Claude Code, OpenCode) onto AI Monitor to connect",
+        "caption_de": "Agenten-Karte — beliebigen KI-Assistenten (inkl. Pi, Claude Code, OpenCode) zum Verbinden auf AI Monitor ziehen"
+      }
+    ]
+  },
+  {
     "id": "maprisma",
     "name": "Maprisma",
-    "version": "v2.2.8",
+    "version": "v2.3.0",
     "repoSlug": "maprisma/maprisma",
-    "tagline": "Your AI agents, local LLMs, models & MCP tools on one visual map",
-    "tagline_de": "Deine KI-Agenten, lokalen LLMs, Modelle & MCP-Tools auf einer Karte",
-    "description": "See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) to local LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP servers, and skill folders — and plan and run whole projects with a team of agents on the Projects tab, the AI Project Center: a lead, implementers and a read-only reviewer, with your approval before anything runs. Live agent activity reporting, an opt-in local activity log, SHA-256 verified installs, security checks, and full Undo.",
-    "description_de": "Sieh, verbinde und nutze dein gesamtes lokales und Cloud-KI-Setup. Ziehe eine Linie, um Coding-Agenten (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) mit lokalen LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP-Servern und Skill-Ordnern zu verknüpfen — und plane und führe ganze Projekte mit einem Team aus Agenten im Projekte-Tab aus, dem AI Project Center: Leitung, Umsetzung und ein Prüfer nur mit Lesezugriff, und nichts läuft ohne deine Freigabe. Dazu Live-Aktivitätsberichte, ein optionales lokales Aktivitätsprotokoll, SHA-256-geprüfte Installationen, Sicherheitscheck und Rückgängig-Funktion.",
+    "tagline": "Your AI agents, ACP tools, local LLMs, models & MCP servers on one visual map",
+    "tagline_de": "Deine KI-Agenten, ACP-Tools, lokalen LLMs, Modelle & MCP-Server auf einer Karte",
+    "description": "See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) to local LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP servers, and skill folders — with read-only Agent Client Protocol (ACP) readiness & editor client detection across Zed, Neovim, JetBrains, VS Code, and Cursor. Plan and run projects in the AI Project Center with isolated per-run Git worktrees, cross-agent USD budgets, interactive ACP live permission brokering architecture, SHA-256 verified installs, security checks, and full Undo.",
+    "description_de": "Sieh, verbinde und nutze dein gesamtes lokales und Cloud-KI-Setup. Ziehe eine Linie, um Coding-Agenten (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) mit lokalen LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP-Servern und Skill-Ordnern zu verknüpfen — inklusive reiner Lese-Erkennung für Agent Client Protocol (ACP) und konfigurierte Editor-Clients wie Zed, Neovim, JetBrains, VS Code und Cursor. Plane und starte Projekte im AI Project Center mit isolierten Git-Worktrees pro Lauf, Budget-Limits in USD, interaktiver ACP-Live-Berechtigungssteuerung, SHA-256-geprüften Installationen, Sicherheitscheck und vollem Undo.",
     "category": "ai",
     "categoryLabel": "AI & Voice",
     "categoryLabel_de": "KI & Sprache",
@@ -64,40 +124,46 @@ window.MAPRISMA_APPS = [
       "KDE Plasma",
       "Hyprland",
       "Linux",
-      "macOS"
+      "macOS",
+      "Windows"
     ],
     "icon": "assets/icons/maprisma.svg",
     "github": "https://github.com/maprisma/maprisma",
     "releases": "https://github.com/maprisma/maprisma/releases",
     "installCmd": "# Download the latest release archive from GitHub Releases, verify & install:\nsha256sum -c maprisma-*-x86_64.tar.gz.sha256\ntar -xzf maprisma-*-x86_64.tar.gz && cd maprisma-*\n./install.sh",
     "highlights": [
-      "New in 2.1.5: run projects on a schedule — daily, on chosen weekdays or every few hours, even while Maprisma is closed",
-      "New in 2.1.5: drag and drop to move cards and boxes, Ctrl+Up/Down, and a list of every keyboard shortcut",
-      "AI Project Center: plan & run projects with a team of agents, approved by you",
+      "New in 2.3.0: Agent Client Protocol (ACP) readiness & editor client detection (Zed, Neovim, JetBrains, VS Code, Cursor) plus hardened live permission broker architecture",
+      "New in 2.3.0: per-run isolated Git worktrees, cross-agent USD budgets, and modal keyboard & WCAG accessibility improvements",
+      "AI Project Center: plan & run projects with a team of agents on a schedule or interactively, approved by you",
       "Draw-to-connect 2D/3D map with live preview & Undo",
       "Live agent activity reports & opt-in local activity log (TXT/JSON/MCP)",
       "SHA-256 verified local LLM downloads & per-agent security check",
-      "Also available for macOS (Apple Silicon)"
+      "Available as Linux tarball & AppImage, plus macOS (Apple Silicon) and Windows"
     ],
     "highlights_de": [
-      "Neu in 2.1.5: Projekte nach Zeitplan ausführen — täglich, an gewählten Wochentagen oder alle paar Stunden, auch wenn Maprisma geschlossen ist",
-      "Neu in 2.1.5: Karten und Boxen per Drag & Drop verschieben, Strg+Hoch/Runter und eine Liste aller Tastenkürzel",
-      "AI Project Center: Projekte mit einem Agenten-Team planen & ausführen, mit deiner Freigabe",
+      "Neu in 2.3.0: Erkennung für Agent Client Protocol (ACP) und Editor-Clients (Zed, Neovim, JetBrains, VS Code, Cursor) sowie gehärtete Live-Berechtigungssteuerung",
+      "Neu in 2.3.0: isolierte Git-Worktrees pro Lauf, projektweite USD-Budgets und Verbesserungen bei Fokusführung & WCAG-Barrierefreiheit",
+      "AI Project Center: Projekte mit einem Agenten-Team nach Zeitplan oder interaktiv planen & ausführen, mit deiner Freigabe",
       "Verbinden per Linie auf der 2D-/3D-Karte mit Vorschau & Undo",
       "Live-Aktivitätsberichte & optionales lokales Aktivitätsprotokoll (TXT/JSON/MCP)",
       "SHA-256-geprüfte lokale LLM-Downloads & Sicherheitscheck pro Agent",
-      "Auch für macOS (Apple Silicon) verfügbar"
+      "Verfügbar als Linux-Archiv & AppImage sowie für macOS (Apple Silicon) und Windows"
     ],
     "screenshots": [
       {
         "src": "assets/screenshots/maprisma-projects-tab.webp",
-        "caption": "The Projects tab with a project open, next to the AI Map",
-        "caption_de": "Der Projekte-Tab mit einem geöffneten Projekt, neben der KI-Karte"
+        "caption": "The Projects tab showing Needs permission, worktree & budget status next to AI Map",
+        "caption_de": "Der Projekte-Tab mit Status „Berechtigung nötig“, Worktree- und Budget-Überblick neben der KI-Karte"
       },
       {
         "src": "assets/screenshots/maprisma-project-center.webp",
-        "caption": "AI Project Center: a project's goal, its plan and its team of agents",
-        "caption_de": "AI Project Center: Ziel, Plan und Agenten-Team eines Projekts"
+        "caption": "AI Project Center: live ACP permission brokering (Allow once, Allow for run, Deny)",
+        "caption_de": "AI Project Center: Live-ACP-Berechtigungssteuerung (Einmal erlauben, Für Lauf erlauben, Ablehnen)"
+      },
+      {
+        "src": "assets/screenshots/maprisma-acp-details.webp",
+        "caption": "Agent Details: ACP readiness badge and detected editor clients (Zed, Neovim, VS Code)",
+        "caption_de": "Agenten-Details: ACP-Status-Badge und erkannte Editor-Clients (Zed, Neovim, VS Code)"
       },
       {
         "src": "assets/screenshots/maprisma-map.webp",
@@ -124,7 +190,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "theme",
     "name": "Maprisma Theme",
-    "version": "v0.8.8",
+    "version": "v0.6.2",
     "repoSlug": "maprisma/theme",
     "tagline": "Unified theme manager, custom palette builder & workspace presets",
     "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
@@ -180,7 +246,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "chords",
     "name": "Maprisma Chords",
-    "version": "v1.7.15",
+    "version": "v1.7.24",
     "repoSlug": "maprisma/chords",
     "tagline": "Chords, tabs, notation, Beat & Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song",
     "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
@@ -195,7 +261,8 @@ window.MAPRISMA_APPS = [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "Linux"
+      "Linux",
+      "Windows"
     ],
     "icon": "assets/icons/chords.svg",
     "github": "https://github.com/maprisma/chords",
@@ -203,7 +270,7 @@ window.MAPRISMA_APPS = [
     "installCmd": "# Clone & install locally (builds the pure-Rust audio/MIR engine, Flutter desktop app, and tray icon):\ngit clone https://github.com/maprisma/chords.git maprisma-chords\ncd maprisma-chords\n./tools/install-local",
     "highlights": [
       "New in 1.6: real time signature detection (2/4–7/8, e.g. Take Five in 5/4), a Rhythm Practice page with a sample-accurate Rust sequencer, 14 grooves and 10 percussion kits (Acoustic, Cajón, Latin, Jazz Brushes, 808, Woodblock, Tabla, Djembe, Darbuka, Taiko), song rhythm extraction, Ask AI presets and free Web Rhythm Packs, plus a hideable Practice sidebar",
-      "Animated Guitar, Violin & Bass Tuner with live PipeWire microphone pitch detection (hybrid YIN + spectral: no octave jumps, no mains hum) and Karplus–Strong / bowed reference tones",
+      "Animated Guitar, Violin & Bass Tuner with live PipeWire microphone YIN pitch detection and Karplus–Strong / bowed reference tones",
       "Pure-Rust audio & MIR engine with bundled neural instrument tagger (no ffmpeg or yt-dlp)",
       "Live Beat timeline lane alongside multi-instrument lanes (Guitar, Keys, Saxophone, Trumpet, Flute, Violin, Bass, Drums) with per-channel mute",
       "Switchable Guitar, Piano & 4-string Bass chord diagrams and standard notation (treble 8vb, concert treble & bass F-clef)",
@@ -212,7 +279,7 @@ window.MAPRISMA_APPS = [
     ],
     "highlights_de": [
       "Neu in 1.6: echte Taktart-Erkennung (2/4–7/8, z. B. Take Five in 5/4), Rhythmus-Übung mit samplegenauem Rust-Sequenzer, 14 Grooves und 10 Percussion-Sets (Akustik, Cajón, Latin, Jazz-Besen, 808, Woodblock, Tabla, Djembe, Darbuka, Taiko), Rhythmus aus Songs übernehmen, KI-Presets und kostenlose Web-Rhythmuspakete sowie ausblendbare Übungs-Seitenleiste",
-      "Animiertes Stimmgerät für Gitarre, Violine & Bass mit Live-PipeWire-Mikrofon-Tonerkennung (hybrid YIN + spektral: keine Oktavsprünge, kein Netzbrummen) und authentischen Referenztönen",
+      "Animiertes Stimmgerät für Gitarre, Violine & Bass mit Live-PipeWire-Mikrofon-YIN-Erkennung und authentischen Referenztönen",
       "Pure-Rust-Audio- & MIR-Engine mit gebündeltem neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp)",
       "Live-Beat-Zeitachse neben Mehrspur-Spuren (Gitarre, Tasten, Saxophon, Trompete, Flöte, Violine, Bass, Schlagzeug) mit Kanal-Stummschaltung",
       "Umschaltbare Gitarren-, Klavier- & 4-Saiter-Bass-Diagramme und Notenschrift (Gitarren-, Konzert-Violinschlüssel & Bassschlüssel)",
@@ -260,7 +327,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "radio",
     "name": "Maprisma Radio",
-    "version": "v0.9.12",
+    "version": "v0.10.6",
     "repoSlug": "maprisma/radio",
     "tagline": "Stream thousands of international radio stations on an interactive 3D Earth globe",
     "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
@@ -275,7 +342,8 @@ window.MAPRISMA_APPS = [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "Linux"
+      "Linux",
+      "Windows"
     ],
     "icon": "assets/icons/radio.svg",
     "github": "https://github.com/maprisma/radio",
@@ -314,127 +382,6 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/radio-light-012.webp",
         "caption": "Adaptive Light & Dark cartographic globe themes matching your Maprisma desktop palette and window transparency",
         "caption_de": "Adaptives helles und dunkles Globus-Design passend zur Maprisma-Desktop-Palette und Fenstertransparenz"
-      }
-    ]
-  },
-  {
-    "id": "price-watch",
-    "name": "Maprisma Price Watch",
-    "version": "v0.1.5",
-    "repoSlug": "maprisma/price-watch",
-    "tagline": "Watch product prices in the shops you choose and get told when one drops",
-    "tagline_de": "Produktpreise in Shops deiner Wahl im Blick behalten und bei jeder Preissenkung erfahren",
-    "description": "Type a product or an EAN, or paste a shop's product page: Price Watch searches the web, shows each shop's delivered price (price plus shipping, converted to your currency at the European Central Bank's daily rate), and watches the pages you pick for as long as you like, also while its window is closed. Prices come only from the structured data shops put into their pages (JSON-LD, microdata, Open Graph); nothing is guessed. What is known about a shop (domain age, certificate, Impressum, your own warnings) is shown as evidence, never as a verdict, and the optional Ask AI only proposes products: Price Watch opens every page itself. No account, no shop logins; your watches and prices stay on your PC.",
-    "description_de": "Tippe ein Produkt oder eine EAN ein oder füge die Produktseite eines Shops ein: Price Watch sucht im Web, zeigt für jeden Shop den Lieferpreis (Preis plus Versand, zum Tageskurs der Europäischen Zentralbank in deine Währung umgerechnet) und beobachtet die Seiten, die du auswählst, so lange du willst, auch bei geschlossenem Fenster. Preise stammen nur aus den strukturierten Daten der Shopseiten (JSON-LD, Microdata, Open Graph); nichts wird geraten. Was über einen Shop bekannt ist (Alter der Domain, Zertifikat, Impressum, eigene Warnungen), erscheint als Hinweis, nie als Urteil, und das optionale Ask AI schlägt nur Produkte vor: Price Watch öffnet jede Seite selbst. Kein Konto, kein Shop-Login; deine Watches und Preise bleiben auf deinem PC.",
-    "category": "desktop",
-    "categoryLabel": "Desktop Apps",
-    "categoryLabel_de": "Desktop-Apps",
-    "featured": true,
-    "tech": "Flutter · Dart · Rust",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland",
-      "Linux"
-    ],
-    "icon": "assets/icons/price-watch.svg",
-    "github": "https://github.com/maprisma/price-watch",
-    "releases": "https://github.com/maprisma/price-watch/releases",
-    "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/price-watch/releases), the app window only:\nsha256sum -c Maprisma-Price-Watch-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Price-Watch-*-x86_64.AppImage\n./Maprisma-Price-Watch-*-x86_64.AppImage\n# Or from source, with bar icon and background checks (Flutter, Dart, cargo):\ngit clone https://github.com/maprisma/price-watch.git maprisma-price-watch\ncd maprisma-price-watch\nFLUTTER=/path/to/flutter/bin tools/install-local",
-    "highlights": [
-      "Search, see, pick: type a product, an EAN, or a shop's product page, tick the offers that show your product, and press Watch selected",
-      "Wishes in the same line, read locally in 8 languages: “with PayPal”, “within 3 days”, “for 3 months”, “notify me below 300 €”",
-      "Fair comparison by delivered price in your area's currency (ECB daily rates), with delivery time, payment methods, and stock as the shop's page states them",
-      "Shop evidence, never a verdict: domain age (RDAP), certificate, Impressum, warnings you attach, and lookup links",
-      "Background checks by a systemd user timer, each watch at its own interval, with one desktop notification for price drops; bar icon as KDE/Hyprland tray and COSMIC applet",
-      "Web search via DuckDuckGo, plus Brave Search, Google, or your SearXNG server with your own keys; optional Ask AI with the helper chosen in Maprisma Settings",
-      "Polite and local: https only, robots.txt honoured, one request per shop at a time; watches and prices stay in a local database"
-    ],
-    "highlights_de": [
-      "Suchen, sehen, auswählen: Produkt, EAN oder Produktseite eines Shops eingeben, die passenden Angebote ankreuzen und Ausgewählte beobachten drücken",
-      "Wünsche in derselben Zeile, lokal in 8 Sprachen gelesen: „mit PayPal“, „innerhalb von 3 Tagen“, „für 3 Monate“, „melde dich unter 300 €“",
-      "Fairer Vergleich nach Lieferpreis in der Währung deines Gebiets (EZB-Tageskurse), mit Lieferzeit, Zahlungsarten und Lagerstand, wie die Shopseite sie nennt",
-      "Hinweise zum Shop, nie ein Urteil: Alter der Domain (RDAP), Zertifikat, Impressum, eigene Warnungen und Links zum Nachschlagen",
-      "Prüfung im Hintergrund per systemd-Benutzer-Timer, jede Watch in ihrem eigenen Takt, mit einer Desktop-Benachrichtigung bei Preissenkungen; Leisten-Icon als KDE/Hyprland-Tray und COSMIC-Applet",
-      "Websuche über DuckDuckGo, mit eigenen Schlüsseln auch Brave Search, Google oder dein SearXNG-Server; optional Ask AI mit dem in Maprisma Settings gewählten Helfer",
-      "Rücksichtsvoll und lokal: nur https, robots.txt wird beachtet, eine Anfrage pro Shop zur Zeit; Watches und Preise bleiben in einer lokalen Datenbank"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/price-watch-watches-011.webp",
-        "caption": "Your watches with the best delivered price, the latest drop, and the shops of the selected watch (demo data)",
-        "caption_de": "Deine Watches mit dem besten Lieferpreis, der letzten Preissenkung und den Shops der gewählten Watch (Demodaten)"
-      },
-      {
-        "src": "assets/screenshots/price-watch-search-011.webp",
-        "caption": "One line with your wishes: web results with delivered prices, an accessory flagged, nothing ticked for you",
-        "caption_de": "Eine Zeile mit deinen Wünschen: Web-Treffer mit Lieferpreisen, ein Zubehörteil markiert, nichts vorab angekreuzt"
-      },
-      {
-        "src": "assets/screenshots/price-watch-evidence-011.webp",
-        "caption": "Shop evidence: what was found, what could not be checked, and links to look it up yourself",
-        "caption_de": "Hinweise zum Shop: was gefunden wurde, was nicht geprüft werden konnte, und Links zum Selbstnachschlagen"
-      },
-      {
-        "src": "assets/screenshots/price-watch-ask-ai-011.webp",
-        "caption": "Ask AI proposes products for a vague wish; Price Watch reads every page itself",
-        "caption_de": "Ask AI schlägt Produkte für einen ungefähren Wunsch vor; Price Watch liest jede Seite selbst"
-      }
-    ]
-  },
-  {
-    "id": "ai-monitor",
-    "name": "Maprisma AI Monitor",
-    "version": "v0.1.0",
-    "repoSlug": "maprisma/ai-monitor",
-    "tagline": "See what your AI assistants are working on — across Claude Code, Antigravity, Gemini CLI, OpenCode, and more",
-    "tagline_de": "Sieh auf einen Blick, woran deine KI-Assistenten arbeiten — für Claude Code, Antigravity, Gemini CLI, OpenCode und mehr",
-    "description": "Connect your AI assistants on a visual radial map and follow live tasks, daily summaries, searchable history, and time, token, and payment-type breakdowns in plain language — without code snippets or prompts. AI Monitor makes no network connections, runs a write-only stdio MCP server by default (history read access is off unless switched on in Settings), redacts common secret patterns (API keys, tokens, passwords) before saving, and shares its SQLite database cleanly with the Omarchy plugin.",
-    "description_de": "Verbinde deine KI-Assistenten auf einer visuellen Karte und verfolge laufende Aufgaben, Tagesübersichten, durchsuchbaren Verlauf sowie Zeit-, Token- und Abrechnungs-Auswertungen in klarer Alltagssprache — ohne Code oder Prompts. AI Monitor baut keine Netzwerkverbindungen auf, startet einen standardmäßig nur schreibenden stdio-MCP-Server (Lesezugriff auf den Verlauf ist standardmäßig aus), entfernt gängige Geheimnismuster (API-Schlüssel, Token, Passwörter) vor dem Speichern und teilt sich die SQLite-Datenbank nahtlos mit dem Omarchy-Plugin.",
-    "category": "ai",
-    "categoryLabel": "AI & Voice",
-    "categoryLabel_de": "KI & Sprache",
-    "featured": true,
-    "tech": "Flutter · Dart · Rust",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland",
-      "Linux"
-    ],
-    "icon": "assets/icons/ai-monitor.svg",
-    "github": "https://github.com/maprisma/ai-monitor",
-    "releases": "https://github.com/maprisma/ai-monitor/releases",
-    "installCmd": "# Release archive (recommended — installs app, COSMIC applet & KDE/Hyprland tray):\nsha256sum -c maprisma-ai-monitor-*-x86_64.tar.gz.sha256\ntar -xzf maprisma-ai-monitor-*-x86_64.tar.gz && cd maprisma-ai-monitor-*\n./install.sh\n# Or portable AppImage (add `tray` for the KDE/Hyprland system-tray icon):\nsha256sum -c Maprisma-AI-Monitor-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Monitor-*-x86_64.AppImage\n./Maprisma-AI-Monitor-*-x86_64.AppImage",
-    "highlights": [
-      "Visual radial Map: drag or click to connect 8 AI assistants (Claude Code, Antigravity, Gemini CLI, OpenCode, Copilot CLI, LM Studio; guided setup for Codex & Goose) with exact-span edits and one-click Undo",
-      "Live Today view, searchable History with Markdown export, and Stats by agent, topic, and payment type",
-      "Native stdio MCP server: write-only by default, per-request opt-in for reading history, redacts common secret patterns (API keys, tokens, passwords) before saving, and topic mute switches",
-      "Optional bar icons included: COSMIC panel applet and KDE Plasma / Hyprland system-tray icon that highlight while an agent is working",
-      "Full COSMIC, KDE Plasma, and Hyprland theme & window-transparency support in 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
-    ],
-    "highlights_de": [
-      "Visuelle Karte: per Ziehen oder Klick bis zu 8 KI-Assistenten verbinden (Claude Code, Antigravity, Gemini CLI, OpenCode, Copilot CLI, LM Studio; geführte Einrichtung für Codex & Goose) mit zielgenauer Bearbeitung und 1-Klick-Undo",
-      "Live-Tagesansicht, durchsuchbarer Verlauf mit Markdown-Export sowie Statistiken nach Agent, Thema und Zahlungsart",
-      "Nativer stdio-MCP-Server: standardmäßig nur schreibend, Lesezugriff per Schalter je Anfrage, entfernt gängige Geheimnismuster (API-Schlüssel, Token, Passwörter) vor dem Speichern und Themen-Stummschaltung",
-      "Optionale Leisten-Icons inklusive: COSMIC-Panel-Applet und KDE-Plasma-/Hyprland-Systembereich-Symbol, die bei aktiven Agenten aufleuchten",
-      "Volle COSMIC-, KDE-Plasma- und Hyprland-Unterstützung für Design & Fenstertransparenz in 8 Sprachen (EN, DE, FR, ES, IT, PT, NL, PL)"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/ai-monitor-map.webp",
-        "caption": "Radial agent map with live active indicators, connection controls, and per-agent payment type (demo data)",
-        "caption_de": "Radiale Agenten-Karte mit Live-Status, Verbindungssteuerung und Zahlungsart pro Agent (Demodaten)"
-      },
-      {
-        "src": "assets/screenshots/ai-monitor-today.webp",
-        "caption": "Today view showing running tasks on the left and finished plain-language summaries on the right",
-        "caption_de": "Heute-Ansicht mit laufenden Aufgaben links und fertigen Zusammenfassungen in Alltagssprache rechts"
-      },
-      {
-        "src": "assets/screenshots/ai-monitor-stats.webp",
-        "caption": "Stats view with daily stacked activity bars, time by agent and topic, and payment-type breakdown",
-        "caption_de": "Statistik-Ansicht mit gestapelter Tagesaktivität, Zeit nach Agent und Thema sowie Abrechnungsübersicht"
       }
     ]
   },
@@ -622,7 +569,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.18.0",
+    "version": "v0.16.0",
     "repoSlug": "maprisma/settings",
     "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
     "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
@@ -644,16 +591,12 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/settings/releases",
     "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/settings/releases):\nsha256sum -c Maprisma-Settings-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Settings-*-x86_64.AppImage\n./Maprisma-Settings-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/settings.git maprisma-settings\ncd maprisma-settings\n./tools/install-local",
     "highlights": [
-      "New in 0.18: a Plugins page lists KDE widgets and KWin scripts, COSMIC applets, Hyprland plugins, Maprisma add-ons, Claude Code plugins, AI skills, MCP servers and Omarchy plugins; switch them on or off, update them or uninstall your own",
-      "New in 0.17: the sidebar is grouped by topic (Apps & Windows, Network, Appearance & Style, Input & Output, AI & Voice, System) with a symbol per group; drag groups and pages, make, rename, fold or delete groups; resize the sidebar, which scrolls sideways when names are long",
       "New in 0.16: Background Desktop Compatibility Monitor checks installed Maprisma apps after COSMIC, KDE, Hyprland, or CachyOS upgrades and distinguishes Update available from Update needed",
       "Shortcuts page lists every desktop shortcut with readable names across Hyprland, KDE Plasma (kglobalaccel), and COSMIC",
       "One-click install & atomic updates for all Maprisma apps",
       "Panel & system tray icon placement + shared Appearance, Ask AI safety rules, and Voice settings"
     ],
     "highlights_de": [
-      "Neu in 0.18: Eine Seite Plugins zeigt KDE-Widgets und KWin-Skripte, COSMIC-Applets, Hyprland-Plugins, Maprisma-Erweiterungen, Claude-Code-Plugins, KI-Skills, MCP-Server und Omarchy-Plugins; ein- und ausschalten, aktualisieren oder eigene deinstallieren",
-      "Neu in 0.17: Die Seitenleiste ist nach Themen gruppiert (Apps & Fenster, Netzwerk, Erscheinungsbild & Stil, Eingabe & Ausgabe, KI & Sprache, System), mit einem Symbol je Gruppe; Gruppen und Seiten per Drag & Drop verschieben, Gruppen anlegen, umbenennen, einklappen oder löschen; die Seitenleiste ist in der Breite verstellbar und scrollt seitlich bei langen Namen",
       "Neu in 0.16: Hintergrund-Kompatibilitätsprüfung für installierte Maprisma-Apps nach COSMIC-, KDE-, Hyprland- oder CachyOS-Upgrades mit klarer Unterscheidung zwischen Update verfügbar und Update nötig",
       "Die Seite Tastenkürzel zeigt alle Kürzel des Desktops mit lesbaren Namen unter Hyprland, KDE Plasma (kglobalaccel) und COSMIC",
       "1-Klick-Installation & atomare Updates für alle Maprisma-Apps",
@@ -675,7 +618,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "launcher",
     "name": "Maprisma Launcher",
-    "version": "v0.5.8",
+    "version": "v0.4.1",
     "repoSlug": "maprisma/launcher",
     "tagline": "Theme-aware app launcher, AI package advisor, live shortcut map & dock",
     "tagline_de": "Theme-passender App-Starter, KI-Paketberater, Live-Tastenkarte & Dock",
@@ -736,7 +679,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "playground",
     "name": "Maprisma Playground",
-    "version": "v0.4.8",
+    "version": "v0.3.1",
     "repoSlug": "maprisma/playground",
     "tagline": "Benchmark, pit head-to-head, and play chess with your AI agents & LLMs",
     "tagline_de": "KI-Agenten & lokale LLMs testen, blind vergleichen und im Schach fordern",
@@ -790,6 +733,65 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
+    "id": "mail",
+    "name": "Maprisma Mail",
+    "version": "v0.11.7",
+    "repoSlug": "maprisma/mail",
+    "tagline": "Fast, keyboard-driven IMAP & JMAP mail client for Linux & Windows",
+    "tagline_de": "Schnelles, tastaturfreundliches IMAP- & JMAP-Mailprogramm für Linux & Windows",
+    "description": "A clean, privacy-first mail client for Linux and Windows built in Flutter on top of the Rust omamail engine. Supports Gmail, Microsoft, Fastmail (JMAP), iCloud, t-online.de, and any IMAP/SMTP server with remote image & tracker blocking, conversation threads, Reading/Original/Plain modes, attachments, 5-second Undo for send and folder actions, Vim-style keyboard shortcuts, Ask AI integration, and automatic light/dark desktop theme matching in 8 languages.",
+    "description_de": "Ein schlankes, datenschutzfreundliches Mail-Programm für Linux und Windows in Flutter auf Basis der Rust-Engine omamail. Unterstützt Gmail, Microsoft, Fastmail (JMAP), iCloud, t-online.de sowie beliebige IMAP/SMTP-Konten mit Nachlade-Schutz für Bilder & Tracker, Konversationsansicht, Lese-/Original-/Klartext-Modi, Anhängen, 5-Sekunden-Rückgängig für Senden und Verschieben, schneller Tastatursteuerung, Ask-AI-Integration und automatischem Hell-/Dunkel-Design in 8 Sprachen.",
+    "category": "desktop",
+    "categoryLabel": "Desktop Apps",
+    "categoryLabel_de": "Desktop-Apps",
+    "featured": true,
+    "tech": "Flutter · Rust (omamail)",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Windows"
+    ],
+    "icon": "assets/icons/mail.svg",
+    "github": "https://github.com/maprisma/mail",
+    "releases": "https://github.com/maprisma/mail/releases",
+    "installCmd": "git clone https://github.com/maprisma/mail.git maprisma-mail\ncd maprisma-mail\n./tools/install-local",
+    "highlights": [
+      "IMAP/SMTP & Fastmail JMAP via Rust omamail backend for Linux & Windows",
+      "Remote tracker & image blocking by default with Reading, Original & Plain modes",
+      "5-second Undo for send, archive, trash, spam & move, plus drag-to-folder and bulk bar",
+      "Full keyboard navigation (j/k, e, r, c, ?), Ask AI, and 8 languages with light & dark themes"
+    ],
+    "highlights_de": [
+      "IMAP/SMTP & Fastmail JMAP über Rust-Backend omamail für Linux & Windows",
+      "Externe Bilder & Tracker standardmäßig blockiert, Lese-/Original-/Klartext-Ansicht",
+      "5-Sekunden-Rückgängig für Senden, Archiv, Papierkorb, Spam & Verschieben sowie Drag-and-Drop",
+      "Komplette Tastatursteuerung (j/k, e, r, c, ?), Ask AI und 8 Sprachen im Hell-/Dunkel-Design"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/mail-inbox-dark.webp",
+        "caption": "Three-pane dark inbox with keyboard shortcuts and multi-account rail",
+        "caption_de": "Übersichtlicher Posteingang im dunklen Design mit Tastenkürzeln und Kontenleiste"
+      },
+      {
+        "src": "assets/screenshots/mail-reader.webp",
+        "caption": "Clean conversation reader with blocked remote images banner",
+        "caption_de": "Konversationsansicht mit Schutz vor extern nachgeladenen Bildern"
+      },
+      {
+        "src": "assets/screenshots/mail-compose.webp",
+        "caption": "Distraction-free reply composer",
+        "caption_de": "Aufgeräumtes Antwort- und Verfassen-Fenster"
+      },
+      {
+        "src": "assets/screenshots/mail-inbox-light.webp",
+        "caption": "Automatic light theme adaptation matching your desktop colors",
+        "caption_de": "Automatische Anpassung an helle Desktop-Farbschemata"
+      }
+    ]
+  },
+  {
     "id": "dictation",
     "name": "Maprisma Dictation",
     "version": "v0.1.0",
@@ -828,6 +830,48 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/dictation-preview.svg",
         "caption": "Top-center aura voice pill and session D-Bus voice service",
         "caption_de": "Schwebendes Sprach-Overlay mit Aura-Ring und lokalem D-Bus-Sprachdienst"
+      }
+    ]
+  },
+  {
+    "id": "screenshot",
+    "name": "Maprisma Screenshot",
+    "version": "v0.1.0",
+    "repoSlug": "maprisma/screenshot",
+    "tagline": "Fast, local Wayland screenshot & OCR tool with bar icon, Ask AI & MCP server",
+    "tagline_de": "Schnelles, lokales Wayland-Screenshot- & OCR-Tool mit Leistensymbol, Ask AI & MCP-Server",
+    "description": "Capture a screen region, active window, or full screen on Wayland (Hyprland, KDE Plasma, COSMIC) and extract text straight into your clipboard with local Tesseract OCR. Includes a StatusNotifierItem bar icon and COSMIC panel applet, an Ask AI assistant panel backed by your shared Maprisma AI helper, 8 interface languages, and a built-in concurrent MCP JSON-RPC 2.0 server (`maprisma-screenshot --mcp`) for coding agents.",
+    "description_de": "Nimm Bildschirmbereiche, aktive Fenster oder den ganzen Bildschirm unter Wayland (Hyprland, KDE Plasma, COSMIC) auf und extrahiere Text direkt per lokalem Tesseract-OCR in die Zwischenablage. Mit StatusNotifierItem-Leistensymbol und COSMIC-Panel-Applet, Ask-AI-Assistent über deinen gemeinsamen Maprisma-KI-Helfer, 8 Oberflächensprachen und integriertem MCP-Server (`maprisma-screenshot --mcp`) für KI-Agenten.",
+    "category": "desktop",
+    "categoryLabel": "Desktop Apps",
+    "categoryLabel_de": "Desktop-Apps",
+    "featured": false,
+    "tech": "Rust · libcosmic · Tesseract OCR",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Linux"
+    ],
+    "icon": "assets/icons/maprisma-screenshot.svg",
+    "github": "https://github.com/maprisma/screenshot",
+    "releases": "https://github.com/maprisma/screenshot/releases",
+    "installCmd": "# Download the latest AppImage from GitHub Releases, verify & run:\nsha256sum -c Maprisma-Screenshot-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Screenshot-*-x86_64.AppImage\n./Maprisma-Screenshot-*-x86_64.AppImage",
+    "highlights": [
+      "One-click Region + OCR: select any area and copy extracted text directly to the Wayland clipboard",
+      "Dual-mode COSMIC panel applet, resizable window & KDE/Hyprland bar icon with quick capture menu",
+      "Ask AI panel (shared Maprisma AI helper) + native MCP stdio server with 7 screenshot & OCR tools"
+    ],
+    "highlights_de": [
+      "Ein-Klick-Bereich + OCR: beliebigen Bereich auswählen und Text direkt in die Zwischenablage kopieren",
+      "COSMIC-Panel-Applet, skalierbares Fenster & KDE/Hyprland-Leistensymbol mit Schnellmenü",
+      "Ask-AI-Panel (gemeinsamer Maprisma-KI-Helfer) + nativer MCP-Server mit 7 Screenshot- & OCR-Tools"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/maprisma-screenshot-main.webp",
+        "caption": "Quick Region + OCR capture, delay & language controls, and screenshot history",
+        "caption_de": "Schnellaufnahme für Bereich + OCR, Verzögerung, OCR-Sprachen und Verlauf"
       }
     ]
   },
@@ -953,7 +997,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "addons",
     "name": "Maprisma Add-ons",
-    "version": "v2.2.8",
+    "version": "v2.1.5",
     "repoSlug": "maprisma/maprisma-addons",
     "tagline": "Cryptographically signed, data-only agent & LLM adapters for Maprisma",
     "tagline_de": "Kryptografisch signierte, reine Daten-Adapter für Agenten & lokale LLMs",
