@@ -6,69 +6,81 @@
 
   const apps = window.MAPRISMA_APPS || [];
   const i18n = window.MAPRISMA_I18N || { en: {}, de: {} };
+  const isWindowsVisitor = /\bWin(dows|32|64|CE)?\b/i.test(navigator.userAgent || navigator.platform || "");
 
-  const MACOS_RELEASES = {
-    maprisma: {
-      repoSlug: "maprisma/macos-maprisma",
-      version: "v0.14.8",
-      github: "https://github.com/maprisma/macos-maprisma",
-      releases: "https://github.com/maprisma/macos-maprisma/releases",
+  const WINDOWS_RELEASES = {
+    "ai-monitor": {
+      releases: "https://github.com/maprisma/ai-monitor/releases",
+      github: "https://github.com/maprisma/ai-monitor",
       installCmd:
-        "# Download Maprisma-macos-arm64.zip & .sha256 from GitHub Releases:\n" +
-        "shasum -a 256 -c Maprisma-macos-arm64.zip.sha256\n" +
-        "unzip Maprisma-macos-arm64.zip\n" +
-        "xattr -cr Maprisma.app\n" +
-        "mv Maprisma.app /Applications/\n" +
-        "# Or build from source on Apple Silicon:\n" +
-        "git clone https://github.com/maprisma/macos-maprisma.git\n" +
-        "cd macos-maprisma && ./install-mac.sh"
+        "# Download Maprisma-AI-Journal-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/ai-monitor/releases\n" +
+        "Expand-Archive Maprisma-AI-Journal-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaAIJournal\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaAIJournal\\maprisma_ai_monitor.exe\""
     },
-    dictation: {
-      repoSlug: "maprisma/macos-dictation",
-      version: "v0.1.0",
-      github: "https://github.com/maprisma/macos-dictation",
-      releases: "https://github.com/maprisma/macos-dictation/releases",
+    maprisma: {
+      releases: "https://github.com/maprisma/maprisma/releases",
+      github: "https://github.com/maprisma/maprisma",
       installCmd:
-        "# Download Maprisma-Dictation-macOS.zip & .sha256 from GitHub Releases:\n" +
-        "shasum -a 256 -c Maprisma-Dictation-macOS.zip.sha256\n" +
-        "unzip Maprisma-Dictation-macOS.zip\n" +
-        'xattr -cr "Maprisma Dictation.app"\n' +
-        'mv "Maprisma Dictation.app" /Applications/\n' +
-        "# Optional local Metal Whisper server:\n" +
-        "brew install whisper-cpp\n" +
-        "# Or build from source on Apple Silicon:\n" +
-        "git clone https://github.com/maprisma/macos-dictation.git\n" +
-        "cd macos-dictation && ./install-mac.sh"
+        "# Download Maprisma-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/maprisma/releases\n" +
+        "Expand-Archive Maprisma-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\Maprisma\"\n" +
+        "& \"$env:LOCALAPPDATA\\Maprisma\\maprisma.exe\""
+    },
+    mail: {
+      releases: "https://github.com/maprisma/mail/releases",
+      github: "https://github.com/maprisma/mail",
+      installCmd:
+        "# Download Maprisma-Mail-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/mail/releases\n" +
+        "Expand-Archive Maprisma-Mail-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaMail\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaMail\\maprisma_mail.exe\""
+    },
+    radio: {
+      releases: "https://github.com/maprisma/radio/releases",
+      github: "https://github.com/maprisma/radio",
+      installCmd:
+        "# Download Maprisma-Audio-Atlas-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/radio/releases\n" +
+        "# (Requires mpv on PATH, e.g. winget install mpv.net or scoop install mpv)\n" +
+        "Expand-Archive Maprisma-Audio-Atlas-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaAudioAtlas\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaAudioAtlas\\maprisma_radio.exe\""
+    },
+    chords: {
+      releases: "https://github.com/maprisma/chords/releases",
+      github: "https://github.com/maprisma/chords",
+      installCmd:
+        "# Download Maprisma-Chords-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/chords/releases\n" +
+        "Expand-Archive Maprisma-Chords-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaChords\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaChords\\maprisma_chords.exe\""
     },
     "llm-monitor": {
-      repoSlug: "maprisma/macos-llm-monitor",
-      version: "v0.2.0",
-      github: "https://github.com/maprisma/macos-llm-monitor",
-      releases: "https://github.com/maprisma/macos-llm-monitor/releases",
+      releases: "https://github.com/maprisma/llm-monitor/releases",
+      github: "https://github.com/maprisma/llm-monitor",
       installCmd:
-        "# Download Maprisma-LLM-Monitor-macOS.zip & .sha256 from GitHub Releases:\n" +
-        "shasum -a 256 -c Maprisma-LLM-Monitor-macOS.zip.sha256\n" +
-        "unzip Maprisma-LLM-Monitor-macOS.zip\n" +
-        'xattr -cr "Maprisma LLM Monitor.app"\n' +
-        'mv "Maprisma LLM Monitor.app" /Applications/\n' +
-        "# Or build from source on Apple Silicon:\n" +
-        "git clone https://github.com/maprisma/macos-llm-monitor.git\n" +
-        "cd macos-llm-monitor && ./install-mac.sh"
+        "# Download Maprisma-LLM-Monitor-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/llm-monitor/releases\n" +
+        "Expand-Archive Maprisma-LLM-Monitor-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaLlmMonitor\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaLlmMonitor\\Maprisma-LLM-Monitor.exe\""
     },
-    "hue-lights": {
-      repoSlug: "maprisma/macos-hue-lights",
-      version: "v1.0.0",
-      github: "https://github.com/maprisma/macos-hue-lights",
-      releases: "https://github.com/maprisma/macos-hue-lights/releases",
+    "bluetooth-monitor": {
+      releases: "https://github.com/maprisma/bluetooth-monitor/releases",
+      github: "https://github.com/maprisma/bluetooth-monitor",
       installCmd:
-        "# Download Maprisma-Lights-macOS.zip & .sha256 from GitHub Releases:\n" +
-        "shasum -a 256 -c Maprisma-Lights-macOS.zip.sha256\n" +
-        "unzip Maprisma-Lights-macOS.zip\n" +
-        'xattr -cr "Maprisma Lights.app"\n' +
-        'mv "Maprisma Lights.app" /Applications/\n' +
-        "# Or build from source on Apple Silicon:\n" +
-        "git clone https://github.com/maprisma/macos-hue-lights.git\n" +
-        "cd macos-hue-lights && ./install-mac.sh"
+        "# Download Maprisma-Bluetooth-Monitor-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/bluetooth-monitor/releases\n" +
+        "Expand-Archive Maprisma-Bluetooth-Monitor-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaBluetoothMonitor\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaBluetoothMonitor\\Maprisma-Bluetooth-Monitor.exe\""
+    },
+    "wlan-monitor": {
+      releases: "https://github.com/maprisma/wlan-monitor/releases",
+      github: "https://github.com/maprisma/wlan-monitor",
+      installCmd:
+        "# Download Maprisma-WLAN-Monitor-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/wlan-monitor/releases\n" +
+        "Expand-Archive Maprisma-WLAN-Monitor-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaWlanMonitor\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaWlanMonitor\\Maprisma-WLAN-Monitor.exe\""
     }
   };
 
@@ -101,9 +113,11 @@
 
   const gridEl = document.getElementById("apps-grid");
   const countEl = document.getElementById("results-count");
+  const toolbarResetBtn = document.getElementById("toolbar-reset-btn");
   const searchInput = document.getElementById("search-input");
   const desktopSelect = document.getElementById("desktop-filter");
   const filterChips = document.querySelectorAll(".filter-chip");
+  const navCatLinks = document.querySelectorAll("[data-nav-cat]");
   const viewButtons = document.querySelectorAll("[data-cols]");
   const langButtons = document.querySelectorAll("[data-lang]");
   const themeSelect = document.getElementById("theme-select");
@@ -129,6 +143,11 @@
   const imCopyBtn = document.getElementById("im-copy");
   const imPlatformTabs = document.getElementById("im-platform-tabs");
   const imPlatformButtons = imPlatformTabs ? imPlatformTabs.querySelectorAll("[data-platform]") : [];
+  const imDirectBox = document.getElementById("im-direct-box");
+  const imDirectName = document.getElementById("im-direct-name");
+  const imDirectSub = document.getElementById("im-direct-sub");
+  const imDirectBtn = document.getElementById("im-direct-btn");
+  const imDirectLabel = document.getElementById("im-direct-label");
   const installModalState = { appId: null, platform: "linux" };
 
   function t(key) {
@@ -225,22 +244,67 @@
     return (live && live.releaseUrl) || app.releases || null;
   }
 
-  function getMacosInfo(appId) {
-    return Object.prototype.hasOwnProperty.call(MACOS_RELEASES, appId) ? MACOS_RELEASES[appId] : null;
+  function getWindowsInfo(appId) {
+    return Object.prototype.hasOwnProperty.call(WINDOWS_RELEASES, appId) ? WINDOWS_RELEASES[appId] : null;
   }
 
-  function getEffectiveMacosVersion(appId) {
-    const mac = getMacosInfo(appId);
-    if (!mac) return "";
-    const live = mac.repoSlug && state.ghMeta[mac.repoSlug];
-    return (live && live.version) || mac.version || "";
+  function formatBytes(bytes) {
+    if (!bytes || typeof bytes !== "number" || bytes <= 0) return "";
+    const mb = bytes / (1024 * 1024);
+    return mb >= 1 ? `${mb.toFixed(1)} MB` : `${Math.round(bytes / 1024)} KB`;
   }
 
-  function getEffectiveMacosReleaseUrl(appId) {
-    const mac = getMacosInfo(appId);
-    if (!mac) return null;
-    const live = mac.repoSlug && state.ghMeta[mac.repoSlug];
-    return (live && live.releaseUrl) || mac.releases || null;
+  function pickBestAsset(app, platform) {
+    const live = app.repoSlug && state.ghMeta[app.repoSlug];
+    const assets = live && Array.isArray(live.assets) ? live.assets : [];
+    if (!assets.length) return null;
+    const usable = assets.filter((a) => a && a.name && a.url && !/\.(sha256|sig|asc|zsync)$/i.test(a.name));
+    if (platform === "windows") {
+      return usable.find((a) => /win/i.test(a.name) && /\.(zip|exe|msi)$/i.test(a.name)) || null;
+    }
+    const linuxAssets = usable.filter((a) => !/win|macos|darwin/i.test(a.name));
+    if (app.id === "maprisma") {
+      return (
+        linuxAssets.find((a) => /\.tar\.gz$/i.test(a.name)) ||
+        linuxAssets.find((a) => /\.appimage$/i.test(a.name)) ||
+        null
+      );
+    }
+    return (
+      linuxAssets.find((a) => /\.appimage$/i.test(a.name)) ||
+      linuxAssets.find((a) => /\.tar\.gz$/i.test(a.name)) ||
+      null
+    );
+  }
+
+  function updateCategoryCounts() {
+    const counts = { all: apps.length };
+    apps.forEach((app) => {
+      if (app.category) counts[app.category] = (counts[app.category] || 0) + 1;
+    });
+    document.querySelectorAll("[data-count-for]").forEach((el) => {
+      const cat = el.dataset.countFor;
+      el.textContent = String(counts[cat] || 0);
+    });
+  }
+
+  function resetAllFilters() {
+    state.category = "all";
+    state.desktop = "all";
+    state.query = "";
+    if (searchInput) searchInput.value = "";
+    if (desktopSelect) desktopSelect.value = "all";
+    setCategoryActive("all");
+    renderCards();
+  }
+
+  function setCategoryActive(cat) {
+    state.category = cat;
+    filterChips.forEach((c) => {
+      const on = c.dataset.category === cat;
+      c.classList.toggle("active", on);
+      c.setAttribute("aria-selected", on ? "true" : "false");
+    });
   }
 
   function getFilteredApps() {
@@ -323,6 +387,10 @@
   function renderCards() {
     if (!gridEl) return;
     const filtered = getFilteredApps();
+    const hasActiveFilter = state.category !== "all" || state.desktop !== "all" || state.query.trim() !== "";
+    if (toolbarResetBtn) {
+      toolbarResetBtn.hidden = !hasActiveFilter;
+    }
     if (countEl) {
       countEl.textContent =
         filtered.length === apps.length
@@ -341,15 +409,7 @@
       `;
       const resetBtn = document.getElementById("reset-filters-btn");
       if (resetBtn) {
-        resetBtn.addEventListener("click", () => {
-          state.category = "all";
-          state.desktop = "all";
-          state.query = "";
-          searchInput.value = "";
-          desktopSelect.value = "all";
-          filterChips.forEach((c) => c.classList.toggle("active", c.dataset.category === "all"));
-          renderCards();
-        });
+        resetBtn.addEventListener("click", resetAllFilters);
       }
       return;
     }
@@ -363,7 +423,19 @@
         const ver = getEffectiveVersion(app);
         const stars = getEffectiveStars(app);
         const relUrl = getEffectiveReleasesUrl(app);
-        const macRelUrl = getEffectiveMacosReleaseUrl(app.id);
+        const winInfo = getWindowsInfo(app.id);
+        const winRelUrl = winInfo ? relUrl || winInfo.releases : null;
+        const preferWin = isWindowsVisitor || state.desktop === "Windows";
+        const directLinux = pickBestAsset(app, "linux");
+        const directWin = winInfo ? pickBestAsset(app, "windows") : null;
+        const primaryAsset = preferWin && directWin ? directWin : directLinux;
+        const primarySize = primaryAsset ? formatBytes(primaryAsset.size) : "";
+        const primaryLabel =
+          preferWin && directWin
+            ? `${t("directDownloadWinBtn")}${primarySize ? ` (${primarySize})` : ""}`
+            : primaryAsset
+              ? `${t("directDownloadBtn")} ${/\.appimage$/i.test(primaryAsset.name) ? "AppImage" : "Archive"}${primarySize ? ` (${primarySize})` : ""}`
+              : "";
         const highlights = appText(app, "highlights") || [];
 
         return `
@@ -418,6 +490,7 @@
                 <div class="card-title-row">
                   <h3 class="card-title">${escapeHtml(app.name)}</h3>
                   <div class="card-badges">
+                    ${app.featured ? `<span class="featured-pill">${escapeHtml(t("featuredBadge"))}</span>` : ""}
                     ${ver ? `<span class="version-pill">${escapeHtml(ver)}</span>` : ""}
                     ${stars !== null && stars > 0 ? `<span class="star-pill">★ ${stars}</span>` : ""}
                     <span class="category-tag">${escapeHtml(appText(app, "categoryLabel"))}</span>
@@ -435,29 +508,48 @@
 
             <div class="card-meta-pills">
               ${(app.desktops || [])
-                .map((d) => `<span class="desktop-pill${d === "macOS" ? " macos-pill" : ""}">${escapeHtml(d)}</span>`)
+                .map((d) => `<span class="desktop-pill${d === "Windows" ? " windows-pill" : ""}">${escapeHtml(d)}</span>`)
                 .join("")}
               <span class="tech-pill">${escapeHtml(app.tech)}</span>
             </div>
 
             <div class="card-actions">
-              <button
-                type="button"
-                class="btn btn-primary"
-                data-action="open-install"
-                data-app-id="${escapeHtml(app.id)}"
-              >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                ${escapeHtml(t("downloadInstallBtn"))}
-              </button>
               ${
-                relUrl
+                primaryAsset
+                  ? `<a
+                      class="btn btn-primary"
+                      href="${escapeHtml(primaryAsset.url)}"
+                      download
+                      data-action="track-download"
+                      data-app-id="${escapeHtml(app.id)}"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                      ${escapeHtml(primaryLabel)}
+                    </a>
+                    <button
+                      type="button"
+                      class="btn btn-secondary"
+                      data-action="open-install"
+                      data-app-id="${escapeHtml(app.id)}"
+                    >${escapeHtml(t("installGuideBtn"))}</button>`
+                  : `<button
+                      type="button"
+                      class="btn btn-primary"
+                      data-action="open-install"
+                      data-app-id="${escapeHtml(app.id)}"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                      ${escapeHtml(t("downloadInstallBtn"))}
+                    </button>`
+              }
+              ${
+                relUrl && !primaryAsset
                   ? `<a class="btn btn-secondary" href="${escapeHtml(relUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("releasesBtn"))} ↗</a>`
                   : ""
               }
               ${
-                macRelUrl
-                  ? `<a class="btn btn-secondary btn-macos" href="${escapeHtml(macRelUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("macosBtn"))} ↗</a>`
+                winRelUrl && !(preferWin && directWin)
+                  ? `<a class="btn btn-secondary btn-windows" href="${escapeHtml(directWin ? directWin.url : winRelUrl)}" ${directWin ? "download" : 'target="_blank" rel="noopener noreferrer"'}>${escapeHtml(t("windowsBtn"))}${directWin ? " ↓" : " ↗"}</a>`
                   : ""
               }
               <a
@@ -694,23 +786,27 @@
   function renderInstallModalContent() {
     const app = apps.find((a) => a.id === installModalState.appId);
     if (!app) return;
-    const mac = getMacosInfo(app.id);
-    const useMacos = Boolean(mac && installModalState.platform === "macos");
+    const win = getWindowsInfo(app.id);
+    const useWindows = Boolean(win && installModalState.platform === "windows");
+    const activePlatform = useWindows ? "windows" : "linux";
 
     if (imPlatformTabs) {
-      imPlatformTabs.style.display = mac ? "inline-flex" : "none";
+      imPlatformTabs.style.display = win ? "inline-flex" : "none";
       imPlatformButtons.forEach((btn) => {
-        const active = btn.dataset.platform === (useMacos ? "macos" : "linux");
+        const p = btn.dataset.platform;
+        if (p === "windows") btn.style.display = win ? "inline-flex" : "none";
+        const active = p === activePlatform;
         btn.classList.toggle("active", active);
         btn.setAttribute("aria-selected", active ? "true" : "false");
       });
     }
 
-    const ver = useMacos ? getEffectiveMacosVersion(app.id) : getEffectiveVersion(app);
-    const relUrl = useMacos ? getEffectiveMacosReleaseUrl(app.id) : getEffectiveReleasesUrl(app);
-    const githubUrl = useMacos ? mac.github : app.github;
-    const installCmd = useMacos ? mac.installCmd : app.installCmd;
-    const platformSuffix = useMacos ? " · macOS" : "";
+    const ver = getEffectiveVersion(app);
+    const relUrl = getEffectiveReleasesUrl(app) || (useWindows ? win.releases : null);
+    const githubUrl = useWindows ? win.github : app.github;
+    const installCmd = useWindows ? win.installCmd : app.installCmd;
+    const platformSuffix = useWindows ? " · Windows" : "";
+    const directAsset = pickBestAsset(app, activePlatform);
 
     imTitle.textContent = `${t("modalInstallPrefix")} ${app.name}${platformSuffix} ${ver ? `(${ver})` : ""}`.trim();
     imDesc.textContent = appText(app, "tagline");
@@ -719,9 +815,22 @@
     imGithubBtn.href = githubUrl;
     imGithubBtn.textContent = t("modalOpenRepo");
 
+    if (imDirectBox && imDirectName && imDirectSub && imDirectBtn && imDirectLabel) {
+      if (directAsset) {
+        const sz = formatBytes(directAsset.size);
+        imDirectName.textContent = directAsset.name;
+        imDirectSub.textContent = `${sz ? `${sz} · ` : ""}${t("sha256Verified")}`;
+        imDirectBtn.href = directAsset.url;
+        imDirectLabel.textContent = useWindows ? t("directDownloadWinBtn") : t("directDownloadBtn");
+        imDirectBox.hidden = false;
+      } else {
+        imDirectBox.hidden = true;
+      }
+    }
+
     if (relUrl) {
       imReleaseBtn.href = relUrl;
-      imReleaseBtn.textContent = useMacos ? t("modalDownloadMacosRelease") : t("modalDownloadRelease");
+      imReleaseBtn.textContent = useWindows ? t("modalDownloadWindowsRelease") : t("modalDownloadRelease");
       imReleaseBtn.style.display = "inline-flex";
     } else {
       imReleaseBtn.style.display = "none";
@@ -731,9 +840,9 @@
   function openInstallModal(appId) {
     const app = apps.find((a) => a.id === appId);
     if (!app) return;
-    const mac = getMacosInfo(appId);
+    const win = getWindowsInfo(appId);
     installModalState.appId = appId;
-    installModalState.platform = mac && state.desktop === "macOS" ? "macos" : "linux";
+    installModalState.platform = win && (state.desktop === "Windows" || isWindowsVisitor) ? "windows" : "linux";
     renderInstallModalContent();
     installModalEl.classList.add("open");
     installModalEl.setAttribute("aria-hidden", "false");
@@ -771,6 +880,8 @@
       } else if (action === "open-install") {
         openInstallModal(appId);
         track({ e: "install", app: appId, lang: state.lang });
+      } else if (action === "track-download") {
+        track({ e: "install", app: appId, lang: state.lang });
       }
     });
   }
@@ -782,11 +893,24 @@
 
   filterChips.forEach((chip) => {
     chip.addEventListener("click", () => {
-      state.category = chip.dataset.category;
-      filterChips.forEach((c) => c.classList.toggle("active", c === chip));
+      setCategoryActive(chip.dataset.category);
       renderCards();
     });
   });
+
+  navCatLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      const cat = link.dataset.navCat;
+      if (cat) {
+        setCategoryActive(cat);
+        renderCards();
+      }
+    });
+  });
+
+  if (toolbarResetBtn) {
+    toolbarResetBtn.addEventListener("click", resetAllFilters);
+  }
 
   if (desktopSelect) {
     desktopSelect.addEventListener("change", () => {
@@ -852,6 +976,14 @@
   });
 
   document.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+      if (searchInput) {
+        e.preventDefault();
+        searchInput.focus();
+        searchInput.select();
+      }
+      return;
+    }
     if (e.key === "Escape") {
       closeModals();
     } else if (lightboxEl && lightboxEl.classList.contains("open")) {
@@ -873,7 +1005,7 @@
 
   imPlatformButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      installModalState.platform = btn.dataset.platform === "macos" ? "macos" : "linux";
+      installModalState.platform = btn.dataset.platform === "windows" ? "windows" : "linux";
       renderInstallModalContent();
     });
   });
@@ -975,6 +1107,8 @@
     });
   }
 
+  if (gridEl) gridEl.classList.toggle("cols-3", state.cols === 3); viewButtons.forEach((b) => b.classList.toggle("active", Number(b.dataset.cols) === state.cols)); // init-cols
+  updateCategoryCounts();
   if (gridEl) gridEl.classList.toggle("cols-3", state.cols === 3); viewButtons.forEach((b) => b.classList.toggle("active", Number(b.dataset.cols) === state.cols)); // init-cols
   applyStaticTranslations();
   renderCards();

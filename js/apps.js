@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:c63b8e5643ac)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:66f8447cb305)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -19,26 +19,26 @@ window.MAPRISMA_SITE = {
     },
     {
       "id": "ai",
-      "label": "AI & Voice",
-      "label_de": "KI & Sprache",
+      "label": "AI & Agents",
+      "label_de": "KI & Agenten",
+      "enabled": true
+    },
+    {
+      "id": "home",
+      "label": "Home & Network",
+      "label_de": "Home & Netzwerk",
+      "enabled": true
+    },
+    {
+      "id": "media",
+      "label": "Media & Mail",
+      "label_de": "Medien & Mail",
       "enabled": true
     },
     {
       "id": "desktop",
-      "label": "Desktop Apps",
-      "label_de": "Desktop-Apps",
-      "enabled": true
-    },
-    {
-      "id": "monitors",
-      "label": "Panel Monitors",
-      "label_de": "Panel-Monitore",
-      "enabled": true
-    },
-    {
-      "id": "shell",
-      "label": "Shell & Windowing",
-      "label_de": "Shell & Fenster",
+      "label": "Desktop & System",
+      "label_de": "Desktop & System",
       "enabled": true
     }
   ]
@@ -48,15 +48,15 @@ window.MAPRISMA_APPS = [
   {
     "id": "ai-monitor",
     "name": "Maprisma AI Journal",
-    "version": "v0.3.3",
+    "version": "v0.3.6",
     "repoSlug": "maprisma/ai-monitor",
-    "tagline": "Track what your AI agents work on — live map, collapsible topic cards, timelines & local stats",
-    "tagline_de": "Sieh, woran deine KI-Agenten arbeiten — Live-Karte, klappbare Themenkarten, Zeitachsen & lokale Statistiken",
-    "description": "A local-first activity monitor and MCP server for your AI coding assistants (Claude Code, Antigravity, Pi, Gemini CLI, OpenCode, Codex, Goose, Copilot CLI, and LM Studio). Connect agents by dragging them onto the visual map, watch running tasks with live clocks on Today, review History with per-day timelines and collapsible topic group cards that summarize related tasks at a glance, and explore Stats with daily charts, collapsible By topic & By group breakdowns, custom topic-group rules, and Markdown/CSV export — stored privately in local SQLite with a COSMIC panel applet and tray icon.",
-    "description_de": "Ein lokaler Aktivitätsmonitor und MCP-Server für deine KI-Assistenten (Claude Code, Antigravity, Pi, Gemini CLI, OpenCode, Codex, Goose, Copilot CLI und LM Studio). Verbinde Agenten per Drag-and-Drop auf der visuellen Karte, verfolge laufende Aufgaben live unter Heute, durchsuche den Verlauf mit Tages-Zeitachsen und klappbaren Themengruppen-Karten, die verwandte Aufgaben übersichtlich bündeln, und analysiere Statistiken nach Agent, Thema und Gruppe samt eigenen Regeln sowie Markdown-/CSV-Export — alles privat in lokalem SQLite inklusive COSMIC-Panel-Applet und Leistensymbol.",
+    "tagline": "A private, plain-language diary for your AI assistants — live map, token stats & energy/water estimates",
+    "tagline_de": "Ein privates, verständliches Tagebuch für deine KI-Assistenten — Live-Karte, Token-Stats & Energie-/Wasserschätzungen",
+    "description": "A standalone Linux and Windows desktop journal and MCP server for your AI assistants (Claude Code, Antigravity, Pi, Gemini CLI, OpenCode, Codex, Goose, Copilot CLI, and LM Studio). Connect agents by dragging them onto the live Map with green data-reception indicators, log browser AIs with Quick Note & backdating, edit or delete finished entries safely, drill into exact calendar days with multi-lane Task Spans, switch Stats between Time, Tokens, and Cost (with per-agent opt-out and Pi/Claude session log import), opt in to transparent Energy & Water scenario estimates with primary sources, and inspect startup Rules, Skills, and MCP tools in the read-only Analyze tab.",
+    "description_de": "Ein eigenständiges Linux- und Windows-Tagebuch samt MCP-Server für deine KI-Assistenten (Claude Code, Antigravity, Pi, Gemini CLI, OpenCode, Codex, Goose, Copilot CLI und LM Studio). Verbinde Agenten per Drag-and-Drop auf der Live-Karte mit grünen Empfangsindikatoren, erfasse Browser-KIs per Quick Note samt Rückdatierung, bearbeite oder lösche abgeschlossene Einträge sicher, filtere genaue Kalendertage mit mehrspurigen Task-Spans, wechsle Statistiken zwischen Zeit, Tokens und Kosten (mit Opt-out pro Agent und Pi-/Claude-Sitzungsimport), aktiviere optional transparente Energie- und Wasserszenarioschätzungen mit Primärquellen und prüfe Regeln, Skills und MCP-Tools im schreibgeschützten Analyze-Tab.",
     "category": "ai",
-    "categoryLabel": "AI & Voice",
-    "categoryLabel_de": "KI & Sprache",
+    "categoryLabel": "AI & Agents",
+    "categoryLabel_de": "KI & Agenten",
     "featured": true,
     "tech": "Flutter · Dart · SQLite · Rust · MCP",
     "desktops": [
@@ -69,39 +69,44 @@ window.MAPRISMA_APPS = [
     "icon": "assets/icons/ai-monitor.svg",
     "github": "https://github.com/maprisma/ai-monitor",
     "releases": "https://github.com/maprisma/ai-monitor/releases",
-    "installCmd": "# Download the latest AppImage from GitHub Releases, verify & run:\nsha256sum -c Maprisma-AI-Monitor-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Monitor-*-x86_64.AppImage\n./Maprisma-AI-Monitor-*-x86_64.AppImage",
+    "installCmd": "# Linux AppImage:\nsha256sum -c Maprisma-AI-Journal-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Journal-*-x86_64.AppImage\n./Maprisma-AI-Journal-*-x86_64.AppImage\n\n# Windows portable zip:\n# Download Maprisma-AI-Journal-Windows-x64.zip, extract, and run maprisma_ai_monitor.exe",
     "highlights": [
-      "New in 0.2.8: collapsible topic group cards in Today, History, and Stats → By topic keep busy days clean and scannable",
-      "Visual agent map with one-click & drag-to-connect MCP setup (including Pi and dynamic add-on agents) + full Undo",
-      "Custom topic groups & rules, per-day 2-lane timelines, payment-type tracking, and Markdown/CSV export",
-      "100% local SQLite storage, 8 interface languages, COSMIC panel applet & KDE/Hyprland tray icon"
+      "New in v0.3.6: live receiving indicators on the Map and bar icon, exact-day History with Task Spans, and safe inline Edit/Delete",
+      "Optional per-agent token collection (plus Pi & Claude session log import) and unified Time / Tokens / Cost Stats chart",
+      "Opt-in Energy & Water scenario estimates in Developer mode with primary sources, cache-overlap caveats & JSON factor updates",
+      "Linux & Windows support, Everyday / Developer modes, read-only Analyze tab, 8 languages, and zero network calls"
     ],
     "highlights_de": [
-      "Neu in 0.2.8: klappbare Themengruppen-Karten in Heute, Verlauf und Statistik → Nach Thema sorgen für klare Übersicht",
-      "Visuelle Agenten-Karte mit 1-Klick- & Drag-and-Drop-MCP-Verbindung (inkl. Pi und dynamischer Add-on-Agenten) samt Rückgängig",
-      "Eigene Themengruppen & Regeln, 2-spurige Tages-Zeitachsen, Kosten-/Abo-Übersicht und Markdown-/CSV-Export",
-      "100 % lokale SQLite-Datenbank, 8 Sprachen, COSMIC-Panel-Applet & KDE/Hyprland-Leistensymbol"
+      "Neu in v0.3.6: Live-Empfangsindikatoren auf Karte und Leistensymbol, tagesgenauer Verlauf mit Task-Spans sowie sicheres Bearbeiten/Löschen",
+      "Optionale Token-Erfassung pro Agent (inkl. Pi- & Claude-Sitzungsimport) und kombiniertes Zeit-/Tokens-/Kosten-Diagramm",
+      "Optionale Energie- & Wasserszenarioschätzungen im Entwicklermodus mit Primärquellen, Cache-Hinweisen & JSON-Faktorupdates",
+      "Linux & Windows, Alltags-/Entwicklermodus, schreibgeschützter Analyze-Tab, 8 Sprachen und ohne Netzwerkverbindungen"
     ],
     "screenshots": [
       {
         "src": "assets/screenshots/ai-monitor-history.webp",
-        "caption": "History — per-day timelines and collapsible topic group cards summarizing related tasks",
-        "caption_de": "Verlauf — Tages-Zeitachsen und klappbare Themengruppen-Karten für verwandte Aufgaben"
-      },
-      {
-        "src": "assets/screenshots/ai-monitor-today.webp",
-        "caption": "Today — live running tasks on the left, finished tasks grouped into collapsible topic cards on the right",
-        "caption_de": "Heute — laufende Aufgaben links, erledigte Aufgaben rechts in klappbaren Themenkarten"
+        "caption": "History — exact-day drill-down, multi-lane Task Spans, search, and collapsible topic cards",
+        "caption_de": "Verlauf — tagesgenauer Filter, mehrspurige Task-Spans, Suche und klappbare Themenkarten"
       },
       {
         "src": "assets/screenshots/ai-monitor-stats.webp",
-        "caption": "Stats — daily stacked activity chart, By agent, collapsible By topic, and By group breakdowns",
-        "caption_de": "Statistik — tägliches Aktivitätsdiagramm sowie Aufschlüsselungen nach Agent, Thema und Gruppe"
+        "caption": "Stats — unified Time / Tokens / Cost chart, coverage counts, and opt-in Energy & Water scenario estimates",
+        "caption_de": "Statistik — Zeit-/Tokens-/Kosten-Diagramm, Abdeckung und optionale Energie- & Wasserszenarioschätzungen"
       },
       {
         "src": "assets/screenshots/ai-monitor-map.webp",
-        "caption": "Agent Map — drag any AI assistant (including Pi, Claude Code, OpenCode) onto AI Monitor to connect",
-        "caption_de": "Agenten-Karte — beliebigen KI-Assistenten (inkl. Pi, Claude Code, OpenCode) zum Verbinden auf AI Monitor ziehen"
+        "caption": "Agent Map — green receiving indicators show live data flow; drag any assistant onto AI Journal to connect",
+        "caption_de": "Agenten-Karte — grüne Indikatoren zeigen Live-Datenempfang; Assistenten zum Verbinden in die Mitte ziehen"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-today.webp",
+        "caption": "Today — live running tasks, finished entries with Edit/Delete & Copy for another AI, and + Quick note",
+        "caption_de": "Heute — laufende Aufgaben, erledigte Einträge mit Bearbeiten/Löschen & Für andere KI kopieren sowie + Kurznotiz"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-analyze.webp",
+        "caption": "Analyze — read-only overview of Rules, Skills, MCP tools, health tips, and startup context estimates",
+        "caption_de": "Analyse — schreibgeschützte Übersicht über Regeln, Skills, MCP-Tools, Hinweise und Startkontext"
       }
     ]
   },
@@ -115,8 +120,8 @@ window.MAPRISMA_APPS = [
     "description": "See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) to local LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP servers, and skill folders — with read-only Agent Client Protocol (ACP) readiness & editor client detection across Zed, Neovim, JetBrains, VS Code, and Cursor. Plan and run projects in the AI Project Center with isolated per-run Git worktrees, cross-agent USD budgets, interactive ACP live permission brokering architecture, SHA-256 verified installs, security checks, and full Undo.",
     "description_de": "Sieh, verbinde und nutze dein gesamtes lokales und Cloud-KI-Setup. Ziehe eine Linie, um Coding-Agenten (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) mit lokalen LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP-Servern und Skill-Ordnern zu verknüpfen — inklusive reiner Lese-Erkennung für Agent Client Protocol (ACP) und konfigurierte Editor-Clients wie Zed, Neovim, JetBrains, VS Code und Cursor. Plane und starte Projekte im AI Project Center mit isolierten Git-Worktrees pro Lauf, Budget-Limits in USD, interaktiver ACP-Live-Berechtigungssteuerung, SHA-256-geprüften Installationen, Sicherheitscheck und vollem Undo.",
     "category": "ai",
-    "categoryLabel": "AI & Voice",
-    "categoryLabel_de": "KI & Sprache",
+    "categoryLabel": "AI & Agents",
+    "categoryLabel_de": "KI & Agenten",
     "featured": true,
     "tech": "Flutter · Dart",
     "desktops": [
@@ -124,7 +129,6 @@ window.MAPRISMA_APPS = [
       "KDE Plasma",
       "Hyprland",
       "Linux",
-      "macOS",
       "Windows"
     ],
     "icon": "assets/icons/maprisma.svg",
@@ -138,7 +142,7 @@ window.MAPRISMA_APPS = [
       "Draw-to-connect 2D/3D map with live preview & Undo",
       "Live agent activity reports & opt-in local activity log (TXT/JSON/MCP)",
       "SHA-256 verified local LLM downloads & per-agent security check",
-      "Available as Linux tarball & AppImage, plus macOS (Apple Silicon) and Windows"
+      "Available as Linux tarball & AppImage, plus Windows (x64)"
     ],
     "highlights_de": [
       "Neu in 2.3.0: Erkennung für Agent Client Protocol (ACP) und Editor-Clients (Zed, Neovim, JetBrains, VS Code, Cursor) sowie gehärtete Live-Berechtigungssteuerung",
@@ -147,7 +151,7 @@ window.MAPRISMA_APPS = [
       "Verbinden per Linie auf der 2D-/3D-Karte mit Vorschau & Undo",
       "Live-Aktivitätsberichte & optionales lokales Aktivitätsprotokoll (TXT/JSON/MCP)",
       "SHA-256-geprüfte lokale LLM-Downloads & Sicherheitscheck pro Agent",
-      "Verfügbar als Linux-Archiv & AppImage sowie für macOS (Apple Silicon) und Windows"
+      "Verfügbar als Linux-Archiv & AppImage sowie für Windows (x64)"
     ],
     "screenshots": [
       {
@@ -188,58 +192,320 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
-    "id": "theme",
-    "name": "Maprisma Theme",
-    "version": "v0.6.2",
-    "repoSlug": "maprisma/theme",
-    "tagline": "Unified theme manager, custom palette builder & workspace presets",
-    "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
-    "description": "Every desktop theme in one keyboard-first gallery for COSMIC, KDE Plasma, and Hyprland. Create themes from any wallpaper, assign day/night schedules or per-workspace themes, configure fonts and blur, or ask a coding agent / local model to design a new palette.",
-    "description_de": "Alle Desktop-Themes an einem Ort für COSMIC, KDE Plasma und Hyprland. Erstelle eigene Themes aus jedem Hintergrundbild, nutze Tag-/Nacht-Automatik oder Themes pro Arbeitsfläche, passe Schriften und Unschärfe an oder lass dir per Ask AI ein neues Theme entwerfen.",
-    "category": "desktop",
-    "categoryLabel": "Desktop Apps",
-    "categoryLabel_de": "Desktop-Apps",
+    "id": "playground",
+    "name": "Maprisma Playground",
+    "version": "v0.3.1",
+    "repoSlug": "maprisma/playground",
+    "tagline": "Benchmark, pit head-to-head, and play chess with your AI agents & LLMs",
+    "tagline_de": "KI-Agenten & lokale LLMs testen, blind vergleichen und im Schach fordern",
+    "description": "Test what the AI agents and local models on your PC can really do — one experiment per tab. Compare speed and token cost side-by-side, judge blind head-to-head answers, play chess against agents, test vision models, or generate images locally via Vulkan.",
+    "description_de": "Probiere aus, was die KI-Agenten und lokalen Modelle auf deinem PC leisten — ein Experiment pro Tab. Vergleiche Geschwindigkeit und Kosten direkt nebeneinander, bewerte Antworten im Blindvergleich, spiele Schach gegen Agenten, teste Bilderkennung oder generiere Bilder lokal per Vulkan.",
+    "category": "ai",
+    "categoryLabel": "AI & Agents",
+    "categoryLabel_de": "KI & Agenten",
     "featured": true,
     "tech": "Flutter · Rust",
     "desktops": [
       "COSMIC",
       "KDE Plasma",
-      "Hyprland"
+      "Linux"
     ],
-    "icon": "assets/icons/theme.svg",
-    "github": "https://github.com/maprisma/theme",
-    "releases": "https://github.com/maprisma/theme/releases",
-    "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/theme/releases):\nsha256sum -c Maprisma-Theme-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Theme-*-x86_64.AppImage\n./Maprisma-Theme-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/theme.git maprisma-theme\ncd maprisma-theme\n./tools/install-local",
+    "icon": "assets/icons/playground.svg",
+    "github": "https://github.com/maprisma/playground",
+    "releases": "https://github.com/maprisma/playground/releases",
+    "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/playground/releases):\nsha256sum -c Maprisma-Playground-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Playground-*-x86_64.AppImage\n./Maprisma-Playground-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/playground.git maprisma-playground\ncd maprisma-playground\n./tools/install-local",
     "highlights": [
-      "Syncs desktop, terminal & editor colors (colors.toml)",
-      "Generate themes from pictures or via Ask AI",
-      "Drag-and-drop workspace layout presets"
+      "Speed, token & cost benchmarks across agents",
+      "Blind head-to-head judging & agent Chess",
+      "Local Vulkan image generation (stable-diffusion.cpp)"
     ],
     "highlights_de": [
-      "Synchronisiert Desktop-, Terminal- & Editor-Farben (colors.toml)",
-      "Themes aus Bildern oder per Ask AI generieren",
-      "Workspace-Layouts bequem per Drag & Drop festlegen"
+      "Geschwindigkeits-, Token- & Kostenvergleich",
+      "Blind-Duell-Bewertung & Agenten-Schach",
+      "Lokale Vulkan-Bildgenerierung (stable-diffusion.cpp)"
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/theme-gallery.webp",
-        "caption": "Keyboard-first theme gallery with live desktop previews and favorites",
-        "caption_de": "Schnelle Theme-Galerie mit Live-Desktopvorschau und Favoriten"
+        "src": "assets/screenshots/playground-chess.webp",
+        "caption": "Play chess against local LLMs or coding agents, or watch two agents play",
+        "caption_de": "Schach gegen lokale LLMs oder Coding-Agenten — oder Agent gegen Agent"
       },
       {
-        "src": "assets/screenshots/theme-ask-ai.webp",
-        "caption": "Ask AI theme designer using local models or coding agents",
-        "caption_de": "Ask-AI-Theme-Designer mit lokalen Modellen oder Coding-Agenten"
+        "src": "assets/screenshots/playground-speed.webp",
+        "caption": "Run identical prompts across multiple agents and local models to compare speed & cost",
+        "caption_de": "Gleiche Aufgabe an mehrere Agenten & lokale Modelle senden: Tempo & Kosten im Vergleich"
       },
       {
-        "src": "assets/screenshots/theme-presets.webp",
-        "caption": "Per-workspace window limits and tiling layout presets",
-        "caption_de": "Fensterlimits und Tiling-Layouts pro Arbeitsfläche"
+        "src": "assets/screenshots/playground-automaton.webp",
+        "caption": "Interactive cellular automaton playground tab",
+        "caption_de": "Interaktiver Zellulärer-Automat-Tab"
       },
       {
-        "src": "assets/screenshots/theme-tokyo-night.webp",
-        "caption": "Sample coordinated Tokyo Night desktop theme preview",
-        "caption_de": "Beispielvorschau des abgestimmten Tokyo-Night-Themes"
+        "src": "assets/screenshots/playground-generate.webp",
+        "caption": "100% local text-to-image generation on your GPU with SHA-256 verified weights",
+        "caption_de": "100 % lokale Bildgenerierung auf deiner Grafikkarte mit SHA-256-geprüften Modellen"
+      }
+    ]
+  },
+  {
+    "id": "llm-monitor",
+    "name": "Maprisma LLM Monitor",
+    "version": "v0.2.0",
+    "repoSlug": "maprisma/llm-monitor",
+    "tagline": "Live GPU/unified memory, context fill & tok/s monitor for local LLMs",
+    "tagline_de": "GPU-/Unified-Memory, Kontext-Füllstand & Tok/s lokaler LLMs in Leiste & Menüleiste",
+    "description": "See at a glance from your Linux panel when llama.cpp, Ollama, LM Studio, or vLLM is holding GPU memory, how full its context window is (green-to-red bar), live tokens/sec, which agent is using it, and free VRAM with a single click.",
+    "description_de": "Sieh auf einen Blick in deiner Linux-Leiste, wann llama.cpp, Ollama, LM Studio oder vLLM GPU-Speicher belegen, wie voll das Kontextfenster ist (Grün-bis-Rot-Balken), wie schnell Tokens generiert werden, welcher Agent das Modell nutzt — plus 1-Klick-VRAM-Freigabe.",
+    "category": "ai",
+    "categoryLabel": "AI & Agents",
+    "categoryLabel_de": "KI & Agenten",
+    "featured": false,
+    "tech": "Rust (libcosmic) · Python",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Windows"
+    ],
+    "icon": "assets/icons/llm.svg",
+    "github": "https://github.com/maprisma/llm-monitor",
+    "releases": null,
+    "installCmd": "git clone https://github.com/maprisma/llm-monitor.git maprisma-llm-monitor\ncd maprisma-llm-monitor\n./install.sh",
+    "highlights": [
+      "Live VRAM / unified memory split: LLM vs. desktop vs. free memory",
+      "Context & output buffer fill + live tok/s + one-click memory unload",
+      "Available for COSMIC, KDE Plasma, Hyprland panels & Windows (x64)"
+    ],
+    "highlights_de": [
+      "VRAM- & Unified-Memory-Aufteilung: Modelle vs. System vs. frei",
+      "Kontext-Füllstand, Live-Tok/s & 1-Klick-Speicherfreigabe",
+      "Für COSMIC, KDE Plasma, Hyprland Panels & Windows (x64)"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/llm-monitor.webp",
+        "caption": "Detailed GPU VRAM, context buffer fill, tokens/sec, and active runtime breakdown",
+        "caption_de": "Detailansicht zu GPU-Speicher, Kontextpuffer, Tok/s und aktiven LLM-Diensten"
+      }
+    ]
+  },
+  {
+    "id": "dictation",
+    "name": "Maprisma Dictation",
+    "version": "v0.1.0",
+    "repoSlug": "maprisma/dictation",
+    "tagline": "Local Whisper voice dictation & top-center AI voice overlay for Linux",
+    "tagline_de": "Lokale Whisper-Spracheingabe & KI-Sprach-Overlay für Linux",
+    "description": "Local GPU-accelerated voice dictation and a sleek top-center aura pill overlay. Provides one shared D-Bus voice service (`com.maprisma.Voice1`) via whisper.cpp + Vulkan for hands-free dictation and safe desktop voice commands.",
+    "description_de": "Lokale GPU-beschleunigte Spracheingabe mit schwebendem Aura-Overlay am oberen Bildschirmrand. Stellt einen gemeinsamen D-Bus-Sprachdienst (`com.maprisma.Voice1`) über whisper.cpp + Vulkan für freihändige Spracheingabe und sichere Desktop-Sprachbefehle bereit.",
+    "category": "ai",
+    "categoryLabel": "AI & Agents",
+    "categoryLabel_de": "KI & Agenten",
+    "featured": false,
+    "tech": "Rust · whisper.cpp · Vulkan",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland"
+    ],
+    "icon": "assets/icons/dictation.svg",
+    "github": "https://github.com/maprisma/dictation",
+    "releases": null,
+    "installCmd": "git clone https://github.com/maprisma/dictation.git maprisma-dictation\ncd maprisma-dictation\n./install.sh",
+    "highlights": [
+      "Offline GPU speech-to-text via whisper.cpp (Vulkan)",
+      "Shared D-Bus service (com.maprisma.Voice1) for all Maprisma apps",
+      "Top-center aura pill overlay & 8 UI languages"
+    ],
+    "highlights_de": [
+      "Offline-Spracherkennung auf der GPU via whisper.cpp (Vulkan)",
+      "Gemeinsamer D-Bus-Dienst (com.maprisma.Voice1) für alle Maprisma-Apps",
+      "Aura-Overlay am oberen Bildschirmrand & 8 Oberflächensprachen"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/dictation-preview.svg",
+        "caption": "Top-center aura voice pill and session D-Bus voice service",
+        "caption_de": "Schwebendes Sprach-Overlay mit Aura-Ring und lokalem D-Bus-Sprachdienst"
+      }
+    ]
+  },
+  {
+    "id": "addons",
+    "name": "Maprisma Add-ons",
+    "version": "v2.1.5",
+    "repoSlug": "maprisma/maprisma-addons",
+    "tagline": "Cryptographically signed, data-only agent & LLM adapters for Maprisma",
+    "tagline_de": "Kryptografisch signierte, reine Daten-Adapter für Agenten & lokale LLMs",
+    "description": "The public catalog of agent adapters, local LLM definitions, and online provider specs fetched by Maprisma. Every catalog and zip is Ed25519 SSH-signed and verified against the built-in author key — pure declarative data with zero add-on code execution.",
+    "description_de": "Der öffentliche Katalog der Agenten-Adapter, lokalen LLM-Definitionen und Online-Anbieter für Maprisma. Jedes Paket ist per Ed25519-SSH-Schlüssel signiert und wird von Maprisma geprüft — reine Daten ohne fremden Programmcode.",
+    "category": "ai",
+    "categoryLabel": "AI & Agents",
+    "categoryLabel_de": "KI & Agenten",
+    "featured": false,
+    "tech": "JSON · Ed25519 SSH Signatures",
+    "desktops": [
+      "Linux"
+    ],
+    "icon": "assets/icons/addons.svg",
+    "github": "https://github.com/maprisma/maprisma-addons",
+    "releases": null,
+    "installCmd": "# Verified & fetched automatically inside Maprisma (Setup → Add-ons).\n# Inspect or verify the signed catalog repository directly:\ngit clone https://github.com/maprisma/maprisma-addons.git",
+    "highlights": [
+      "Ed25519 signature verification built into Maprisma",
+      "Pure data definitions — no arbitrary plugin code",
+      "Adapters for Claude, Codex, Gemini, Ollama, llama.cpp & more"
+    ],
+    "highlights_de": [
+      "Fest eingebaute Ed25519-Signaturprüfung in Maprisma",
+      "Reine Datendefinitionen — kein ausführbarer Add-on-Code",
+      "Adapter für Claude, Codex, Gemini, Ollama, llama.cpp u. v. m."
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/addons-catalog.webp",
+        "caption": "Install, update and switch off signed add-ons for agents and local LLM providers",
+        "caption_de": "Signierte Add-ons für Agenten und lokale LLM-Anbieter installieren, aktualisieren und abschalten"
+      }
+    ]
+  },
+  {
+    "id": "hue-lights",
+    "name": "Maprisma Hue Lights",
+    "version": "v0.2.0",
+    "repoSlug": "maprisma/hue-lights",
+    "tagline": "Local-only Philips Hue rooms, zones, dimmers & scenes in your panel",
+    "tagline_de": "Lokale Philips-Hue-Räume, Zonen, Dimmer & Szenen im Panel",
+    "description": "Control Philips Hue rooms, zones, individual bulbs, and scenes straight from your Linux panel applet or tray. Communicates strictly over local HTTPS with pinned bridge certificates — zero cloud account required, translated into 8 languages.",
+    "description_de": "Steuere Philips-Hue-Räume, Zonen, einzelne Lampen und Szenen direkt über dein Linux-Panel oder Tray. Kommuniziert ausschließlich lokal per HTTPS mit deiner Hue Bridge — komplett ohne Cloud-Konto und in 8 Sprachen übersetzt.",
+    "category": "home",
+    "categoryLabel": "Home & Network",
+    "categoryLabel_de": "Home & Netzwerk",
+    "featured": false,
+    "tech": "Rust (libcosmic) · Python",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland"
+    ],
+    "icon": "assets/icons/hue.svg",
+    "github": "https://github.com/maprisma/hue-lights",
+    "releases": null,
+    "installCmd": "git clone https://github.com/maprisma/hue-lights.git maprisma-hue-lights\ncd maprisma-hue-lights\n./install.sh",
+    "highlights": [
+      "Room & zone cards glowing in their live light color",
+      "100% local HTTPS to bridge · 8 UI languages",
+      "Available for COSMIC, KDE Plasma & Hyprland panels"
+    ],
+    "highlights_de": [
+      "Raum- & Zonenkarten leuchten in ihrer aktuellen Lichtfarbe",
+      "100 % lokal über deine Bridge · 8 Oberflächensprachen",
+      "Für COSMIC, KDE Plasma & Hyprland Panels"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/hue-rooms.webp",
+        "caption": "Room and zone brightness cards with live status count",
+        "caption_de": "Raum- und Zonenkarten mit Helligkeitsreglern und Live-Status"
+      },
+      {
+        "src": "assets/screenshots/hue-scenes.webp",
+        "caption": "Expanded room card with individual light sliders and one-click scenes",
+        "caption_de": "Aufgeklappter Raum mit Einzellampen und Szenenauswahl"
+      }
+    ]
+  },
+  {
+    "id": "wlan-monitor",
+    "name": "Maprisma WLAN Monitor",
+    "version": "v0.2.0",
+    "repoSlug": "maprisma/wlan-monitor",
+    "tagline": "See who is on your Wi-Fi in plain words, right from the panel",
+    "tagline_de": "Im Klartext sehen, wer in deinem WLAN ist — direkt aus der Leiste",
+    "description": "A radar icon in your panel that shows Wi-Fi signal quality in plain words, live throughput, VPN reachability warnings, and every device on your network grouped by Wi-Fi band or platform — with instant alerts when an unknown device joins.",
+    "description_de": "Ein Radar-Icon in deiner Leiste zeigt Signalqualität in klaren Worten, Live-Durchsatz, VPN-Hinweise für dein Heimnetz und alle verbundenen Geräte gruppiert nach Frequenzband oder Hersteller — samt Warnpunkt bei neuen Geräten.",
+    "category": "home",
+    "categoryLabel": "Home & Network",
+    "categoryLabel_de": "Home & Netzwerk",
+    "featured": false,
+    "tech": "Rust (libcosmic) · Python",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Windows"
+    ],
+    "icon": "assets/icons/wlan.svg",
+    "github": "https://github.com/maprisma/wlan-monitor",
+    "releases": null,
+    "installCmd": "git clone https://github.com/maprisma/wlan-monitor.git maprisma-wlan-monitor\ncd maprisma-wlan-monitor\n./install.sh",
+    "highlights": [
+      "Device list & interactive Wi-Fi band tree map",
+      "VPN local-network block detection & FRITZ!Box mesh info",
+      "Red badge alert when a new device joins"
+    ],
+    "highlights_de": [
+      "Geräteliste & Netzwerkkarte nach WLAN-Bändern",
+      "VPN-Heimnetz-Prüfung & FRITZ!Box-Mesh-Details",
+      "Sofort-Hinweis, wenn ein neues Gerät beitritt"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/wlan-devices.webp",
+        "caption": "Connected devices grouped by platform with signal quality and VPN check",
+        "caption_de": "Verbundene Geräte nach Plattform gruppiert inklusive Signalstärke & VPN-Check"
+      },
+      {
+        "src": "assets/screenshots/wlan-map.webp",
+        "caption": "Network topology map organized by 6 GHz, 5 GHz, 2.4 GHz, and LAN",
+        "caption_de": "Netzwerkkarte aufgeteilt nach 6 GHz, 5 GHz, 2,4 GHz und LAN"
+      }
+    ]
+  },
+  {
+    "id": "bluetooth-monitor",
+    "name": "Maprisma Bluetooth Monitor",
+    "version": "v0.2.0",
+    "repoSlug": "maprisma/bluetooth-monitor",
+    "tagline": "Every wireless device, dongle & battery level mapped in your panel",
+    "tagline_de": "Alle Funkgeräte, USB-Dongles & Akkustände übersichtlich im Panel",
+    "description": "Tracks batteries and connections across Bluetooth adapters and Logitech Unifying, Bolt, Nano, and Lightspeed dongles. The panel icon shifts color or morphs into the device needing a charge, and the popup includes full Bluetooth scanning and pairing.",
+    "description_de": "Überwacht Akkustände und Verbindungen über Bluetooth-Adapter sowie Logitech Unifying-, Bolt-, Nano- und Lightspeed-Empfänger hinweg. Das Leisten-Icon warnt farblich bei schwachem Akku, und das Popup bietet direktes Bluetooth-Koppeln.",
+    "category": "home",
+    "categoryLabel": "Home & Network",
+    "categoryLabel_de": "Home & Netzwerk",
+    "featured": false,
+    "tech": "Rust (libcosmic) · Python",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Windows"
+    ],
+    "icon": "assets/icons/bluetooth.svg",
+    "github": "https://github.com/maprisma/bluetooth-monitor",
+    "releases": null,
+    "installCmd": "git clone https://github.com/maprisma/bluetooth-monitor.git maprisma-bluetooth-monitor\ncd maprisma-bluetooth-monitor\n./install.sh",
+    "highlights": [
+      "Visual map of PC, USB receivers & Bluetooth adapters",
+      "Low/critical battery warnings right on the bar icon",
+      "Built-in Bluetooth scan, pair, connect & audio switch"
+    ],
+    "highlights_de": [
+      "Verbindungskarte für PC, USB-Dongles & Bluetooth-Adapter",
+      "Akku-Warnfarben direkt am Leisten-Icon",
+      "Integriertes Suchen, Koppeln & Verbinden von Geräten"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/bluetooth-map.webp",
+        "caption": "Connection map of USB Bolt/Unifying dongles, adapters, and device batteries",
+        "caption_de": "Verbindungskarte aller Bolt-/Unifying-Empfänger, Adapter und Akkustände"
+      },
+      {
+        "src": "assets/screenshots/bluetooth-pair.webp",
+        "caption": "Integrated Bluetooth pairing and connection management",
+        "caption_de": "Direkte Bluetooth-Kopplung und Verbindungsverwaltung im Panel"
       }
     ]
   },
@@ -252,9 +518,9 @@ window.MAPRISMA_APPS = [
     "tagline_de": "Akkorde, Tabs, Noten, Beat- & Rhythmus-Übung und animiertes Stimmgerät für Gitarre, Violine & Bass",
     "description": "Drop an audio file, paste a YouTube link, or record desktop audio directly — Maprisma Chords analyses harmony, tempo, time signature (2/4, 3/4, 4/4, 5/4, 6/8, 7/4, 7/8), key, solos, bass, and drums with its own pure-Rust engine and bundled neural instrument tagger (zero ffmpeg or yt-dlp required). Practise along on drag-and-drop scrollable multi-instrument lanes with a live Beat lane, hideable chord & controls sidebar, Guitar/Piano/Bass chord diagrams, per-instrument notation, dedicated Rhythm Practice with a sample-accurate Rust sequencer, animated Guitar/Violin/Bass Tuner, PDF/ChordPro export, and Ask AI coaching.",
     "description_de": "Ziehe eine Audiodatei hinein, füge einen YouTube-Link ein oder nimm den Desktop-Ton direkt auf — Maprisma Chords erkennt Akkorde, Tempo, Taktart (2/4, 3/4, 4/4, 5/4, 6/8, 7/4, 7/8), Tonart, Solos, Bass und Schlagzeug komplett lokal mit seiner eigenen Pure-Rust-Engine samt neuralem Instrumenten-Tagger (ohne ffmpeg oder yt-dlp). Übe auf sortierbaren Mehrspur-Zeitachsen mit Beat-Spur, ausblendbarer Seitenleiste, Gitarren-/Klavier-/Bass-Akkorddiagrammen, Notenschrift pro Instrument, eigener Rhythmus-Übung mit samplegenauem Rust-Sequenzer, animiertem Stimmgerät für Gitarre/Violine/Bass, PDF-/ChordPro-Export und Ask-AI-Coaching.",
-    "category": "desktop",
-    "categoryLabel": "Desktop Apps",
-    "categoryLabel_de": "Desktop-Apps",
+    "category": "media",
+    "categoryLabel": "Media & Mail",
+    "categoryLabel_de": "Medien & Mail",
     "featured": true,
     "tech": "Flutter · Rust · ONNX",
     "desktops": [
@@ -333,9 +599,9 @@ window.MAPRISMA_APPS = [
     "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
     "description": "Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Radio renders an interactive GPU-accelerated 3D Earth globe with Natural Earth coastlines and glowing city beacons backed by the open radio-browser.info directory. Filter both the globe and station list by genre (News, Jazz, Rock, Pop, Classical, Electronic, Chill & Lo-Fi, World, Talk, and more), search across stations, countries, and cities, manage a searchable drag-to-reorder Favorites list with 1–9 quick-play slots, and stream reliably over isolated mpv IPC with live ICY track titles and a native bar icon.",
     "description_de": "Drehe die Erdkugel mit der Maus und höre Live-Radiosender aus aller Welt. Maprisma Radio rendert einen interaktiven GPU-beschleunigten 3D-Globus mit Natural-Earth-Küstenlinien und leuchtenden Sender-Punkten auf Basis des offenen radio-browser.info-Verzeichnisses. Filtere Globus und Senderliste sofort nach Kategorie (Nachrichten, Jazz, Rock, Pop, Klassik, Elektronisch, Chill & Lo-Fi, Welt, Talk u. v. m.), suche nach Sendern, Ländern und Städten, verwalte deine durchsuchbare, per Drag-and-Drop sortierbare Favoritenliste mit 1–9 Schnellstart und streame stabil über isoliertes mpv-IPC mit Live-ICY-Titelanzeige und eigenem Bar-Icon.",
-    "category": "desktop",
-    "categoryLabel": "Desktop Apps",
-    "categoryLabel_de": "Desktop-Apps",
+    "category": "media",
+    "categoryLabel": "Media & Mail",
+    "categoryLabel_de": "Medien & Mail",
     "featured": true,
     "tech": "Flutter · Rust · GLSL · mpv",
     "desktops": [
@@ -386,183 +652,61 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
-    "id": "wlan-monitor",
-    "name": "Maprisma WLAN Monitor",
-    "version": "v0.2.0",
-    "repoSlug": "maprisma/wlan-monitor",
-    "tagline": "See who is on your Wi-Fi in plain words, right from the panel",
-    "tagline_de": "Im Klartext sehen, wer in deinem WLAN ist — direkt aus der Leiste",
-    "description": "A radar icon in your panel that shows Wi-Fi signal quality in plain words, live throughput, VPN reachability warnings, and every device on your network grouped by Wi-Fi band or platform — with instant alerts when an unknown device joins.",
-    "description_de": "Ein Radar-Icon in deiner Leiste zeigt Signalqualität in klaren Worten, Live-Durchsatz, VPN-Hinweise für dein Heimnetz und alle verbundenen Geräte gruppiert nach Frequenzband oder Hersteller — samt Warnpunkt bei neuen Geräten.",
-    "category": "monitors",
-    "categoryLabel": "Panel Monitors",
-    "categoryLabel_de": "Panel-Monitore",
-    "featured": false,
-    "tech": "Rust (libcosmic) · Python",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland"
-    ],
-    "icon": "assets/icons/wlan.svg",
-    "github": "https://github.com/maprisma/wlan-monitor",
-    "releases": null,
-    "installCmd": "git clone https://github.com/maprisma/wlan-monitor.git maprisma-wlan-monitor\ncd maprisma-wlan-monitor\n./install.sh",
-    "highlights": [
-      "Device list & interactive Wi-Fi band tree map",
-      "VPN local-network block detection & FRITZ!Box mesh info",
-      "Red badge alert when a new device joins"
-    ],
-    "highlights_de": [
-      "Geräteliste & Netzwerkkarte nach WLAN-Bändern",
-      "VPN-Heimnetz-Prüfung & FRITZ!Box-Mesh-Details",
-      "Sofort-Hinweis, wenn ein neues Gerät beitritt"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/wlan-devices.webp",
-        "caption": "Connected devices grouped by platform with signal quality and VPN check",
-        "caption_de": "Verbundene Geräte nach Plattform gruppiert inklusive Signalstärke & VPN-Check"
-      },
-      {
-        "src": "assets/screenshots/wlan-map.webp",
-        "caption": "Network topology map organized by 6 GHz, 5 GHz, 2.4 GHz, and LAN",
-        "caption_de": "Netzwerkkarte aufgeteilt nach 6 GHz, 5 GHz, 2,4 GHz und LAN"
-      }
-    ]
-  },
-  {
-    "id": "llm-monitor",
-    "name": "Maprisma LLM Monitor",
-    "version": "v0.2.0",
-    "repoSlug": "maprisma/llm-monitor",
-    "tagline": "Live GPU/unified memory, context fill & tok/s monitor for local LLMs",
-    "tagline_de": "GPU-/Unified-Memory, Kontext-Füllstand & Tok/s lokaler LLMs in Leiste & Menüleiste",
-    "description": "See at a glance from your Linux panel or macOS menu bar when llama.cpp, Ollama, LM Studio, or vLLM is holding GPU/unified memory, how full its context window is (green-to-red bar), live tokens/sec, which agent is using it, and free memory with a single click.",
-    "description_de": "Sieh auf einen Blick in deiner Linux-Leiste oder macOS-Menüleiste, wann llama.cpp, Ollama, LM Studio oder vLLM GPU- bzw. Unified-Memory belegen, wie voll das Kontextfenster ist (Grün-bis-Rot-Balken), wie schnell Tokens generiert werden, welcher Agent das Modell nutzt — plus 1-Klick-Speicherfreigabe.",
-    "category": "monitors",
-    "categoryLabel": "Panel Monitors",
-    "categoryLabel_de": "Panel-Monitore",
-    "featured": false,
-    "tech": "Rust (libcosmic) · SwiftUI · Python",
+    "id": "mail",
+    "name": "Maprisma Mail",
+    "version": "v0.11.7",
+    "repoSlug": "maprisma/mail",
+    "tagline": "Fast, keyboard-driven IMAP & JMAP mail client for Linux & Windows",
+    "tagline_de": "Schnelles, tastaturfreundliches IMAP- & JMAP-Mailprogramm für Linux & Windows",
+    "description": "A clean, privacy-first mail client for Linux and Windows built in Flutter on top of the Rust omamail engine. Supports Gmail, Microsoft, Fastmail (JMAP), iCloud, t-online.de, and any IMAP/SMTP server with remote image & tracker blocking, conversation threads, Reading/Original/Plain modes, attachments, 5-second Undo for send and folder actions, Vim-style keyboard shortcuts, Ask AI integration, and automatic light/dark desktop theme matching in 8 languages.",
+    "description_de": "Ein schlankes, datenschutzfreundliches Mail-Programm für Linux und Windows in Flutter auf Basis der Rust-Engine omamail. Unterstützt Gmail, Microsoft, Fastmail (JMAP), iCloud, t-online.de sowie beliebige IMAP/SMTP-Konten mit Nachlade-Schutz für Bilder & Tracker, Konversationsansicht, Lese-/Original-/Klartext-Modi, Anhängen, 5-Sekunden-Rückgängig für Senden und Verschieben, schneller Tastatursteuerung, Ask-AI-Integration und automatischem Hell-/Dunkel-Design in 8 Sprachen.",
+    "category": "media",
+    "categoryLabel": "Media & Mail",
+    "categoryLabel_de": "Medien & Mail",
+    "featured": true,
+    "tech": "Flutter · Rust (omamail)",
     "desktops": [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "macOS"
+      "Windows"
     ],
-    "icon": "assets/icons/llm.svg",
-    "github": "https://github.com/maprisma/llm-monitor",
-    "releases": null,
-    "installCmd": "git clone https://github.com/maprisma/llm-monitor.git maprisma-llm-monitor\ncd maprisma-llm-monitor\n./install.sh",
+    "icon": "assets/icons/mail.svg",
+    "github": "https://github.com/maprisma/mail",
+    "releases": "https://github.com/maprisma/mail/releases",
+    "installCmd": "git clone https://github.com/maprisma/mail.git maprisma-mail\ncd maprisma-mail\n./tools/install-local",
     "highlights": [
-      "Live VRAM / unified memory split: LLM vs. desktop vs. free memory",
-      "Context & output buffer fill + live tok/s + one-click memory unload",
-      "Available for Linux panels & native macOS (Apple Silicon) menu bar"
+      "IMAP/SMTP & Fastmail JMAP via Rust omamail backend for Linux & Windows",
+      "Remote tracker & image blocking by default with Reading, Original & Plain modes",
+      "5-second Undo for send, archive, trash, spam & move, plus drag-to-folder and bulk bar",
+      "Full keyboard navigation (j/k, e, r, c, ?), Ask AI, and 8 languages with light & dark themes"
     ],
     "highlights_de": [
-      "VRAM- & Unified-Memory-Aufteilung: Modelle vs. System vs. frei",
-      "Kontext-Füllstand, Live-Tok/s & 1-Klick-Speicherfreigabe",
-      "Für Linux-Panels & native macOS-Menüleiste (Apple Silicon)"
+      "IMAP/SMTP & Fastmail JMAP über Rust-Backend omamail für Linux & Windows",
+      "Externe Bilder & Tracker standardmäßig blockiert, Lese-/Original-/Klartext-Ansicht",
+      "5-Sekunden-Rückgängig für Senden, Archiv, Papierkorb, Spam & Verschieben sowie Drag-and-Drop",
+      "Komplette Tastatursteuerung (j/k, e, r, c, ?), Ask AI und 8 Sprachen im Hell-/Dunkel-Design"
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/llm-monitor.webp",
-        "caption": "Detailed GPU VRAM, context buffer fill, tokens/sec, and active runtime breakdown",
-        "caption_de": "Detailansicht zu GPU-Speicher, Kontextpuffer, Tok/s und aktiven LLM-Diensten"
-      }
-    ]
-  },
-  {
-    "id": "bluetooth-monitor",
-    "name": "Maprisma Bluetooth Monitor",
-    "version": "v0.2.0",
-    "repoSlug": "maprisma/bluetooth-monitor",
-    "tagline": "Every wireless device, dongle & battery level mapped in your panel",
-    "tagline_de": "Alle Funkgeräte, USB-Dongles & Akkustände übersichtlich im Panel",
-    "description": "Tracks batteries and connections across Bluetooth adapters and Logitech Unifying, Bolt, Nano, and Lightspeed dongles. The panel icon shifts color or morphs into the device needing a charge, and the popup includes full Bluetooth scanning and pairing.",
-    "description_de": "Überwacht Akkustände und Verbindungen über Bluetooth-Adapter sowie Logitech Unifying-, Bolt-, Nano- und Lightspeed-Empfänger hinweg. Das Leisten-Icon warnt farblich bei schwachem Akku, und das Popup bietet direktes Bluetooth-Koppeln.",
-    "category": "monitors",
-    "categoryLabel": "Panel Monitors",
-    "categoryLabel_de": "Panel-Monitore",
-    "featured": false,
-    "tech": "Rust (libcosmic) · Python",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland"
-    ],
-    "icon": "assets/icons/bluetooth.svg",
-    "github": "https://github.com/maprisma/bluetooth-monitor",
-    "releases": null,
-    "installCmd": "git clone https://github.com/maprisma/bluetooth-monitor.git maprisma-bluetooth-monitor\ncd maprisma-bluetooth-monitor\n./install.sh",
-    "highlights": [
-      "Visual map of PC, USB receivers & Bluetooth adapters",
-      "Low/critical battery warnings right on the bar icon",
-      "Built-in Bluetooth scan, pair, connect & audio switch"
-    ],
-    "highlights_de": [
-      "Verbindungskarte für PC, USB-Dongles & Bluetooth-Adapter",
-      "Akku-Warnfarben direkt am Leisten-Icon",
-      "Integriertes Suchen, Koppeln & Verbinden von Geräten"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/bluetooth-map.webp",
-        "caption": "Connection map of USB Bolt/Unifying dongles, adapters, and device batteries",
-        "caption_de": "Verbindungskarte aller Bolt-/Unifying-Empfänger, Adapter und Akkustände"
+        "src": "assets/screenshots/mail-inbox-dark-v2.webp",
+        "caption": "Three-pane dark inbox with keyboard shortcuts and multi-account rail",
+        "caption_de": "Übersichtlicher Posteingang im dunklen Design mit Tastenkürzeln und Kontenleiste"
       },
       {
-        "src": "assets/screenshots/bluetooth-pair.webp",
-        "caption": "Integrated Bluetooth pairing and connection management",
-        "caption_de": "Direkte Bluetooth-Kopplung und Verbindungsverwaltung im Panel"
-      }
-    ]
-  },
-  {
-    "id": "hue-lights",
-    "name": "Maprisma Hue Lights",
-    "version": "v0.2.0",
-    "repoSlug": "maprisma/hue-lights",
-    "tagline": "Local-only Philips Hue rooms, zones, dimmers & scenes in panel & menu bar",
-    "tagline_de": "Philips Hue Räume, Zonen, Dimmer & Szenen lokal aus Leiste & Menüleiste",
-    "description": "Control Philips Hue rooms, zones, individual bulbs, and scenes straight from a Linux panel applet/tray or native macOS (Apple Silicon) menu bar app. Communicates strictly over local HTTPS with pinned bridge certificates — zero cloud account required, translated into 8 languages.",
-    "description_de": "Steuere Philips-Hue-Räume, Zonen, einzelne Lampen und Szenen direkt über dein Linux-Panel/Tray oder die native macOS-Menüleisten-App (Apple Silicon). Kommuniziert ausschließlich lokal per HTTPS mit deiner Hue Bridge — komplett ohne Cloud-Konto und in 8 Sprachen übersetzt.",
-    "category": "monitors",
-    "categoryLabel": "Panel Monitors",
-    "categoryLabel_de": "Panel-Monitore",
-    "featured": false,
-    "tech": "Rust (libcosmic) · SwiftUI · Python",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland",
-      "macOS"
-    ],
-    "icon": "assets/icons/hue.svg",
-    "github": "https://github.com/maprisma/hue-lights",
-    "releases": null,
-    "installCmd": "git clone https://github.com/maprisma/hue-lights.git maprisma-hue-lights\ncd maprisma-hue-lights\n./install.sh",
-    "highlights": [
-      "Room & zone cards glowing in their live light color",
-      "100% local HTTPS to bridge · 8 UI languages",
-      "Available for Linux panels & native macOS (Apple Silicon) menu bar"
-    ],
-    "highlights_de": [
-      "Raum- & Zonenkarten leuchten in ihrer aktuellen Lichtfarbe",
-      "100 % lokal über deine Bridge · 8 Oberflächensprachen",
-      "Für Linux-Panels & native macOS-Menüleiste (Apple Silicon)"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/hue-rooms.webp",
-        "caption": "Room and zone brightness cards with live status count",
-        "caption_de": "Raum- und Zonenkarten mit Helligkeitsreglern und Live-Status"
+        "src": "assets/screenshots/mail-reader-v2.webp",
+        "caption": "Clean conversation reader with blocked remote images banner",
+        "caption_de": "Konversationsansicht mit Schutz vor extern nachgeladenen Bildern"
       },
       {
-        "src": "assets/screenshots/hue-scenes.webp",
-        "caption": "Expanded room card with individual light sliders and one-click scenes",
-        "caption_de": "Aufgeklappter Raum mit Einzellampen und Szenenauswahl"
+        "src": "assets/screenshots/mail-compose-v2.webp",
+        "caption": "Distraction-free reply composer",
+        "caption_de": "Aufgeräumtes Antwort- und Verfassen-Fenster"
+      },
+      {
+        "src": "assets/screenshots/mail-inbox-light.webp",
+        "caption": "Automatic light theme adaptation matching your desktop colors",
+        "caption_de": "Automatische Anpassung an helle Desktop-Farbschemata"
       }
     ]
   },
@@ -576,8 +720,8 @@ window.MAPRISMA_APPS = [
     "description": "The central control hub for the Maprisma family and your Linux desktop. Install, update, and cleanly remove any Maprisma app, manage your other installed apps, place panel and tray icons on COSMIC, KDE Plasma, and Maprisma Shell, check desktop compatibility automatically after COSMIC, KDE, Hyprland, or CachyOS upgrades, and see and change every keyboard shortcut of your desktop on one Shortcuts page. Shared Ask AI rules, Appearance, Voice, Notifications, Presets, and Optimize live here too.",
     "description_de": "Die zentrale Steuerung für alle Maprisma-Apps und deinen Linux-Desktop. Installiere, aktualisiere und entferne Maprisma-Apps per Klick, verwalte deine übrigen Programme, platziere Leisten- und Tray-Symbole unter COSMIC, KDE Plasma und Maprisma Shell, prüfe die Desktop-Kompatibilität automatisch nach COSMIC-, KDE-, Hyprland- oder CachyOS-Upgrades und ändere alle Tastenkürzel auf einer Seite. Gemeinsame Ask-AI-Regeln, Darstellung, Spracheingabe, Benachrichtigungen, Presets und Optimieren gibt es hier auch.",
     "category": "desktop",
-    "categoryLabel": "Desktop Apps",
-    "categoryLabel_de": "Desktop-Apps",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
     "featured": true,
     "tech": "Flutter · Dart · Rust",
     "desktops": [
@@ -616,6 +760,62 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
+    "id": "theme",
+    "name": "Maprisma Theme",
+    "version": "v0.6.2",
+    "repoSlug": "maprisma/theme",
+    "tagline": "Unified theme manager, custom palette builder & workspace presets",
+    "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
+    "description": "Every desktop theme in one keyboard-first gallery for COSMIC, KDE Plasma, and Hyprland. Create themes from any wallpaper, assign day/night schedules or per-workspace themes, configure fonts and blur, or ask a coding agent / local model to design a new palette.",
+    "description_de": "Alle Desktop-Themes an einem Ort für COSMIC, KDE Plasma und Hyprland. Erstelle eigene Themes aus jedem Hintergrundbild, nutze Tag-/Nacht-Automatik oder Themes pro Arbeitsfläche, passe Schriften und Unschärfe an oder lass dir per Ask AI ein neues Theme entwerfen.",
+    "category": "desktop",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
+    "featured": true,
+    "tech": "Flutter · Rust",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland"
+    ],
+    "icon": "assets/icons/theme.svg",
+    "github": "https://github.com/maprisma/theme",
+    "releases": "https://github.com/maprisma/theme/releases",
+    "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/theme/releases):\nsha256sum -c Maprisma-Theme-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Theme-*-x86_64.AppImage\n./Maprisma-Theme-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/theme.git maprisma-theme\ncd maprisma-theme\n./tools/install-local",
+    "highlights": [
+      "Syncs desktop, terminal & editor colors (colors.toml)",
+      "Generate themes from pictures or via Ask AI",
+      "Drag-and-drop workspace layout presets"
+    ],
+    "highlights_de": [
+      "Synchronisiert Desktop-, Terminal- & Editor-Farben (colors.toml)",
+      "Themes aus Bildern oder per Ask AI generieren",
+      "Workspace-Layouts bequem per Drag & Drop festlegen"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/theme-gallery.webp",
+        "caption": "Keyboard-first theme gallery with live desktop previews and favorites",
+        "caption_de": "Schnelle Theme-Galerie mit Live-Desktopvorschau und Favoriten"
+      },
+      {
+        "src": "assets/screenshots/theme-ask-ai.webp",
+        "caption": "Ask AI theme designer using local models or coding agents",
+        "caption_de": "Ask-AI-Theme-Designer mit lokalen Modellen oder Coding-Agenten"
+      },
+      {
+        "src": "assets/screenshots/theme-presets.webp",
+        "caption": "Per-workspace window limits and tiling layout presets",
+        "caption_de": "Fensterlimits und Tiling-Layouts pro Arbeitsfläche"
+      },
+      {
+        "src": "assets/screenshots/theme-tokyo-night.webp",
+        "caption": "Sample coordinated Tokyo Night desktop theme preview",
+        "caption_de": "Beispielvorschau des abgestimmten Tokyo-Night-Themes"
+      }
+    ]
+  },
+  {
     "id": "launcher",
     "name": "Maprisma Launcher",
     "version": "v0.4.1",
@@ -625,8 +825,8 @@ window.MAPRISMA_APPS = [
     "description": "Launch apps, switch windows, organize custom groups, and bind global shortcuts with an owner-colored live keyboard map. Includes an optional layer-shell dock, 3D workspace cube view, and Ask AI package recommendations powered by cloud agents or local LLMs.",
     "description_de": "Starte Apps, wechsle Fenster, organisiere eigene Gruppen und vergib globale Tastenkürzel auf einer farbcodierten Live-Tastaturkarte. Mit optionalem Wayland-Dock, 3D-Würfelansicht und Ask-AI-Paketempfehlungen über lokale LLMs oder Coding-Agenten.",
     "category": "desktop",
-    "categoryLabel": "Desktop Apps",
-    "categoryLabel_de": "Desktop-Apps",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
     "featured": true,
     "tech": "Flutter · Rust",
     "desktops": [
@@ -677,163 +877,6 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
-    "id": "playground",
-    "name": "Maprisma Playground",
-    "version": "v0.3.1",
-    "repoSlug": "maprisma/playground",
-    "tagline": "Benchmark, pit head-to-head, and play chess with your AI agents & LLMs",
-    "tagline_de": "KI-Agenten & lokale LLMs testen, blind vergleichen und im Schach fordern",
-    "description": "Test what the AI agents and local models on your PC can really do — one experiment per tab. Compare speed and token cost side-by-side, judge blind head-to-head answers, play chess against agents, test vision models, or generate images locally via Vulkan.",
-    "description_de": "Probiere aus, was die KI-Agenten und lokalen Modelle auf deinem PC leisten — ein Experiment pro Tab. Vergleiche Geschwindigkeit und Kosten direkt nebeneinander, bewerte Antworten im Blindvergleich, spiele Schach gegen Agenten, teste Bilderkennung oder generiere Bilder lokal per Vulkan.",
-    "category": "ai",
-    "categoryLabel": "AI & Voice",
-    "categoryLabel_de": "KI & Sprache",
-    "featured": true,
-    "tech": "Flutter · Rust",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Linux"
-    ],
-    "icon": "assets/icons/playground.svg",
-    "github": "https://github.com/maprisma/playground",
-    "releases": "https://github.com/maprisma/playground/releases",
-    "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/playground/releases):\nsha256sum -c Maprisma-Playground-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Playground-*-x86_64.AppImage\n./Maprisma-Playground-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/playground.git maprisma-playground\ncd maprisma-playground\n./tools/install-local",
-    "highlights": [
-      "Speed, token & cost benchmarks across agents",
-      "Blind head-to-head judging & agent Chess",
-      "Local Vulkan image generation (stable-diffusion.cpp)"
-    ],
-    "highlights_de": [
-      "Geschwindigkeits-, Token- & Kostenvergleich",
-      "Blind-Duell-Bewertung & Agenten-Schach",
-      "Lokale Vulkan-Bildgenerierung (stable-diffusion.cpp)"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/playground-chess.webp",
-        "caption": "Play chess against local LLMs or coding agents, or watch two agents play",
-        "caption_de": "Schach gegen lokale LLMs oder Coding-Agenten — oder Agent gegen Agent"
-      },
-      {
-        "src": "assets/screenshots/playground-speed.webp",
-        "caption": "Run identical prompts across multiple agents and local models to compare speed & cost",
-        "caption_de": "Gleiche Aufgabe an mehrere Agenten & lokale Modelle senden: Tempo & Kosten im Vergleich"
-      },
-      {
-        "src": "assets/screenshots/playground-automaton.webp",
-        "caption": "Interactive cellular automaton playground tab",
-        "caption_de": "Interaktiver Zellulärer-Automat-Tab"
-      },
-      {
-        "src": "assets/screenshots/playground-generate.webp",
-        "caption": "100% local text-to-image generation on your GPU with SHA-256 verified weights",
-        "caption_de": "100 % lokale Bildgenerierung auf deiner Grafikkarte mit SHA-256-geprüften Modellen"
-      }
-    ]
-  },
-  {
-    "id": "mail",
-    "name": "Maprisma Mail",
-    "version": "v0.11.7",
-    "repoSlug": "maprisma/mail",
-    "tagline": "Fast, keyboard-driven IMAP & JMAP mail client for Linux & Windows",
-    "tagline_de": "Schnelles, tastaturfreundliches IMAP- & JMAP-Mailprogramm für Linux & Windows",
-    "description": "A clean, privacy-first mail client for Linux and Windows built in Flutter on top of the Rust omamail engine. Supports Gmail, Microsoft, Fastmail (JMAP), iCloud, t-online.de, and any IMAP/SMTP server with remote image & tracker blocking, conversation threads, Reading/Original/Plain modes, attachments, 5-second Undo for send and folder actions, Vim-style keyboard shortcuts, Ask AI integration, and automatic light/dark desktop theme matching in 8 languages.",
-    "description_de": "Ein schlankes, datenschutzfreundliches Mail-Programm für Linux und Windows in Flutter auf Basis der Rust-Engine omamail. Unterstützt Gmail, Microsoft, Fastmail (JMAP), iCloud, t-online.de sowie beliebige IMAP/SMTP-Konten mit Nachlade-Schutz für Bilder & Tracker, Konversationsansicht, Lese-/Original-/Klartext-Modi, Anhängen, 5-Sekunden-Rückgängig für Senden und Verschieben, schneller Tastatursteuerung, Ask-AI-Integration und automatischem Hell-/Dunkel-Design in 8 Sprachen.",
-    "category": "desktop",
-    "categoryLabel": "Desktop Apps",
-    "categoryLabel_de": "Desktop-Apps",
-    "featured": true,
-    "tech": "Flutter · Rust (omamail)",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland",
-      "Windows"
-    ],
-    "icon": "assets/icons/mail.svg",
-    "github": "https://github.com/maprisma/mail",
-    "releases": "https://github.com/maprisma/mail/releases",
-    "installCmd": "git clone https://github.com/maprisma/mail.git maprisma-mail\ncd maprisma-mail\n./tools/install-local",
-    "highlights": [
-      "IMAP/SMTP & Fastmail JMAP via Rust omamail backend for Linux & Windows",
-      "Remote tracker & image blocking by default with Reading, Original & Plain modes",
-      "5-second Undo for send, archive, trash, spam & move, plus drag-to-folder and bulk bar",
-      "Full keyboard navigation (j/k, e, r, c, ?), Ask AI, and 8 languages with light & dark themes"
-    ],
-    "highlights_de": [
-      "IMAP/SMTP & Fastmail JMAP über Rust-Backend omamail für Linux & Windows",
-      "Externe Bilder & Tracker standardmäßig blockiert, Lese-/Original-/Klartext-Ansicht",
-      "5-Sekunden-Rückgängig für Senden, Archiv, Papierkorb, Spam & Verschieben sowie Drag-and-Drop",
-      "Komplette Tastatursteuerung (j/k, e, r, c, ?), Ask AI und 8 Sprachen im Hell-/Dunkel-Design"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/mail-inbox-dark.webp",
-        "caption": "Three-pane dark inbox with keyboard shortcuts and multi-account rail",
-        "caption_de": "Übersichtlicher Posteingang im dunklen Design mit Tastenkürzeln und Kontenleiste"
-      },
-      {
-        "src": "assets/screenshots/mail-reader.webp",
-        "caption": "Clean conversation reader with blocked remote images banner",
-        "caption_de": "Konversationsansicht mit Schutz vor extern nachgeladenen Bildern"
-      },
-      {
-        "src": "assets/screenshots/mail-compose.webp",
-        "caption": "Distraction-free reply composer",
-        "caption_de": "Aufgeräumtes Antwort- und Verfassen-Fenster"
-      },
-      {
-        "src": "assets/screenshots/mail-inbox-light.webp",
-        "caption": "Automatic light theme adaptation matching your desktop colors",
-        "caption_de": "Automatische Anpassung an helle Desktop-Farbschemata"
-      }
-    ]
-  },
-  {
-    "id": "dictation",
-    "name": "Maprisma Dictation",
-    "version": "v0.1.0",
-    "repoSlug": "maprisma/dictation",
-    "tagline": "Local Whisper voice dictation & top-center AI voice overlay for Linux & macOS",
-    "tagline_de": "Lokale Whisper-Spracheingabe & KI-Sprach-Overlay für Linux & macOS",
-    "description": "Local GPU-accelerated voice dictation and a sleek top-center aura pill overlay. On Linux it provides one shared D-Bus voice service (`com.maprisma.Voice1`) via whisper.cpp + Vulkan; on macOS (Apple Silicon) it ships as a native SwiftUI menu bar app with whisper.cpp Metal, Option+Space hotkey, auto-paste, and safe desktop commands in 8 languages.",
-    "description_de": "Lokale GPU-beschleunigte Spracheingabe mit schwebendem Aura-Overlay am oberen Bildschirmrand. Unter Linux als gemeinsamer D-Bus-Sprachdienst (`com.maprisma.Voice1`) mit whisper.cpp + Vulkan; unter macOS (Apple Silicon) als native SwiftUI-Menüleisten-App mit whisper.cpp Metal, Option+Leertaste-Kürzel, Auto-Einfügen und sicheren Sprachbefehlen in 8 Sprachen.",
-    "category": "ai",
-    "categoryLabel": "AI & Voice",
-    "categoryLabel_de": "KI & Sprache",
-    "featured": false,
-    "tech": "Rust · SwiftUI · whisper.cpp",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland",
-      "macOS"
-    ],
-    "icon": "assets/icons/dictation.svg",
-    "github": "https://github.com/maprisma/dictation",
-    "releases": null,
-    "installCmd": "git clone https://github.com/maprisma/dictation.git maprisma-dictation\ncd maprisma-dictation\n./install.sh",
-    "highlights": [
-      "Offline GPU speech-to-text via whisper.cpp (Vulkan on Linux, Metal on macOS)",
-      "Floating aura overlay with global shortcut, VAD auto-stop & AI helper answers",
-      "Native macOS (Apple Silicon) menu bar app & 8 UI languages"
-    ],
-    "highlights_de": [
-      "Offline-Spracherkennung auf der GPU via whisper.cpp (Vulkan unter Linux, Metal auf macOS)",
-      "Schwebendes Aura-Overlay mit globalem Kürzel, VAD-Auto-Stopp & KI-Antworten",
-      "Native macOS-Menüleisten-App (Apple Silicon) & 8 Oberflächensprachen"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/dictation-preview.svg",
-        "caption": "Top-center aura voice pill and session D-Bus voice service",
-        "caption_de": "Schwebendes Sprach-Overlay mit Aura-Ring und lokalem D-Bus-Sprachdienst"
-      }
-    ]
-  },
-  {
     "id": "screenshot",
     "name": "Maprisma Screenshot",
     "version": "v0.1.0",
@@ -843,8 +886,8 @@ window.MAPRISMA_APPS = [
     "description": "Capture a screen region, active window, or full screen on Wayland (Hyprland, KDE Plasma, COSMIC) and extract text straight into your clipboard with local Tesseract OCR. Includes a StatusNotifierItem bar icon and COSMIC panel applet, an Ask AI assistant panel backed by your shared Maprisma AI helper, 8 interface languages, and a built-in concurrent MCP JSON-RPC 2.0 server (`maprisma-screenshot --mcp`) for coding agents.",
     "description_de": "Nimm Bildschirmbereiche, aktive Fenster oder den ganzen Bildschirm unter Wayland (Hyprland, KDE Plasma, COSMIC) auf und extrahiere Text direkt per lokalem Tesseract-OCR in die Zwischenablage. Mit StatusNotifierItem-Leistensymbol und COSMIC-Panel-Applet, Ask-AI-Assistent über deinen gemeinsamen Maprisma-KI-Helfer, 8 Oberflächensprachen und integriertem MCP-Server (`maprisma-screenshot --mcp`) für KI-Agenten.",
     "category": "desktop",
-    "categoryLabel": "Desktop Apps",
-    "categoryLabel_de": "Desktop-Apps",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
     "featured": false,
     "tech": "Rust · libcosmic · Tesseract OCR",
     "desktops": [
@@ -884,9 +927,9 @@ window.MAPRISMA_APPS = [
     "tagline_de": "Benachrichtigungsverlauf, Ungelesen-Zähler & zeitgesteuertes Nicht stören",
     "description": "A lightweight notification center for COSMIC, KDE Plasma, and Hyprland. Keeps your desktop's native popups intact while recording a searchable, per-app grouped notification history with unread counts and manual or scheduled Do Not Disturb.",
     "description_de": "Eine schlanke Benachrichtigungszentrale für COSMIC, KDE Plasma und Hyprland. Die nativen Desktop-Popups bleiben erhalten, während Maprisma Notifier alle Meldungen nach App gruppiert speichert — inklusive Ungelesen-Zähler und Nicht-stören-Zeitplan.",
-    "category": "monitors",
-    "categoryLabel": "Panel Monitors",
-    "categoryLabel_de": "Panel-Monitore",
+    "category": "desktop",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
     "featured": false,
     "tech": "Rust (libcosmic)",
     "desktops": [
@@ -925,9 +968,9 @@ window.MAPRISMA_APPS = [
     "tagline_de": "Komplette, farbsynchronisierte Hyprland-Desktop-Shell auf Quickshell-Basis",
     "description": "Turns a bare Hyprland session into a cohesive Maprisma desktop using Quickshell: multi-monitor top bar, notification server with actions and DND, wallpaper daemon, PAM lock screen, volume/brightness OSD, and screenshot/recording/clipboard helpers.",
     "description_de": "Verwandelt eine Hyprland-Sitzung mit einer einzigen Quickshell-Konfiguration in einen kompletten Maprisma-Desktop: Leiste auf allen Monitoren, Benachrichtigungsserver, Wallpaper, PAM-Sperrbildschirm, Lautstärke-/Helligkeits-OSD sowie Screenshot- und Clipboard-Helfer.",
-    "category": "shell",
-    "categoryLabel": "Shell & Windowing",
-    "categoryLabel_de": "Shell & Fenster",
+    "category": "desktop",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
     "featured": false,
     "tech": "QML (Quickshell) · Shell",
     "desktops": [
@@ -964,9 +1007,9 @@ window.MAPRISMA_APPS = [
     "tagline_de": "KDE-Plasma-6-Leistenwidget zum freien Sortieren aller Maprisma-Icons",
     "description": "KDE Plasma's default system tray sorts icons on its own; Maprisma Icons puts all your Maprisma apps in a dedicated Plasma 6 panel row where you can click, hold, and drag them into your preferred permanent order — with attention dots and native menus.",
     "description_de": "Da KDE Plasmas Systemabschnitt Symbole selbst sortiert, bündelt Maprisma Icons alle Maprisma-Apps in einer eigenen Leistenreihe: einfach anklicken, halten und dauerhaft in deine Wunschreihenfolge ziehen.",
-    "category": "shell",
-    "categoryLabel": "Shell & Windowing",
-    "categoryLabel_de": "Shell & Fenster",
+    "category": "desktop",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
     "featured": false,
     "tech": "KDE Plasma 6 QML · Python",
     "desktops": [
@@ -991,45 +1034,6 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/icons-kde-panel.webp",
         "caption": "Maprisma Icons in the KDE Plasma 6 panel: your Maprisma apps in one row, in your own order",
         "caption_de": "Maprisma Icons in der KDE-Plasma-6-Leiste: alle Maprisma-Apps in einer Reihe, in deiner Reihenfolge"
-      }
-    ]
-  },
-  {
-    "id": "addons",
-    "name": "Maprisma Add-ons",
-    "version": "v2.1.5",
-    "repoSlug": "maprisma/maprisma-addons",
-    "tagline": "Cryptographically signed, data-only agent & LLM adapters for Maprisma",
-    "tagline_de": "Kryptografisch signierte, reine Daten-Adapter für Agenten & lokale LLMs",
-    "description": "The public catalog of agent adapters, local LLM definitions, and online provider specs fetched by Maprisma. Every catalog and zip is Ed25519 SSH-signed and verified against the built-in author key — pure declarative data with zero add-on code execution.",
-    "description_de": "Der öffentliche Katalog der Agenten-Adapter, lokalen LLM-Definitionen und Online-Anbieter für Maprisma. Jedes Paket ist per Ed25519-SSH-Schlüssel signiert und wird von Maprisma geprüft — reine Daten ohne fremden Programmcode.",
-    "category": "ai",
-    "categoryLabel": "AI & Voice",
-    "categoryLabel_de": "KI & Sprache",
-    "featured": false,
-    "tech": "JSON · Ed25519 SSH Signatures",
-    "desktops": [
-      "Linux"
-    ],
-    "icon": "assets/icons/addons.svg",
-    "github": "https://github.com/maprisma/maprisma-addons",
-    "releases": null,
-    "installCmd": "# Verified & fetched automatically inside Maprisma (Setup → Add-ons).\n# Inspect or verify the signed catalog repository directly:\ngit clone https://github.com/maprisma/maprisma-addons.git",
-    "highlights": [
-      "Ed25519 signature verification built into Maprisma",
-      "Pure data definitions — no arbitrary plugin code",
-      "Adapters for Claude, Codex, Gemini, Ollama, llama.cpp & more"
-    ],
-    "highlights_de": [
-      "Fest eingebaute Ed25519-Signaturprüfung in Maprisma",
-      "Reine Datendefinitionen — kein ausführbarer Add-on-Code",
-      "Adapter für Claude, Codex, Gemini, Ollama, llama.cpp u. v. m."
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/addons-catalog.webp",
-        "caption": "Install, update and switch off signed add-ons for agents and local LLM providers",
-        "caption_de": "Signierte Add-ons für Agenten und lokale LLM-Anbieter installieren, aktualisieren und abschalten"
       }
     ]
   }
