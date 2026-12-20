@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:8e9df1f48090)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:72bd9f206b21)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -283,7 +283,7 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/llm-monitor-v3.webp",
+        "src": "assets/screenshots/llm-monitor-v4.webp",
         "caption": "Detailed GPU VRAM, context buffer fill, tokens/sec, and active runtime breakdown",
         "caption_de": "Detailansicht zu GPU-Speicher, Kontextpuffer, Tok/s und aktiven LLM-Diensten"
       }
