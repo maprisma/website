@@ -64,7 +64,8 @@ window.MAPRISMA_APPS = [
       "KDE Plasma",
       "Hyprland",
       "Linux",
-      "Windows"
+      "Windows",
+      "GNOME"
     ],
     "icon": "assets/icons/ai-monitor.svg",
     "github": "https://github.com/maprisma/ai-monitor",
@@ -129,7 +130,8 @@ window.MAPRISMA_APPS = [
       "KDE Plasma",
       "Hyprland",
       "Linux",
-      "Windows"
+      "Windows",
+      "GNOME"
     ],
     "icon": "assets/icons/maprisma.svg",
     "github": "https://github.com/maprisma/maprisma",
@@ -208,7 +210,8 @@ window.MAPRISMA_APPS = [
     "desktops": [
       "COSMIC",
       "KDE Plasma",
-      "Linux"
+      "Linux",
+      "GNOME"
     ],
     "icon": "assets/icons/playground.svg",
     "github": "https://github.com/maprisma/playground",
@@ -265,7 +268,8 @@ window.MAPRISMA_APPS = [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "Windows"
+      "Windows",
+      "GNOME"
     ],
     "icon": "assets/icons/llm.svg",
     "github": "https://github.com/maprisma/llm-monitor",
@@ -386,7 +390,8 @@ window.MAPRISMA_APPS = [
     "desktops": [
       "COSMIC",
       "KDE Plasma",
-      "Hyprland"
+      "Hyprland",
+      "GNOME"
     ],
     "icon": "assets/icons/hue.svg",
     "github": "https://github.com/maprisma/hue-lights",
@@ -433,7 +438,8 @@ window.MAPRISMA_APPS = [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "Windows"
+      "Windows",
+      "GNOME"
     ],
     "icon": "assets/icons/wlan.svg",
     "github": "https://github.com/maprisma/wlan-monitor",
@@ -480,7 +486,8 @@ window.MAPRISMA_APPS = [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "Windows"
+      "Windows",
+      "GNOME"
     ],
     "icon": "assets/icons/bluetooth.svg",
     "github": "https://github.com/maprisma/bluetooth-monitor",
@@ -528,7 +535,8 @@ window.MAPRISMA_APPS = [
       "KDE Plasma",
       "Hyprland",
       "Linux",
-      "Windows"
+      "Windows",
+      "GNOME"
     ],
     "icon": "assets/icons/chords.svg",
     "github": "https://github.com/maprisma/chords",
@@ -609,7 +617,8 @@ window.MAPRISMA_APPS = [
       "KDE Plasma",
       "Hyprland",
       "Linux",
-      "Windows"
+      "Windows",
+      "GNOME"
     ],
     "icon": "assets/icons/radio.svg",
     "github": "https://github.com/maprisma/radio",
@@ -669,7 +678,8 @@ window.MAPRISMA_APPS = [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "Windows"
+      "Windows",
+      "GNOME"
     ],
     "icon": "assets/icons/mail.svg",
     "github": "https://github.com/maprisma/mail",
@@ -728,7 +738,8 @@ window.MAPRISMA_APPS = [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "Linux"
+      "Linux",
+      "GNOME"
     ],
     "icon": "assets/icons/settings.svg",
     "github": "https://github.com/maprisma/settings",
@@ -771,8 +782,8 @@ window.MAPRISMA_APPS = [
     "repoSlug": "maprisma/theme",
     "tagline": "Unified theme manager, custom palette builder & workspace presets",
     "tagline_de": "Theme-Manager, eigener Farbpaletten-Editor & Workspace-Layouts",
-    "description": "Every desktop theme in one keyboard-first gallery for COSMIC, KDE Plasma, and Hyprland. Create themes from any wallpaper, assign day/night schedules or per-workspace themes, configure fonts and blur, or ask a coding agent / local model to design a new palette.",
-    "description_de": "Alle Desktop-Themes an einem Ort für COSMIC, KDE Plasma und Hyprland. Erstelle eigene Themes aus jedem Hintergrundbild, nutze Tag-/Nacht-Automatik oder Themes pro Arbeitsfläche, passe Schriften und Unschärfe an oder lass dir per Ask AI ein neues Theme entwerfen.",
+    "description": "Every desktop theme in one keyboard-first gallery for COSMIC, KDE Plasma, Hyprland, and GNOME. Create themes from any wallpaper, assign day/night schedules or per-workspace themes, configure fonts and blur, or ask a coding agent / local model to design a new palette.",
+    "description_de": "Alle Desktop-Themes an einem Ort für COSMIC, KDE Plasma, Hyprland und GNOME. Erstelle eigene Themes aus jedem Hintergrundbild, nutze Tag-/Nacht-Automatik oder Themes pro Arbeitsfläche, passe Schriften und Unschärfe an oder lass dir per Ask AI ein neues Theme entwerfen.",
     "category": "desktop",
     "categoryLabel": "Desktop & System",
     "categoryLabel_de": "Desktop & System",
@@ -781,7 +792,8 @@ window.MAPRISMA_APPS = [
     "desktops": [
       "COSMIC",
       "KDE Plasma",
-      "Hyprland"
+      "Hyprland",
+      "GNOME"
     ],
     "icon": "assets/icons/theme.svg",
     "github": "https://github.com/maprisma/theme",
@@ -888,8 +900,8 @@ window.MAPRISMA_APPS = [
     "repoSlug": "maprisma/screenshot",
     "tagline": "Fast, local Wayland screenshot & OCR tool with bar icon, Ask AI & MCP server",
     "tagline_de": "Schnelles, lokales Wayland-Screenshot- & OCR-Tool mit Leistensymbol, Ask AI & MCP-Server",
-    "description": "Capture a screen region, active window, or full screen on Wayland (Hyprland, KDE Plasma, COSMIC) and extract text straight into your clipboard with local Tesseract OCR. Includes a StatusNotifierItem bar icon and COSMIC panel applet, an Ask AI assistant panel backed by your shared Maprisma AI helper, 8 interface languages, and a built-in concurrent MCP JSON-RPC 2.0 server (`maprisma-screenshot --mcp`) for coding agents.",
-    "description_de": "Nimm Bildschirmbereiche, aktive Fenster oder den ganzen Bildschirm unter Wayland (Hyprland, KDE Plasma, COSMIC) auf und extrahiere Text direkt per lokalem Tesseract-OCR in die Zwischenablage. Mit StatusNotifierItem-Leistensymbol und COSMIC-Panel-Applet, Ask-AI-Assistent über deinen gemeinsamen Maprisma-KI-Helfer, 8 Oberflächensprachen und integriertem MCP-Server (`maprisma-screenshot --mcp`) für KI-Agenten.",
+    "description": "Capture a screen region, active window, or full screen on Wayland (Hyprland, KDE Plasma, COSMIC, and GNOME via xdg-desktop-portal) and extract text straight into your clipboard with local Tesseract OCR. Includes a StatusNotifierItem bar icon and COSMIC panel applet, an Ask AI assistant panel backed by your shared Maprisma AI helper, 8 interface languages, and a built-in concurrent MCP JSON-RPC 2.0 server (`maprisma-screenshot --mcp`) for coding agents.",
+    "description_de": "Nimm Bildschirmbereiche, aktive Fenster oder den ganzen Bildschirm unter Wayland (Hyprland, KDE Plasma, COSMIC sowie GNOME über xdg-desktop-portal) auf und extrahiere Text direkt per lokalem Tesseract-OCR in die Zwischenablage. Mit StatusNotifierItem-Leistensymbol und COSMIC-Panel-Applet, Ask-AI-Assistent über deinen gemeinsamen Maprisma-KI-Helfer, 8 Oberflächensprachen und integriertem MCP-Server (`maprisma-screenshot --mcp`) für KI-Agenten.",
     "category": "desktop",
     "categoryLabel": "Desktop & System",
     "categoryLabel_de": "Desktop & System",
@@ -899,7 +911,8 @@ window.MAPRISMA_APPS = [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
-      "Linux"
+      "Linux",
+      "GNOME"
     ],
     "icon": "assets/icons/maprisma-screenshot.svg",
     "github": "https://github.com/maprisma/screenshot",
