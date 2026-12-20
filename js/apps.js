@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:66f8447cb305)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:9c09edfff68a)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -283,7 +283,7 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/llm-monitor.webp",
+        "src": "assets/screenshots/llm-monitor-v2.webp",
         "caption": "Detailed GPU VRAM, context buffer fill, tokens/sec, and active runtime breakdown",
         "caption_de": "Detailansicht zu GPU-Speicher, Kontextpuffer, Tok/s und aktiven LLM-Diensten"
       }
@@ -451,12 +451,12 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/wlan-devices.webp",
+        "src": "assets/screenshots/wlan-devices-v2.webp",
         "caption": "Connected devices grouped by platform with signal quality and VPN check",
         "caption_de": "Verbundene Geräte nach Plattform gruppiert inklusive Signalstärke & VPN-Check"
       },
       {
-        "src": "assets/screenshots/wlan-map.webp",
+        "src": "assets/screenshots/wlan-map-v2.webp",
         "caption": "Network topology map organized by 6 GHz, 5 GHz, 2.4 GHz, and LAN",
         "caption_de": "Netzwerkkarte aufgeteilt nach 6 GHz, 5 GHz, 2,4 GHz und LAN"
       }
@@ -498,12 +498,12 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/bluetooth-map.webp",
+        "src": "assets/screenshots/bluetooth-map-v2.webp",
         "caption": "Connection map of USB Bolt/Unifying dongles, adapters, and device batteries",
         "caption_de": "Verbindungskarte aller Bolt-/Unifying-Empfänger, Adapter und Akkustände"
       },
       {
-        "src": "assets/screenshots/bluetooth-pair.webp",
+        "src": "assets/screenshots/bluetooth-pair-v2.webp",
         "caption": "Integrated Bluetooth pairing and connection management",
         "caption_de": "Direkte Bluetooth-Kopplung und Verbindungsverwaltung im Panel"
       }
