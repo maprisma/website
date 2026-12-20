@@ -713,12 +713,12 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.16.0",
+    "version": "v0.19.0",
     "repoSlug": "maprisma/settings",
-    "tagline": "Install, update, remove Maprisma & system apps and place bar icons",
-    "tagline_de": "Maprisma- & System-Apps installieren, aktualisieren, entfernen & Leisten-Icons platzieren",
-    "description": "The central control hub for the Maprisma family and your Linux desktop. Install, update, and cleanly remove any Maprisma app, manage your other installed apps, place panel and tray icons on COSMIC, KDE Plasma, and Maprisma Shell, check desktop compatibility automatically after COSMIC, KDE, Hyprland, or CachyOS upgrades, and see and change every keyboard shortcut of your desktop on one Shortcuts page. Shared Ask AI rules, Appearance, Voice, Notifications, Presets, and Optimize live here too.",
-    "description_de": "Die zentrale Steuerung für alle Maprisma-Apps und deinen Linux-Desktop. Installiere, aktualisiere und entferne Maprisma-Apps per Klick, verwalte deine übrigen Programme, platziere Leisten- und Tray-Symbole unter COSMIC, KDE Plasma und Maprisma Shell, prüfe die Desktop-Kompatibilität automatisch nach COSMIC-, KDE-, Hyprland- oder CachyOS-Upgrades und ändere alle Tastenkürzel auf einer Seite. Gemeinsame Ask-AI-Regeln, Darstellung, Spracheingabe, Benachrichtigungen, Presets und Optimieren gibt es hier auch.",
+    "tagline": "The central Linux desktop & Maprisma control hub — apps, displays, storage, shortcuts & bar icons",
+    "tagline_de": "Die zentrale Steuerung für Linux-Desktop & Maprisma — Apps, Displays, Speicher, Kürzel & Leisten-Icons",
+    "description": "The central control hub for the Maprisma family and your Linux desktop on COSMIC, KDE Plasma, and Hyprland. Install, update, and cleanly remove any Maprisma app, manage system packages, place panel and tray icons, and check desktop compatibility automatically after OS upgrades. Includes an interactive Display arrangement canvas (Hyprland), a Storage & System Overview page (hardware, memory, mounts, and disk usage), a customizable sidebar with hide/pin/Everyday-or-Power-User presets and header legend, global/per-app App Skins, and a unified Shortcuts page for every desktop keybinding. Shared Ask AI rules, Appearance, Voice, Notifications, Presets, and Optimize live here too.",
+    "description_de": "Die zentrale Steuerung für alle Maprisma-Apps und deinen Linux-Desktop unter COSMIC, KDE Plasma und Hyprland. Installiere, aktualisiere und entferne Maprisma-Apps per Klick, verwalte Systempakete, platziere Leisten- und Tray-Symbole und prüfe die Desktop-Kompatibilität automatisch nach OS-Upgrades. Mit interaktiver Display-Anordnung (Hyprland), Speicher- & Systemübersicht (Hardware, Arbeitsspeicher, Einhängepunkte und Laufwerke), anpassbarer Seitenleiste mit Ausblenden/Anheften/Alltags- oder Power-User-Presets samt Header-Legende, App-Skins sowie einer gemeinsamen Tastenkürzel-Seite. Ask-AI-Regeln, Darstellung, Spracheingabe, Benachrichtigungen, Presets und Optimieren sind ebenfalls integriert.",
     "category": "desktop",
     "categoryLabel": "Desktop & System",
     "categoryLabel_de": "Desktop & System",
@@ -735,27 +735,32 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/settings/releases",
     "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/settings/releases):\nsha256sum -c Maprisma-Settings-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Settings-*-x86_64.AppImage\n./Maprisma-Settings-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/settings.git maprisma-settings\ncd maprisma-settings\n./tools/install-local",
     "highlights": [
-      "New in 0.16: Background Desktop Compatibility Monitor checks installed Maprisma apps after COSMIC, KDE, Hyprland, or CachyOS upgrades and distinguishes Update available from Update needed",
-      "Shortcuts page lists every desktop shortcut with readable names across Hyprland, KDE Plasma (kglobalaccel), and COSMIC",
-      "One-click install & atomic updates for all Maprisma apps",
-      "Panel & system tray icon placement + shared Appearance, Ask AI safety rules, and Voice settings"
+      "New in v0.19.0: Interactive Display arrangement canvas (Hyprland), Storage & System Overview page, sidebar hide/pin/presets, and header legend",
+      "Global & per-app App Skin support, Background Desktop Compatibility Monitor, and one-click atomic Maprisma app updates",
+      "Unified Shortcuts page with readable names across Hyprland, KDE Plasma (kglobalaccel), and COSMIC",
+      "Panel & system tray icon placement + shared Appearance, Ask AI safety rules, Voice, Presets, and Optimize"
     ],
     "highlights_de": [
-      "Neu in 0.16: Hintergrund-Kompatibilitätsprüfung für installierte Maprisma-Apps nach COSMIC-, KDE-, Hyprland- oder CachyOS-Upgrades mit klarer Unterscheidung zwischen Update verfügbar und Update nötig",
-      "Die Seite Tastenkürzel zeigt alle Kürzel des Desktops mit lesbaren Namen unter Hyprland, KDE Plasma (kglobalaccel) und COSMIC",
-      "1-Klick-Installation & atomare Updates für alle Maprisma-Apps",
-      "Leisten- und System-Tray-Icons + gemeinsame Darstellungs-, Ask-AI- und Spracheingabe-Einstellungen"
+      "Neu in v0.19.0: Interaktive Display-Anordnung (Hyprland), Speicher- & Systemübersicht, anpassbare Seitenleiste mit Presets und Header-Legende",
+      "Globale & App-spezifische App-Skins, automatische Kompatibilitätsprüfung nach Desktop-Upgrades und atomare 1-Klick-Updates",
+      "Einheitliche Tastenkürzel-Seite mit lesbaren Namen unter Hyprland, KDE Plasma (kglobalaccel) und COSMIC",
+      "Leisten- und System-Tray-Icons + gemeinsame Darstellungs-, Ask-AI-, Spracheingabe-, Preset- und Optimieren-Einstellungen"
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/settings-shortcuts.webp",
-        "caption": "Every keyboard shortcut of the desktop in one place, sorted into categories, with search and filters",
-        "caption_de": "Alle Tastenkürzel des Desktops an einem Ort, nach Kategorien sortiert, mit Suche und Filtern"
+        "src": "assets/screenshots/settings-apps-v2.webp",
+        "caption": "Maprisma Apps & customizable sidebar — one-click updates, bar icon placement, and Everyday / Power User presets",
+        "caption_de": "Maprisma-Apps & anpassbare Seitenleiste — 1-Klick-Updates, Leisten-Icons und Alltags- / Power-User-Presets"
       },
       {
-        "src": "assets/screenshots/settings-apps.webp",
-        "caption": "Manage installed Maprisma apps, updates, bar icons, and Ask AI rules",
-        "caption_de": "Installierte Maprisma-Apps, Updates, Leisten-Icons und Ask-AI-Regeln verwalten"
+        "src": "assets/screenshots/settings-storage-v2.webp",
+        "caption": "Storage & System Overview — hardware, memory, software stack, mounts, and block devices at a glance",
+        "caption_de": "Speicher- & Systemübersicht — Hardware, Arbeitsspeicher, Software-Stack, Einhängepunkte und Laufwerke auf einen Blick"
+      },
+      {
+        "src": "assets/screenshots/settings-shortcuts-v2.webp",
+        "caption": "Every keyboard shortcut of the desktop in one place, sorted into categories, with search and filters",
+        "caption_de": "Alle Tastenkürzel des Desktops an einem Ort, nach Kategorien sortiert, mit Suche und Filtern"
       }
     ]
   },
