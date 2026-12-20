@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:ac55f64f4c0c)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:8e9df1f48090)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -554,37 +554,37 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/chords-practice-beat-164.webp",
+        "src": "assets/screenshots/chords-practice-beat-v3.webp",
         "caption": "Practice with the Beat lane right under Chords: detected time signature, bar starts, beats and off-beats, synced with tab and notation",
         "caption_de": "Üben mit Beat-Spur direkt unter den Akkorden: erkannte Taktart, Taktanfänge, Schläge und Off-Beats, synchron zu Tab und Noten"
       },
       {
-        "src": "assets/screenshots/chords-tuner-164.webp",
+        "src": "assets/screenshots/chords-tuner-v3.webp",
         "caption": "Animated Guitar, Violin & Bass Tuner: live microphone pitch, cents gauge, tighten/loosen hints and per-string Tuned ✓",
         "caption_de": "Animiertes Stimmgerät für Gitarre, Violine & Bass: Live-Tonhöhe vom Mikrofon, Cent-Anzeige, Spannen-/Lockern-Hinweise und Gestimmt ✓ pro Saite"
       },
       {
-        "src": "assets/screenshots/chords-rhythm-164.webp",
+        "src": "assets/screenshots/chords-rhythm-v3.webp",
         "caption": "Rhythm Practice: Groove Wheel, strumming hand and 5-lane step sequencer, here a Balkan 7/8 groove with the Darbuka & Riq kit",
         "caption_de": "Rhythmus-Übung: Groove-Rad, Schlaghand und 5-spuriger Step-Sequenzer, hier ein Balkan-7/8-Groove mit dem Darbuka-&-Riq-Kit"
       },
       {
-        "src": "assets/screenshots/chords-timeline.webp",
+        "src": "assets/screenshots/chords-timeline-v3.webp",
         "caption": "Multi-instrument Practice Timeline with Piano chord diagrams, Saxophone & Keys lanes, Notation, and per-channel audio mute",
         "caption_de": "Mehrspur-Übungszeitachse mit Klavier-Akkorddiagrammen, Saxophon- & Tasten-Spuren, Noten und Kanal-Stummschaltung"
       },
       {
-        "src": "assets/screenshots/chords-bass-mode.webp",
+        "src": "assets/screenshots/chords-bass-mode-v3.webp",
         "caption": "4-string Bass chord preview, Guitar & Bass tab lanes, and Bass F-clef notation with inline instrument filter",
         "caption_de": "4-Saiter-Bass-Akkordvorschau, Gitarren- & Bass-Tabs sowie Notenschrift im Bassschlüssel mit Direktfilter"
       },
       {
-        "src": "assets/screenshots/chords-sheet.webp",
+        "src": "assets/screenshots/chords-sheet-v3.webp",
         "caption": "Interactive Chord Sheet with Guitar/Piano/Bass diagrams, Capo/Transpose/Easy controls, and finger-by-finger chord preview",
         "caption_de": "Interaktives Songblatt mit Gitarren-/Klavier-/Bass-Diagrammen, Kapo/Transponieren/Einfach und Griffvorschau"
       },
       {
-        "src": "assets/screenshots/chords-library.webp",
+        "src": "assets/screenshots/chords-library-v3.webp",
         "caption": "Private local song library with YouTube link paste, audio file drop, live desktop Listen capture, and Ask AI",
         "caption_de": "Private lokale Song-Bibliothek mit YouTube-Import, Audio-Drop, Desktop-Aufnahme und Ask AI"
       }
