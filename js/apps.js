@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:e05ca873c8b1)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:ac55f64f4c0c)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -155,17 +155,17 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/maprisma-projects-tab.webp",
+        "src": "assets/screenshots/maprisma-projects-tab-v3.webp",
         "caption": "The Projects tab showing Needs permission, worktree & budget status next to AI Map",
         "caption_de": "Der Projekte-Tab mit Status „Berechtigung nötig“, Worktree- und Budget-Überblick neben der KI-Karte"
       },
       {
-        "src": "assets/screenshots/maprisma-project-center.webp",
+        "src": "assets/screenshots/maprisma-project-center-v3.webp",
         "caption": "AI Project Center: live ACP permission brokering (Allow once, Allow for run, Deny)",
         "caption_de": "AI Project Center: Live-ACP-Berechtigungssteuerung (Einmal erlauben, Für Lauf erlauben, Ablehnen)"
       },
       {
-        "src": "assets/screenshots/maprisma-acp-details.webp",
+        "src": "assets/screenshots/maprisma-acp-details-v3.webp",
         "caption": "Agent Details: ACP readiness badge and detected editor clients (Zed, Neovim, VS Code)",
         "caption_de": "Agenten-Details: ACP-Status-Badge und erkannte Editor-Clients (Zed, Neovim, VS Code)"
       },
@@ -404,12 +404,12 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/hue-rooms.webp",
+        "src": "assets/screenshots/hue-rooms-v3.webp",
         "caption": "Room and zone brightness cards with live status count",
         "caption_de": "Raum- und Zonenkarten mit Helligkeitsreglern und Live-Status"
       },
       {
-        "src": "assets/screenshots/hue-scenes.webp",
+        "src": "assets/screenshots/hue-scenes-v3.webp",
         "caption": "Expanded room card with individual light sliders and one-click scenes",
         "caption_de": "Aufgeklappter Raum mit Einzellampen und Szenenauswahl"
       }
@@ -451,12 +451,12 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/wlan-devices-v2.webp",
+        "src": "assets/screenshots/wlan-devices-v3.webp",
         "caption": "Connected devices grouped by platform with signal quality and VPN check",
         "caption_de": "Verbundene Geräte nach Plattform gruppiert inklusive Signalstärke & VPN-Check"
       },
       {
-        "src": "assets/screenshots/wlan-map-v2.webp",
+        "src": "assets/screenshots/wlan-map-v3.webp",
         "caption": "Network topology map organized by 6 GHz, 5 GHz, 2.4 GHz, and LAN",
         "caption_de": "Netzwerkkarte aufgeteilt nach 6 GHz, 5 GHz, 2,4 GHz und LAN"
       }
@@ -498,12 +498,12 @@ window.MAPRISMA_APPS = [
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/bluetooth-map-v2.webp",
+        "src": "assets/screenshots/bluetooth-map-v3.webp",
         "caption": "Connection map of USB Bolt/Unifying dongles, adapters, and device batteries",
         "caption_de": "Verbindungskarte aller Bolt-/Unifying-Empfänger, Adapter und Akkustände"
       },
       {
-        "src": "assets/screenshots/bluetooth-pair-v2.webp",
+        "src": "assets/screenshots/bluetooth-pair-v3.webp",
         "caption": "Integrated Bluetooth pairing and connection management",
         "caption_de": "Direkte Bluetooth-Kopplung und Verbindungsverwaltung im Panel"
       }
