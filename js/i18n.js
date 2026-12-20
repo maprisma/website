@@ -69,7 +69,7 @@ window.MAPRISMA_I18N = {
       "Maprisma, Maprisma Settings, Theme, Launcher and Playground have a portable <code>x86_64</code> AppImage and a release archive on each app's GitHub Releases page. Check the SHA-256 checksum, make the AppImage executable and start it. For Maprisma the archive is recommended (background local LLM service). Panel applets, tray icons and the shell are installed from source (step 3).",
     step2Title: "Manage Everything in Maprisma Settings",
     step2Desc:
-      "Install <strong>Maprisma Settings</strong> once to install, update, and cleanly remove any Maprisma app — and place their panel applets or tray icons on COSMIC, KDE Plasma, and Hyprland.",
+      "Install <strong>Maprisma Settings</strong> once to install, update, and cleanly remove any Maprisma app — and place their panel applets or tray icons on COSMIC, KDE Plasma, Hyprland, and GNOME (for tray icons on GNOME, enable <code>gnome-shell-extension-appindicator</code>).",
     step3Title: "Clone & Install Individual Apps",
     step3Desc:
       "Every Rust panel applet and Flutter app includes an idempotent installer (<code>./install.sh</code> or <code>./tools/install-local</code>) that installs cleanly into <code>~/.local</code> without touching system files.",
@@ -160,7 +160,7 @@ window.MAPRISMA_I18N = {
       "Maprisma, Maprisma Settings, Theme, Launcher und Playground gibt es als portables <code>x86_64</code>-AppImage und als Release-Archiv auf der GitHub-Releases-Seite der jeweiligen App. Prüfe die SHA-256-Prüfsumme, mach das AppImage ausführbar und starte es. Für Maprisma wird das Archiv empfohlen (lokaler LLM-Hintergrunddienst). Panel-Applets, Tray-Icons und die Shell werden aus dem Quellcode installiert (Schritt 3).",
     step2Title: "Alles verwalten mit Maprisma Settings",
     step2Desc:
-      "Installiere einmalig <strong>Maprisma Settings</strong>, um beliebige Maprisma-Apps per Klick zu installieren, zu aktualisieren, sauber zu entfernen und Leisten-Icons auf COSMIC, KDE Plasma & Hyprland zu platzieren.",
+      "Installiere einmalig <strong>Maprisma Settings</strong>, um beliebige Maprisma-Apps per Klick zu installieren, zu aktualisieren, sauber zu entfernen und Leisten-Icons auf COSMIC, KDE Plasma, Hyprland & GNOME zu platzieren (für Tray-Icons unter GNOME bitte <code>gnome-shell-extension-appindicator</code> aktivieren).",
     step3Title: "Einzelne Apps klonen & installieren",
     step3Desc:
       "Jedes Rust-Panel-Applet und jede Flutter-App bringt ein sauberes Installationsskript (<code>./install.sh</code> bzw. <code>./tools/install-local</code>) für <code>~/.local</code> mit — ohne Systemdateien zu verändern.",
