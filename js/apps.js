@@ -600,13 +600,13 @@ window.MAPRISMA_APPS = [
   },
   {
     "id": "radio",
-    "name": "Maprisma Radio",
-    "version": "v0.10.6",
+    "name": "Maprisma Audio Atlas",
+    "version": "v0.12.0",
     "repoSlug": "maprisma/radio",
-    "tagline": "Stream thousands of international radio stations on an interactive 3D Earth globe",
-    "tagline_de": "Tausende internationale Radiosender auf einem interaktiven 3D-Globus streamen",
-    "description": "Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Radio renders an interactive GPU-accelerated 3D Earth globe with Natural Earth coastlines and glowing city beacons backed by the open radio-browser.info directory. Filter both the globe and station list by genre (News, Jazz, Rock, Pop, Classical, Electronic, Chill & Lo-Fi, World, Talk, and more), search across stations, countries, and cities, manage a searchable drag-to-reorder Favorites list with 1–9 quick-play slots, and stream reliably over isolated mpv IPC with live ICY track titles and a native bar icon.",
-    "description_de": "Drehe die Erdkugel mit der Maus und höre Live-Radiosender aus aller Welt. Maprisma Radio rendert einen interaktiven GPU-beschleunigten 3D-Globus mit Natural-Earth-Küstenlinien und leuchtenden Sender-Punkten auf Basis des offenen radio-browser.info-Verzeichnisses. Filtere Globus und Senderliste sofort nach Kategorie (Nachrichten, Jazz, Rock, Pop, Klassik, Elektronisch, Chill & Lo-Fi, Welt, Talk u. v. m.), suche nach Sendern, Ländern und Städten, verwalte deine durchsuchbare, per Drag-and-Drop sortierbare Favoritenliste mit 1–9 Schnellstart und streame stabil über isoliertes mpv-IPC mit Live-ICY-Titelanzeige und eigenem Bar-Icon.",
+    "tagline": "World radio, compact Widget Player, podcasts, topic pools & live translation on a 3D Earth globe",
+    "tagline_de": "Weltradio, kompakter Widget-Player, Podcasts, Themen-Pools & Live-Übersetzung auf einem 3D-Globus",
+    "description": "Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Audio Atlas (formerly Maprisma Radio) combines a GPU-accelerated 3D Earth globe and OpenStreetMap continent maps with podcast discovery & RSS subscriptions, Topic Knowledge Pools, optional audio-only YouTube channels, and opt-in Live & Podcast Translation using shared local Whisper models. New in v0.12.0: a compact day-to-day Widget Player with pulsing live beacon, equalizer, inline schedule drawer, per-station schedule badges, Continue listening resume, expandable RSS episodes, local-first search, and full Linux & Windows releases.",
+    "description_de": "Drehe die Erdkugel mit der Maus und höre Live-Radiosender aus aller Welt. Maprisma Audio Atlas (ehemals Maprisma Radio) vereint einen GPU-beschleunigten 3D-Globus und OpenStreetMap-Kontinentkarten mit Podcast-Suche & RSS-Abos, Themen-Wissenspools, optionalen Audio-YouTube-Kanälen sowie optionaler Live- & Podcast-Übersetzung mit lokalen Whisper-Modellen. Neu in v0.12.0: ein kompakter Widget-Player für den Alltag mit pulsierendem Live-Signal, Equalizer, aufklappbarer Zeitplan-Steuerung, Zeitplan-Badges pro Sender, Weiterhören-Resume, ausklappbaren RSS-Folgen, lokaler Sofortsuche und vollen Linux- & Windows-Releases.",
     "category": "media",
     "categoryLabel": "Media & Mail",
     "categoryLabel_de": "Medien & Mail",
@@ -625,38 +625,48 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/radio/releases",
     "installCmd": "# Clone & install locally (builds the Flutter desktop app, GLSL 3D globe, and Rust bar icon; requires mpv):\ngit clone https://github.com/maprisma/radio.git maprisma-radio\ncd maprisma-radio\n./tools/install-local",
     "highlights": [
-      "Interactive 3D Earth globe (GLSL raycast shader + Natural Earth 50m coastlines) with mouse-drag inertia, scroll-wheel zoom (up to 6×), double-click fly-to, and pulsing active broadcast beacon",
-      "Thousands of international stations via radio-browser.info with mirror failover, atomic local disk cache, live remote search, and built-in starter stations",
-      "Instant category filtering across both globe and station list: News, Jazz, Rock, Pop, Classical, Electronic, Chill & Lo-Fi, Hip-Hop & Soul, Blues, Metal, Folk & Country, World & Latin, Talk & Culture, and Sports",
-      "Manageable, searchable Favorites sidebar with drag-to-reorder, custom nicknames, Show on globe, Undo on removal, and 1–9 keyboard quick-play",
-      "Background playback & on-air bar icon: closing the window while playing keeps streaming until stopped; active broadcast icon indicator and right-click Play, Pause & Stop menu on Hyprland/KDE + COSMIC applet",
-      "Isolated system mpv JSON IPC streaming with strict HTTP(S) URL validation, live ICY track titles, codec/bitrate readout, and automatic reconnect backoff",
-      "Freely resizable responsive layout (440×400 to 4K) with draggable side-panel splitters, see-through/glassy window support, light & dark globe themes, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
+      "Compact Widget Player (v0.12.0): single-column day-to-day view (340×420 min on Linux & Windows) with pulsing live beacon, 4-bar equalizer, reduced-motion-safe animations, scroll-wheel volume, drag-safe seek bar, sleep timer chip, and click-to-copy track",
+      "Inline schedule controls & per-station badges: header alarm pill, next-schedule strip with countdown, collapsible drawer (enable switches, Pause all / Resume, Add, Manage), and systemd background wakeups on Linux",
+      "Full podcast & RSS support: directory search, RSS subscriptions, Continue listening resume progress, inline expandable episode drawers with Up Next toggle, and violet podcast studio hubs on the 3D/2D maps",
+      "Interactive 3D Earth globe (GLSL raycast shader + Natural Earth 50m coastlines) and 6 OpenStreetMap continent maps with non-interrupting station preview cards, Day/Night terminator, and 14 genre filters",
+      "Topic Knowledge Pools & timed listening planner (30 / 60 / 90-minute sessions with safe Undo), reorderable Up Next queue, optional YouTube audio (yt-dlp), and opt-in Live & Podcast Translation via local Whisper models",
+      "Local-first Widget search (typing filters locally; online queries only on Enter), hardened StreamRelay (mpv only connects to loopback 127.0.0.1 with OS-user binding on Linux), ffmpeg fallback, and symlink/number-hardened podcast storage",
+      "Native Linux (AppImage, tar.gz) & Windows (x64 zip) releases with DPI scaling, dynamic window resizing, light/dark themes, glassy windows, bar icon/applet, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
     ],
     "highlights_de": [
-      "Interaktiver 3D-Globus (GLSL-Raycast-Shader + Natural-Earth-50m-Küstenlinien) mit Maus-Drehung samt Nachlauf, Mausrad-Zoom (bis 6×), Doppelklick-Anflug und pulsierendem Live-Sender-Signal",
-      "Tausende internationale Sender über radio-browser.info mit Spiegelserver-Failover, lokalem Cache, Live-Suche und eingebauter Startliste",
-      "Sofortiger Kategoriefilter für Globus und Senderliste: Nachrichten, Jazz, Rock, Pop, Klassik, Elektronisch, Chill & Lo-Fi, Hip-Hop & Soul, Blues, Metal, Folk & Country, Welt & Latin, Talk & Kultur sowie Sport",
-      "Verwaltbare, durchsuchbare Favoriten-Seitenleiste mit Drag-and-Drop-Sortierung, eigenen Namen, Auf-Globus-zeigen, Rückgängig-Funktion und 1–9 Schnellstart-Tasten",
-      "Hintergrund-Wiedergabe & On-Air-Bar-Icon: Schließen des Fensters spielt weiter bis zum Stopp; aktives Sende-Symbol und Rechtsklick-Menü mit Play, Pause & Stopp unter Hyprland/KDE + COSMIC-Applet",
-      "Isoliertes mpv-JSON-IPC-Streaming mit strikter HTTP(S)-Prüfung, Live-ICY-Titelanzeige, Codec-/Bitraten-Info und automatischer Wiederverbindung",
-      "Frei skalierbares responsives Fenster (440×400 bis 4K) mit ziehbaren Seitenleisten, transparenten/Glassy-Fenstern, hellem & dunklem Globus-Design und 8 Sprachen (DE, EN, FR, ES, IT, PT, NL, PL)"
+      "Kompakter Widget-Player (v0.12.0): einspaltige Alltagsansicht (min. 340×420 unter Linux & Windows) mit pulsierendem Live-Signal, 4-Balken-Equalizer, barrierefreien Animationen, Mausrad-Lautstärke, ziehbarer Fortschrittsleiste, Sleep-Timer-Chip und Klick-zum-Kopieren",
+      "Direkte Zeitplan-Steuerung & Sender-Badges: Alarm-Chip in der Kopfzeile, Nächster-Start-Leiste mit Countdown, aufklappbare Liste (Schalter, Alle pausieren / Fortsetzen, Hinzufügen, Verwalten) und systemd-Hintergrundstarts unter Linux",
+      "Volle Podcast- & RSS-Unterstützung: Verzeichnissuche, RSS-Abos, Weiterhören-Fortschritt, ausklappbare Episodenlisten mit Warteschlangen-Toggle und violette Podcast-Studio-Hubs auf den 3D-/2D-Karten",
+      "Interaktiver 3D-Globus (GLSL-Raycast-Shader + Natural-Earth-50m-Küstenlinien) und 6 OpenStreetMap-Kontinentkarten mit nicht-unterbrechenden Sender-Vorschaukarten, Tag/Nacht-Grenze und 14 Genre-Filtern",
+      "Themen-Wissenspools & zeitgesteuerter Hörplaner (30 / 60 / 90 Minuten mit Rückgängig), sortierbare Warteschlange, optionales YouTube-Audio (yt-dlp) sowie optionale Live- & Podcast-Übersetzung mit lokalen Whisper-Modellen",
+      "Lokale Sofortsuche im Widget-Player (Online-Suche erst auf Enter), gehärtetes StreamRelay (mpv spricht nur lokal mit 127.0.0.1), ffmpeg-Fallback sowie gegen Symlinks und fehlerhafte Zahlen gehärteter Podcast-Speicher",
+      "Native Linux- (AppImage, tar.gz) & Windows-Releases (x64 zip) mit DPI-Skalierung, dynamischer Fenstergröße, hellen/dunklen Designs, transparenten Fenstern, Bar-Icon/Applet und 8 Sprachen (DE, EN, FR, ES, IT, PT, NL, PL)"
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/radio-globe-012.webp",
-        "caption": "Interactive 3D Earth globe with 4,500+ glowing radio beacons, searchable Favorites rail (1–9 quick-play), category chips, and live ICY track display",
-        "caption_de": "Interaktiver 3D-Globus mit über 4.500 leuchtenden Sender-Punkten, durchsuchbarer Favoritenleiste (1–9 Schnellstart), Kategorie-Chips und Live-ICY-Titelanzeige"
+        "src": "assets/screenshots/radio-atlas-globe.webp",
+        "caption": "Explore 3D Earth globe with 5,200+ live radio beacons, violet podcast studio hubs, Navigation Rail, and Up Next queue badge",
+        "caption_de": "3D-Globus mit über 5.200 Live-Radiosendern, violetten Podcast-Studio-Hubs, Navigationsleiste und Warteschlangen-Zähler"
       },
       {
-        "src": "assets/screenshots/radio-search-012.webp",
-        "caption": "Unified search and genre filtering narrow both the 3D globe beacons and the virtualized station drawer simultaneously",
-        "caption_de": "Einheitliche Suche und Genre-Filter filtern gleichzeitig die leuchtenden Globus-Punkte und die Senderliste rechts"
+        "src": "assets/screenshots/radio-atlas-widget.webp",
+        "caption": "New v0.12.0 compact Widget Player: live radio with inline schedule drawer alongside podcast resume, seek slider, and expandable RSS episodes",
+        "caption_de": "Neuer kompakter Widget-Player (v0.12.0): Live-Radio mit aufklappbarem Zeitplan neben Podcast-Resume, Fortschrittsregler und RSS-Folgen"
       },
       {
-        "src": "assets/screenshots/radio-light-012.webp",
-        "caption": "Adaptive Light & Dark cartographic globe themes matching your Maprisma desktop palette and window transparency",
-        "caption_de": "Adaptives helles und dunkles Globus-Design passend zur Maprisma-Desktop-Palette und Fenstertransparenz"
+        "src": "assets/screenshots/radio-atlas-library.webp",
+        "caption": "Unified Library combining Favorites (groups, drag-to-reorder, 1–9 quick-play), Continue Listening, Recent stations, and Heard Songs",
+        "caption_de": "Einheitliche Bibliothek mit Favoriten (Gruppen, Drag-and-Drop, 1–9 Schnellstart), Weiterhören, Zuletzt gehört und Song-Verlauf"
+      },
+      {
+        "src": "assets/screenshots/radio-atlas-podcasts.webp",
+        "caption": "Podcast discovery across shows and episodes with free directory search and public HTTPS RSS subscriptions",
+        "caption_de": "Podcast-Suche nach Shows und Episoden im freien Verzeichnis sowie öffentliche HTTPS-RSS-Abonnements"
+      },
+      {
+        "src": "assets/screenshots/radio-atlas-pools.webp",
+        "caption": "Topic Knowledge Pools with length filters and a 30/60/90-minute timed listening session planner",
+        "caption_de": "Themen-Wissenspools mit Längenfiltern und zeitgesteuertem 30/60/90-Minuten-Hörplaner"
       }
     ]
   },
