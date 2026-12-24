@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:72bd9f206b21)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:b0576c926c7e)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -10,6 +10,9 @@ window.MAPRISMA_SITE = {
   "motion": "lively",
   "heroAppId": "ai-monitor",
   "heroScreenshot": "assets/screenshots/ai-monitor-history.webp",
+  "heroScreenshotWindows": "assets/screenshots/ai-monitor-win-map.webp",
+  "heroCaptionTextWindows": "Maprisma AI Monitor (Windows x64) — Live agent map, Analyze & local assistant tracking",
+  "heroCaptionTextWindows_de": "Maprisma AI Monitor (Windows x64) — Live-Agentenkarte, Analyse & lokales KI-Tracking",
   "categories": [
     {
       "id": "all",
@@ -109,6 +112,23 @@ window.MAPRISMA_APPS = [
         "caption": "Analyze — read-only overview of Rules, Skills, MCP tools, health tips, and startup context estimates",
         "caption_de": "Analyse — schreibgeschützte Übersicht über Regeln, Skills, MCP-Tools, Hinweise und Startkontext"
       }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/ai-monitor-win-map.webp",
+        "caption": "Windows x64 Agent Map — detected coding assistants (Codex, Antigravity, Claude Code, Pi) ready to drag and connect",
+        "caption_de": "Windows-x64-Agentenkarte — erkannte KI-Assistenten (Codex, Antigravity, Claude Code, Pi) zum Verbinden per Drag-and-Drop"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-win-analyze.webp",
+        "caption": "Windows x64 Analyze — read-only inspection of Rules, Skills, MCP tools, health tips & startup context estimates",
+        "caption_de": "Windows-x64-Analyse — schreibgeschützte Übersicht über Regeln, Skills, MCP-Tools, Hinweise & Startkontext"
+      },
+      {
+        "src": "assets/screenshots/ai-monitor-win-settings.webp",
+        "caption": "Windows x64 Settings — language, Everyday/Developer mode, App skin, history retention & assistant access controls",
+        "caption_de": "Windows-x64-Einstellungen — Sprache, Alltags-/Entwicklermodus, App-Skin, Verlaufsdauer & Assistenten-Freigaben"
+      }
     ]
   },
   {
@@ -190,6 +210,28 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/maprisma-ask-ai.webp",
         "caption": "Ask AI assistant: configure MCP servers and skills through reviewed proposals",
         "caption_de": "Ask-AI-Assistent: MCP-Server und Skills über geprüfte Vorschläge einrichten"
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/maprisma-win-map.webp",
+        "caption": "Windows x64 AI Map — visual workspace for connecting coding agents, local LLM providers, MCP servers, and models",
+        "caption_de": "Windows-x64-KI-Karte — visueller Arbeitsbereich für Coding-Agenten, lokale LLM-Anbieter, MCP-Server und Modelle"
+      },
+      {
+        "src": "assets/screenshots/maprisma-win-projects.webp",
+        "caption": "Windows x64 Projects — filterable project board with Cards/Phases views, status pills, and + New project flow",
+        "caption_de": "Windows-x64-Projekte — filterbare Projektübersicht mit Karten-/Phasenansicht, Status-Tags und + Neues Projekt"
+      },
+      {
+        "src": "assets/screenshots/maprisma-win-askai.webp",
+        "caption": "Windows x64 Ask AI — built-in assistant overlay for hardware-matched local model and setup guidance",
+        "caption_de": "Windows-x64-Ask-AI — integrierter Assistent für passende lokale Modelle und Einrichtungshilfe"
+      },
+      {
+        "src": "assets/screenshots/maprisma-win-agents.webp",
+        "caption": "Windows x64 Agents & Add-ons — signed add-on discovery and local installation directly on Windows",
+        "caption_de": "Windows-x64-Agenten & Add-ons — signierte Add-on-Erkennung und lokale Installation direkt unter Windows"
       }
     ]
   },
@@ -290,6 +332,13 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/llm-monitor-v4.webp",
         "caption": "Detailed GPU VRAM, context buffer fill, tokens/sec, and active runtime breakdown",
         "caption_de": "Detailansicht zu GPU-Speicher, Kontextpuffer, Tok/s und aktiven LLM-Diensten"
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/llm-monitor-win.webp",
+        "caption": "Native Windows x64 egui desktop widget — live GPU VRAM, system CPU/RAM bars, local runtime status & Task Manager shortcut",
+        "caption_de": "Natives Windows-x64-egui-Desktop-Widget — GPU-VRAM, CPU-/RAM-Auslastung, lokale Runtimes & Task-Manager-Schnellstart"
       }
     ]
   },
@@ -466,6 +515,13 @@ window.MAPRISMA_APPS = [
         "caption": "Network topology map organized by 6 GHz, 5 GHz, 2.4 GHz, and LAN",
         "caption_de": "Netzwerkkarte aufgeteilt nach 6 GHz, 5 GHz, 2,4 GHz und LAN"
       }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/wlan-monitor-win-overview.webp",
+        "caption": "Native Windows x64 egui app — signal strength, live RX/TX throughput graph, router link, and searchable LAN device list",
+        "caption_de": "Native Windows-x64-egui-App — Signalstärke, Live-Durchsatzdiagramm, Router-Verbindung und durchsuchbare LAN-Geräteliste"
+      }
     ]
   },
   {
@@ -513,6 +569,13 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/bluetooth-pair-v3.webp",
         "caption": "Integrated Bluetooth pairing and connection management",
         "caption_de": "Direkte Bluetooth-Kopplung und Verbindungsverwaltung im Panel"
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/bluetooth-monitor-win.webp",
+        "caption": "Native Windows x64 egui app — Bluetooth adapters, Logitech Bolt/Unifying USB receivers, battery state & quick Windows Settings",
+        "caption_de": "Native Windows-x64-egui-App — Bluetooth-Adapter, Logitech-Bolt-/Unifying-Empfänger, Akkustatus & Windows-Einstellungen"
       }
     ]
   },
@@ -596,11 +659,38 @@ window.MAPRISMA_APPS = [
         "caption": "Private local song library with YouTube link paste, audio file drop, live desktop Listen capture, and Ask AI",
         "caption_de": "Private lokale Song-Bibliothek mit YouTube-Import, Audio-Drop, Desktop-Aufnahme und Ask AI"
       }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/chords-win-practice.webp",
+        "caption": "Windows x64 Practice Timeline — synchronized Chords, Beat & Solo lanes with next-chord preview and speed/loop controls",
+        "caption_de": "Windows-x64-Übungs-Timeline — synchronisierte Akkord-, Beat- & Solo-Spuren mit nächstem Akkord, Tempo- & Loop-Steuerung"
+      },
+      {
+        "src": "assets/screenshots/chords-win-tuner.webp",
+        "caption": "Windows x64 Tuner — animated Guitar, Violin, Bass & Ukulele headstock with live cents gauge and reference tones",
+        "caption_de": "Windows-x64-Stimmgerät — animierte Gitarren-, Violin-, Bass- & Ukulele-Kopfplatte mit Cent-Anzeige und Referenztönen"
+      },
+      {
+        "src": "assets/screenshots/chords-win-rhythm.webp",
+        "caption": "Windows x64 Rhythm Practice — interactive Groove Wheel, strumming indicator, and 5-lane step sequencer",
+        "caption_de": "Windows-x64-Rhythmus-Übung — interaktives Groove-Rad, Schlaghand-Anzeige und 5-Spur-Step-Sequencer"
+      },
+      {
+        "src": "assets/screenshots/chords-win-sheet.webp",
+        "caption": "Windows x64 Chord Sheet — Guitar, Piano & Bass chord diagrams with Easy, Capo, Transpose, and auto-scroll",
+        "caption_de": "Windows-x64-Akkordblatt — Gitarren-, Klavier- & Bass-Diagramme mit Easy, Kapodaster, Transponieren & Auto-Scroll"
+      },
+      {
+        "src": "assets/screenshots/chords-win-editor.webp",
+        "caption": "Windows x64 ChordPro Editor — side-by-side ChordPro source editing with instant live chord and lyric preview",
+        "caption_de": "Windows-x64-ChordPro-Editor — direktes Bearbeiten mit sofortiger Live-Vorschau für Akkorde und Text"
+      }
     ]
   },
   {
     "id": "radio",
-    "name": "Maprisma Audio Atlas",
+    "name": "Maprisma Radio",
     "version": "v0.12.0",
     "repoSlug": "maprisma/radio",
     "tagline": "World radio, compact Widget Player, podcasts, topic pools & live translation on a 3D Earth globe",
@@ -668,6 +758,23 @@ window.MAPRISMA_APPS = [
         "caption": "Topic Knowledge Pools with length filters and a 30/60/90-minute timed listening session planner",
         "caption_de": "Themen-Wissenspools mit Längenfiltern und zeitgesteuertem 30/60/90-Minuten-Hörplaner"
       }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/radio-win-globe.webp",
+        "caption": "Windows x64 Explore — interactive 3D Earth globe with 5,200+ live radio beacons, genre chips, and bottom transport bar",
+        "caption_de": "Windows-x64-Entdecken — interaktiver 3D-Globus mit über 5.200 Live-Sendern, Genre-Filtern und Player-Leiste"
+      },
+      {
+        "src": "assets/screenshots/radio-win-topics.webp",
+        "caption": "Windows x64 Topic Search — search on-demand radio reports and podcasts across ARD, Dlf, BBC, NPR, Radio France, ORF, SRF & CBC",
+        "caption_de": "Windows-x64-Themensuche — On-Demand-Radiobeiträge & Podcasts von ARD, Dlf, BBC, NPR, Radio France, ORF, SRF & CBC durchsuchen"
+      },
+      {
+        "src": "assets/screenshots/radio-win-pools.webp",
+        "caption": "Windows x64 Topic Knowledge Pools — build themed keyword and podcast pools for timed listening sessions",
+        "caption_de": "Windows-x64-Wissenspools — Themen- und Podcast-Pools für zeitgesteuerte Hörsitzungen zusammenstellen"
+      }
     ]
   },
   {
@@ -727,6 +834,33 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/mail-inbox-light.webp",
         "caption": "Automatic light theme adaptation matching your desktop colors",
         "caption_de": "Automatische Anpassung an helle Desktop-Farbschemata"
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/mail-win-inbox.webp",
+        "caption": "Windows x64 Three-Pane Inbox — keyboard-driven message list, multi-account sidebar, and reading shortcuts",
+        "caption_de": "Windows-x64-Posteingang — dreispaltige Oberfläche mit Tastaturkürzeln und Konten-Seitenleiste"
+      },
+      {
+        "src": "assets/screenshots/mail-win-reader.webp",
+        "caption": "Windows x64 Conversation Reader — threaded reading view with Plain/Original modes and single-key actions",
+        "caption_de": "Windows-x64-Konversationsansicht — übersichtliche Thread-Ansicht mit Text-/Original-Modus und Kurzbefehlen"
+      },
+      {
+        "src": "assets/screenshots/mail-win-compose.webp",
+        "caption": "Windows x64 Reply Composer — fast keyboard-first message composer with draft autosave and undo send",
+        "caption_de": "Windows-x64-Antwort-Editor — schneller Editor mit Entwurfs-Speicherung und Senden-rückgängig"
+      },
+      {
+        "src": "assets/screenshots/mail-win-setup.webp",
+        "caption": "Windows x64 Account Setup — guided IMAP, JMAP, Gmail, Microsoft, iCloud, Fastmail & t-online onboarding",
+        "caption_de": "Windows-x64-Kontoeinrichtung — geführte Einrichtung für IMAP, JMAP, Gmail, Microsoft, iCloud, Fastmail & t-online"
+      },
+      {
+        "src": "assets/screenshots/mail-win-light.webp",
+        "caption": "Windows x64 Light Theme — automatic light mode palette matching your Windows desktop",
+        "caption_de": "Windows-x64-Hellmodus — automatisches helles Design passend zum Windows-Desktop"
       }
     ]
   },

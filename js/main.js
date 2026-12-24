@@ -101,12 +101,14 @@
 
   const state = {
     lang: detectInitialLang(),
+    os: "all", // "all" | "linux" | "windows"
     category: "all",
     desktop: "all",
     query: "",
     cols: (window.MAPRISMA_SITE && window.MAPRISMA_SITE.defaultCols) || 2,
     cardSlide: {}, // appId -> current screenshot index
-    lightbox: { appId: null, index: 0 },
+    cardPlatform: {}, // appId -> "linux" | "windows" (per-card override in "all" mode)
+    lightbox: { appId: null, index: 0, platform: "linux" },
     ghMeta: cachedGithubMeta, // repoSlug -> { version, stars, releaseUrl }
     syncState: Object.keys(cachedGithubMeta).length > 0 ? "done" : "idle"
   };
@@ -116,6 +118,7 @@
   const toolbarResetBtn = document.getElementById("toolbar-reset-btn");
   const searchInput = document.getElementById("search-input");
   const desktopSelect = document.getElementById("desktop-filter");
+  const osButtons = document.querySelectorAll("#os-switch [data-os]");
   const filterChips = document.querySelectorAll(".filter-chip");
   const navCatLinks = document.querySelectorAll("[data-nav-cat]");
   const viewButtons = document.querySelectorAll("[data-cols]");
@@ -132,6 +135,8 @@
   const lbCounter = document.getElementById("lb-counter");
   const lbPrev = document.getElementById("lb-prev");
   const lbNext = document.getElementById("lb-next");
+  const lbPlatformTabs = document.getElementById("lb-platform-tabs");
+  const lbPlatformButtons = lbPlatformTabs ? lbPlatformTabs.querySelectorAll("[data-lb-platform]") : [];
 
   // Install modal elements
   const installModalEl = document.getElementById("install-modal");
@@ -277,9 +282,61 @@
     );
   }
 
+  function hasWindowsShots(app) {
+    return Boolean(app && Array.isArray(app.windowsScreenshots) && app.windowsScreenshots.length > 0);
+  }
+
+  function getCardShotPlatform(app) {
+    if (!hasWindowsShots(app)) return "linux";
+    if (state.cardPlatform[app.id] === "windows" || state.cardPlatform[app.id] === "linux") {
+      return state.cardPlatform[app.id];
+    }
+    return state.os === "windows" ? "windows" : "linux";
+  }
+
+  function getCardShots(app, platformOverride) {
+    const plat = platformOverride || getCardShotPlatform(app);
+    if (plat === "windows" && hasWindowsShots(app)) {
+      return app.windowsScreenshots;
+    }
+    return (app && app.screenshots) || [];
+  }
+
+  function updateHeroShowcase() {
+    const heroBtn = document.getElementById("hero-showcase");
+    if (!heroBtn) return;
+    const siteCfg = window.MAPRISMA_SITE || {};
+    const img = heroBtn.querySelector("img");
+    const cap = heroBtn.querySelector("[data-i18n='heroCaptionText']");
+    const useWin = state.os === "windows" && Boolean(siteCfg.heroScreenshotWindows);
+    if (img) {
+      img.src = useWin
+        ? siteCfg.heroScreenshotWindows
+        : siteCfg.heroScreenshot || "assets/screenshots/ai-monitor-history.webp";
+    }
+    if (cap) {
+      if (useWin) {
+        cap.textContent =
+          state.lang === "de" && siteCfg.heroCaptionTextWindows_de
+            ? siteCfg.heroCaptionTextWindows_de
+            : siteCfg.heroCaptionTextWindows || t("heroCaptionTextWindows");
+      } else {
+        cap.textContent = t("heroCaptionText");
+      }
+    }
+  }
+
+  function matchesOsFilter(app, osMode) {
+    const desktops = app.desktops || [];
+    if (osMode === "windows") return desktops.includes("Windows");
+    if (osMode === "linux") return desktops.some((d) => d !== "Windows");
+    return true;
+  }
+
   function updateCategoryCounts() {
-    const counts = { all: apps.length };
-    apps.forEach((app) => {
+    const osApps = apps.filter((app) => matchesOsFilter(app, state.os));
+    const counts = { all: osApps.length };
+    osApps.forEach((app) => {
       if (app.category) counts[app.category] = (counts[app.category] || 0) + 1;
     });
     document.querySelectorAll("[data-count-for]").forEach((el) => {
@@ -288,13 +345,60 @@
     });
   }
 
+  function setGlobalOs(nextOs, options) {
+    const opts = options || {};
+    const normalized = nextOs === "windows" || nextOs === "linux" ? nextOs : "all";
+    state.os = normalized;
+    state.cardPlatform = {};
+    state.cardSlide = {};
+
+    osButtons.forEach((btn) => {
+      const on = btn.dataset.os === normalized;
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+
+    if (!opts.keepDesktop) {
+      if (normalized === "windows") {
+        state.desktop = "Windows";
+      } else if (normalized === "linux") {
+        if (state.desktop === "Windows") state.desktop = "all";
+      } else {
+        state.desktop = "all";
+      }
+      if (desktopSelect) desktopSelect.value = state.desktop;
+    }
+
+    updateHeroShowcase();
+    updateCategoryCounts();
+    renderCards();
+    if (lightboxEl && lightboxEl.classList.contains("open")) {
+      const lbApp = apps.find((a) => a.id === state.lightbox.appId);
+      if (lbApp) {
+        state.lightbox.platform = getCardShotPlatform(lbApp);
+        state.lightbox.index = 0;
+        syncLightbox();
+      }
+    }
+  }
+
   function resetAllFilters() {
+    state.os = "all";
     state.category = "all";
     state.desktop = "all";
     state.query = "";
+    state.cardPlatform = {};
+    state.cardSlide = {};
     if (searchInput) searchInput.value = "";
     if (desktopSelect) desktopSelect.value = "all";
+    osButtons.forEach((btn) => {
+      const on = btn.dataset.os === "all";
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
     setCategoryActive("all");
+    updateHeroShowcase();
+    updateCategoryCounts();
     renderCards();
   }
 
@@ -310,6 +414,9 @@
   function getFilteredApps() {
     const q = state.query.trim().toLowerCase();
     return apps.filter((app) => {
+      if (!matchesOsFilter(app, state.os)) {
+        return false;
+      }
       if (state.category !== "all" && app.category !== state.category) {
         return false;
       }
@@ -384,16 +491,26 @@
     reducedMotionQuery.addEventListener("change", observeCardReveals);
   }
 
+  function resolvePreferredPlatform(app) {
+    const win = app && getWindowsInfo(app.id);
+    if (!win || state.os === "linux") return "linux";
+    if (state.os === "windows") return "windows";
+    const cardPlat = state.cardPlatform[app.id];
+    if (cardPlat === "windows" || cardPlat === "linux") return cardPlat;
+    return state.desktop === "Windows" || isWindowsVisitor ? "windows" : "linux";
+  }
+
   function renderCards() {
     if (!gridEl) return;
     const filtered = getFilteredApps();
-    const hasActiveFilter = state.category !== "all" || state.desktop !== "all" || state.query.trim() !== "";
+    const hasActiveFilter =
+      state.os !== "all" || state.category !== "all" || state.desktop !== "all" || state.query.trim() !== "";
     if (toolbarResetBtn) {
       toolbarResetBtn.hidden = !hasActiveFilter;
     }
     if (countEl) {
       countEl.textContent =
-        filtered.length === apps.length
+        filtered.length === apps.length && state.os === "all"
           ? t("showingAll").replace("{total}", apps.length)
           : t("showingFiltered")
               .replace("{count}", filtered.length)
@@ -416,8 +533,10 @@
 
     gridEl.innerHTML = filtered
       .map((app, cardIdx) => {
-        const shots = app.screenshots || [];
-        const idx = state.cardSlide[app.id] || 0;
+        const dualShots = hasWindowsShots(app);
+        const shotPlat = getCardShotPlatform(app);
+        const shots = getCardShots(app, shotPlat);
+        const idx = Math.min(state.cardSlide[app.id] || 0, Math.max(0, shots.length - 1));
         const activeShot = shots[idx] || { src: "", caption: app.name };
         const multi = shots.length > 1;
         const ver = getEffectiveVersion(app);
@@ -425,10 +544,10 @@
         const relUrl = getEffectiveReleasesUrl(app);
         const winInfo = getWindowsInfo(app.id);
         const winRelUrl = winInfo ? relUrl || winInfo.releases : null;
-        const preferWin = isWindowsVisitor || state.desktop === "Windows";
+        const preferWin = resolvePreferredPlatform(app) === "windows";
         const directLinux = pickBestAsset(app, "linux");
         const directWin = winInfo ? pickBestAsset(app, "windows") : null;
-        const primaryAsset = preferWin && directWin ? directWin : directLinux;
+        const primaryAsset = preferWin ? directWin : directLinux;
         const primarySize = primaryAsset ? formatBytes(primaryAsset.size) : "";
         const primaryLabel =
           preferWin && directWin
@@ -454,12 +573,22 @@
                   ? `<span class="shot-counter">${idx + 1} / ${shots.length}</span>`
                   : `<span></span>`
               }
-              <button
-                type="button"
-                class="zoom-pill"
-                data-action="open-lightbox"
-                data-app-id="${escapeHtml(app.id)}"
-              >${escapeHtml(t("enlargeBtn"))}</button>
+              <div class="media-badge-actions">
+                ${
+                  dualShots
+                    ? `<div class="media-platform-switch" role="group" aria-label="Screenshot platform">
+                        <button type="button" class="media-plat-btn${shotPlat === "linux" ? " active" : ""}" data-action="card-platform" data-app-id="${escapeHtml(app.id)}" data-platform="linux" aria-pressed="${shotPlat === "linux" ? "true" : "false"}">${escapeHtml(t("shotSwitchLinux"))}</button>
+                        <button type="button" class="media-plat-btn${shotPlat === "windows" ? " active" : ""}" data-action="card-platform" data-app-id="${escapeHtml(app.id)}" data-platform="windows" aria-pressed="${shotPlat === "windows" ? "true" : "false"}">${escapeHtml(t("shotSwitchWindows"))}</button>
+                      </div>`
+                    : ""
+                }
+                <button
+                  type="button"
+                  class="zoom-pill"
+                  data-action="open-lightbox"
+                  data-app-id="${escapeHtml(app.id)}"
+                >${escapeHtml(t("enlargeBtn"))}</button>
+              </div>
             </div>
             ${
               multi
@@ -572,8 +701,9 @@
 
   function updateCardSlide(appId, nextIdx) {
     const app = apps.find((a) => a.id === appId);
-    if (!app || !app.screenshots || app.screenshots.length < 2) return;
-    const total = app.screenshots.length;
+    const shots = getCardShots(app);
+    if (!app || shots.length < 2) return;
+    const total = shots.length;
     const normalized = ((nextIdx % total) + total) % total;
     state.cardSlide[appId] = normalized;
 
@@ -582,7 +712,7 @@
     const img = card.querySelector(".card-media img");
     const counter = card.querySelector(".shot-counter");
     const dots = card.querySelectorAll(".media-dot");
-    const shot = app.screenshots[normalized];
+    const shot = shots[normalized];
 
     if (img && shot) {
       img.src = shot.src;
@@ -730,25 +860,57 @@
   }
 
   // Lightbox logic
-  function openLightbox(appId, index) {
+  function openLightbox(appId, index, platformOverride) {
     const app = apps.find((a) => a.id === appId);
-    if (!app || !app.screenshots || !app.screenshots.length) return;
+    if (!app) return;
+    const plat =
+      platformOverride === "windows" || platformOverride === "linux"
+        ? platformOverride
+        : getCardShotPlatform(app);
+    const shots = getCardShots(app, plat);
+    if (!shots.length) return;
     state.lightbox.appId = appId;
+    state.lightbox.platform = plat;
     state.lightbox.index = typeof index === "number" ? index : state.cardSlide[appId] || 0;
     syncLightbox();
     lightboxEl.classList.add("open");
     lightboxEl.setAttribute("aria-hidden", "false");
   }
 
+  function openHeroLightbox() {
+    const siteCfg = window.MAPRISMA_SITE || {};
+    const heroId = siteCfg.heroAppId || "maprisma";
+    const heroApp = apps.find((a) => a.id === heroId);
+    if (!heroApp) return;
+    const useWin = state.os === "windows" && Boolean(siteCfg.heroScreenshotWindows) && hasWindowsShots(heroApp);
+    const plat = useWin ? "windows" : "linux";
+    const targetSrc = useWin ? siteCfg.heroScreenshotWindows : siteCfg.heroScreenshot;
+    const shots = getCardShots(heroApp, plat);
+    const idx = targetSrc ? Math.max(0, shots.findIndex((s) => s && s.src === targetSrc)) : 0;
+    openLightbox(heroId, idx, plat);
+  }
+
   function syncLightbox() {
     const app = apps.find((a) => a.id === state.lightbox.appId);
     if (!app) return;
-    const shots = app.screenshots;
+    const dual = hasWindowsShots(app);
+    const plat = dual && state.lightbox.platform === "windows" ? "windows" : "linux";
+    state.lightbox.platform = plat;
+    if (lbPlatformTabs) {
+      lbPlatformTabs.style.display = dual ? "inline-flex" : "none";
+      lbPlatformButtons.forEach((btn) => {
+        const active = btn.dataset.lbPlatform === plat;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+      });
+    }
+    const shots = getCardShots(app, plat);
     const idx = ((state.lightbox.index % shots.length) + shots.length) % shots.length;
     state.lightbox.index = idx;
     const shot = shots[idx];
 
-    lbTitle.textContent = `${app.name} ${getEffectiveVersion(app)}`.trim();
+    const platSuffix = dual && plat === "windows" ? " · Windows" : "";
+    lbTitle.textContent = `${app.name}${platSuffix} ${getEffectiveVersion(app)}`.trim();
     lbImg.src = shot.src;
     lbImg.alt = shotCaption(shot, app);
     lbCaption.textContent = shotCaption(shot, app);
@@ -840,9 +1002,8 @@
   function openInstallModal(appId) {
     const app = apps.find((a) => a.id === appId);
     if (!app) return;
-    const win = getWindowsInfo(appId);
     installModalState.appId = appId;
-    installModalState.platform = win && (state.desktop === "Windows" || isWindowsVisitor) ? "windows" : "linux";
+    installModalState.platform = resolvePreferredPlatform(app);
     renderInstallModalContent();
     installModalEl.classList.add("open");
     installModalEl.setAttribute("aria-hidden", "false");
@@ -875,6 +1036,15 @@
         updateCardSlide(appId, (state.cardSlide[appId] || 0) + 1);
       } else if (action === "slide-goto") {
         updateCardSlide(appId, Number(target.dataset.index || 0));
+      } else if (action === "card-platform") {
+        const nextPlat = target.dataset.platform === "windows" ? "windows" : "linux";
+        state.cardPlatform[appId] = nextPlat;
+        state.cardSlide[appId] = 0;
+        renderCards();
+        const focused = gridEl.querySelector(
+          `.app-card[data-app-id="${CSS.escape(appId)}"] [data-action="card-platform"][data-platform="${nextPlat}"]`
+        );
+        if (focused) focused.focus();
       } else if (action === "open-lightbox") {
         openLightbox(appId);
       } else if (action === "open-install") {
@@ -888,7 +1058,7 @@
 
   const heroShowcase = document.getElementById("hero-showcase");
   if (heroShowcase) {
-    heroShowcase.addEventListener("click", () => openLightbox((window.MAPRISMA_SITE && window.MAPRISMA_SITE.heroAppId) || "maprisma", 0));
+    heroShowcase.addEventListener("click", openHeroLightbox);
   }
 
   filterChips.forEach((chip) => {
@@ -914,10 +1084,43 @@
 
   if (desktopSelect) {
     desktopSelect.addEventListener("change", () => {
-      state.desktop = desktopSelect.value;
-      renderCards();
+      const val = desktopSelect.value;
+      state.desktop = val;
+      if (val === "Windows") {
+        setGlobalOs("windows", { keepDesktop: true });
+      } else if (val === "all") {
+        setGlobalOs("all", { keepDesktop: true });
+      } else {
+        setGlobalOs("linux", { keepDesktop: true });
+      }
     });
   }
+
+  osButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      setGlobalOs(btn.dataset.os);
+    });
+  });
+
+  lbPlatformButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.lightbox.platform = btn.dataset.lbPlatform === "windows" ? "windows" : "linux";
+      state.lightbox.index = 0;
+      syncLightbox();
+    });
+    btn.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+        e.preventDefault();
+        e.stopPropagation();
+        const next = state.lightbox.platform === "windows" ? "linux" : "windows";
+        state.lightbox.platform = next;
+        state.lightbox.index = 0;
+        syncLightbox();
+        const nextBtn = lbPlatformTabs && lbPlatformTabs.querySelector(`[data-lb-platform="${next}"]`);
+        if (nextBtn) nextBtn.focus();
+      }
+    });
+  });
 
   if (searchInput) {
     searchInput.addEventListener("input", () => {
@@ -940,6 +1143,7 @@
       state.lang = btn.dataset.lang;
       localStorage.setItem("maprisma-site-lang", state.lang);
       applyStaticTranslations();
+      updateHeroShowcase();
       renderCards();
       if (lightboxEl && lightboxEl.classList.contains("open")) {
         syncLightbox();
@@ -1107,7 +1311,6 @@
     });
   }
 
-  if (gridEl) gridEl.classList.toggle("cols-3", state.cols === 3); viewButtons.forEach((b) => b.classList.toggle("active", Number(b.dataset.cols) === state.cols)); // init-cols
   updateCategoryCounts();
   if (gridEl) gridEl.classList.toggle("cols-3", state.cols === 3); viewButtons.forEach((b) => b.classList.toggle("active", Number(b.dataset.cols) === state.cols)); // init-cols
   applyStaticTranslations();
