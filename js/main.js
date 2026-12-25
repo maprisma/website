@@ -106,8 +106,6 @@
     desktop: "all",
     query: "",
     cols: (window.MAPRISMA_SITE && window.MAPRISMA_SITE.defaultCols) || 2,
-    cardSlide: {}, // appId -> current screenshot index
-    cardPlatform: {}, // appId -> "linux" | "windows" (per-card override in "all" mode)
     lightbox: { appId: null, index: 0, platform: "linux" },
     ghMeta: cachedGithubMeta, // repoSlug -> { version, stars, releaseUrl }
     syncState: Object.keys(cachedGithubMeta).length > 0 ? "done" : "idle"
@@ -123,8 +121,6 @@
   const navCatLinks = document.querySelectorAll("[data-nav-cat]");
   const viewButtons = document.querySelectorAll("[data-cols]");
   const langButtons = document.querySelectorAll("[data-lang]");
-  const themeSelect = document.getElementById("theme-select");
-  const cornerButtons = document.querySelectorAll("button[data-corners]");
   const syncBtn = document.getElementById("sync-github-btn");
 
   // Lightbox elements
@@ -194,20 +190,6 @@
       searchInput.placeholder = t("searchPlaceholder");
     }
 
-    if (themeSelect) {
-      const themeLabel = t("themeLabel");
-      themeSelect.setAttribute("aria-label", themeLabel);
-      themeSelect.setAttribute("title", themeLabel);
-    }
-
-    const cornerGroup = document.querySelector(".corner-switch");
-    if (cornerGroup) cornerGroup.setAttribute("aria-label", t("cornersLabel"));
-    cornerButtons.forEach((btn) => {
-      const label = t(btn.dataset.corners === "square" ? "cornersSquare" : "cornersRound");
-      btn.setAttribute("aria-label", label);
-      btn.setAttribute("title", label);
-    });
-
     langButtons.forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.lang === state.lang);
     });
@@ -237,11 +219,6 @@
   function getEffectiveVersion(app) {
     const live = app.repoSlug && state.ghMeta[app.repoSlug];
     return (live && live.version) || app.version || "";
-  }
-
-  function getEffectiveStars(app) {
-    const live = app.repoSlug && state.ghMeta[app.repoSlug];
-    return live && typeof live.stars === "number" ? live.stars : null;
   }
 
   function getEffectiveReleasesUrl(app) {
@@ -288,9 +265,6 @@
 
   function getCardShotPlatform(app) {
     if (!hasWindowsShots(app)) return "linux";
-    if (state.cardPlatform[app.id] === "windows" || state.cardPlatform[app.id] === "linux") {
-      return state.cardPlatform[app.id];
-    }
     return state.os === "windows" ? "windows" : "linux";
   }
 
@@ -349,8 +323,6 @@
     const opts = options || {};
     const normalized = nextOs === "windows" || nextOs === "linux" ? nextOs : "all";
     state.os = normalized;
-    state.cardPlatform = {};
-    state.cardSlide = {};
 
     osButtons.forEach((btn) => {
       const on = btn.dataset.os === normalized;
@@ -387,8 +359,6 @@
     state.category = "all";
     state.desktop = "all";
     state.query = "";
-    state.cardPlatform = {};
-    state.cardSlide = {};
     if (searchInput) searchInput.value = "";
     if (desktopSelect) desktopSelect.value = "all";
     osButtons.forEach((btn) => {
@@ -464,7 +434,7 @@
       cards.forEach((c) => c.classList.add("is-revealed"));
       return;
     }
-    document.documentElement.classList.add("motion-ready");
+    document.documentElement.classList.remove("motion-ready");
     const viewH = window.innerHeight || document.documentElement.clientHeight || 900;
     revealObserver = new IntersectionObserver(
       (entries) => {
@@ -485,6 +455,7 @@
         revealObserver.observe(card);
       }
     });
+    document.documentElement.classList.add("motion-ready");
   }
 
   if (reducedMotionQuery && typeof reducedMotionQuery.addEventListener === "function") {
@@ -495,26 +466,56 @@
     const win = app && getWindowsInfo(app.id);
     if (!win || state.os === "linux") return "linux";
     if (state.os === "windows") return "windows";
-    const cardPlat = state.cardPlatform[app.id];
-    if (cardPlat === "windows" || cardPlat === "linux") return cardPlat;
     return state.desktop === "Windows" || isWindowsVisitor ? "windows" : "linux";
   }
+
+  const pagers = document.querySelectorAll(".pages");
+  const requestedSize = window.MAPRISMA_SITE?.pageSize;
+  const pageSize = [6, 9, 12].includes(requestedSize) ? requestedSize : 6;
+  let page = 1;
+  let lastFilter = "";
+  pagers.forEach(pages => pages.addEventListener("click", event => {
+    const button = event.target.closest("[data-page]");
+    if (!button) return;
+    page = Number(button.dataset.page);
+    renderCards();
+    pagers[0].querySelector('[aria-current="page"]').focus({ preventScroll: true });
+    document.getElementById("apps").scrollIntoView();
+  }));
+
+  function pageResults(filtered) {
+    const filter = JSON.stringify([state.category, state.desktop, state.query, state.os]);
+    if (filter !== lastFilter) page = 1;
+    lastFilter = filter;
+    const total = Math.ceil(filtered.length / pageSize);
+    const numbers = Array.from({ length: total }, (_, i) => i + 1);
+    const controls = total < 2 ? "" : [...numbers, 0].map(n =>
+      `<button type="button" data-page="${n}" ${n === page ? 'aria-current="page"' : ""}>${n || t("showAll")}</button>`
+    ).join("");
+    pagers.forEach(nav => { nav.innerHTML = controls; });
+    return page ? filtered.slice((page - 1) * pageSize, page * pageSize) : filtered;
+  }
+
+  const guide = document.querySelector(".guide");
+  function openGuide() {
+    guide.open = true;
+  }
+  if (location.hash === "#install") openGuide();
+  document.querySelectorAll('a[href="#install"]').forEach(link => link.addEventListener("click", openGuide));
 
   function renderCards() {
     if (!gridEl) return;
     const filtered = getFilteredApps();
+    const visible = pageResults(filtered);
     const hasActiveFilter =
       state.os !== "all" || state.category !== "all" || state.desktop !== "all" || state.query.trim() !== "";
     if (toolbarResetBtn) {
       toolbarResetBtn.hidden = !hasActiveFilter;
     }
     if (countEl) {
-      countEl.textContent =
-        filtered.length === apps.length && state.os === "all"
-          ? t("showingAll").replace("{total}", apps.length)
-          : t("showingFiltered")
-              .replace("{count}", filtered.length)
-              .replace("{total}", apps.length);
+      const start = (page - 1) * pageSize + 1;
+      const range = visible.length < filtered.length ? start + "–" + (start + visible.length - 1) : visible.length;
+      countEl.textContent = t("showingRange").replace("{range}", range).replace("{total}", filtered.length);
     }
 
     if (filtered.length === 0) {
@@ -531,165 +532,48 @@
       return;
     }
 
-    gridEl.innerHTML = filtered
+    const expanded = new Set([...gridEl.querySelectorAll("details[open]")].map(el => el.closest("article").dataset.appId));
+    gridEl.innerHTML = visible
       .map((app, cardIdx) => {
-        const dualShots = hasWindowsShots(app);
-        const shotPlat = getCardShotPlatform(app);
-        const shots = getCardShots(app, shotPlat);
-        const idx = Math.min(state.cardSlide[app.id] || 0, Math.max(0, shots.length - 1));
-        const activeShot = shots[idx] || { src: "", caption: app.name };
-        const multi = shots.length > 1;
+        const shots = getCardShots(app);
+        const shot = shots[0];
         const ver = getEffectiveVersion(app);
-        const stars = getEffectiveStars(app);
-        const relUrl = getEffectiveReleasesUrl(app);
-        const winInfo = getWindowsInfo(app.id);
-        const winRelUrl = winInfo ? relUrl || winInfo.releases : null;
-        const preferWin = resolvePreferredPlatform(app) === "windows";
-        const directLinux = pickBestAsset(app, "linux");
-        const directWin = winInfo ? pickBestAsset(app, "windows") : null;
-        const primaryAsset = preferWin ? directWin : directLinux;
-        const primarySize = primaryAsset ? formatBytes(primaryAsset.size) : "";
-        const primaryLabel =
-          preferWin && directWin
-            ? `${t("directDownloadWinBtn")}${primarySize ? ` (${primarySize})` : ""}`
-            : primaryAsset
-              ? `${t("directDownloadBtn")} ${/\.appimage$/i.test(primaryAsset.name) ? "AppImage" : "Archive"}${primarySize ? ` (${primarySize})` : ""}`
-              : "";
+        const id = escapeHtml(app.id);
+        const name = escapeHtml(app.name);
+        const platforms = getWindowsInfo(app.id) ? "Linux · Windows" : "Linux";
         const highlights = appText(app, "highlights") || [];
-
         return `
-        <article class="app-card" data-app-id="${escapeHtml(app.id)}"${app.featured ? ' data-featured="true"' : ""} data-category="${escapeHtml(app.category || "")}" style="--card-idx: ${cardIdx}">
-          <div class="card-media">
-            <img
-              src="${escapeHtml(activeShot.src)}"
-              alt="${escapeHtml(shotCaption(activeShot, app))}"
-              loading="lazy"
-              data-action="open-lightbox"
-              data-app-id="${escapeHtml(app.id)}"
-            />
-            <div class="media-badge-top">
-              ${
-                multi
-                  ? `<span class="shot-counter">${idx + 1} / ${shots.length}</span>`
-                  : `<span></span>`
-              }
-              <div class="media-badge-actions">
-                ${
-                  dualShots
-                    ? `<div class="media-platform-switch" role="group" aria-label="Screenshot platform">
-                        <button type="button" class="media-plat-btn${shotPlat === "linux" ? " active" : ""}" data-action="card-platform" data-app-id="${escapeHtml(app.id)}" data-platform="linux" aria-pressed="${shotPlat === "linux" ? "true" : "false"}">${escapeHtml(t("shotSwitchLinux"))}</button>
-                        <button type="button" class="media-plat-btn${shotPlat === "windows" ? " active" : ""}" data-action="card-platform" data-app-id="${escapeHtml(app.id)}" data-platform="windows" aria-pressed="${shotPlat === "windows" ? "true" : "false"}">${escapeHtml(t("shotSwitchWindows"))}</button>
-                      </div>`
-                    : ""
-                }
-                <button
-                  type="button"
-                  class="zoom-pill"
-                  data-action="open-lightbox"
-                  data-app-id="${escapeHtml(app.id)}"
-                >${escapeHtml(t("enlargeBtn"))}</button>
-              </div>
+        <article class="app-card" data-app-id="${id}" data-featured="${Boolean(app.featured)}" data-category="${escapeHtml(app.category || "")}" style="--card-idx: ${cardIdx}">
+          <div class="card-header">
+            <img class="card-icon" src="${escapeHtml(app.icon)}" alt="" width="42" height="42" />
+            <div class="card-title-wrap">
+              <h3 class="card-title">${name.replace(/^Maprisma /, "")}</h3>
+              <span class="platforms">${platforms}</span>
             </div>
-            ${
-              multi
-                ? `
-              <button type="button" class="media-nav prev" data-action="slide-prev" data-app-id="${escapeHtml(app.id)}" aria-label="Previous screenshot">‹</button>
-              <button type="button" class="media-nav next" data-action="slide-next" data-app-id="${escapeHtml(app.id)}" aria-label="Next screenshot">›</button>
-              <div class="media-dots">
-                ${shots
-                  .map(
-                    (_, i) =>
-                      `<button type="button" class="media-dot ${
-                        i === idx ? "active" : ""
-                      }" data-action="slide-goto" data-app-id="${escapeHtml(
-                        app.id
-                      )}" data-index="${i}" aria-label="Screenshot ${i + 1}"></button>`
-                  )
-                  .join("")}
-              </div>
-            `
-                : ""
-            }
+            ${shot ? `<button class="card-media" type="button" data-action="open-lightbox" data-app-id="${id}"
+                aria-label="${escapeHtml(t("enlargeBtn"))} · ${name}">
+              <img src="${escapeHtml(shot.src)}" alt="${escapeHtml(shotCaption(shot, app))}" loading="lazy" />
+              <span aria-hidden="true">⤢</span>
+            </button>` : ""}
           </div>
-
           <div class="card-body">
-            <div class="card-header">
-              <img class="card-icon" src="${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)} icon" loading="lazy" />
-              <div class="card-title-wrap">
-                <div class="card-title-row">
-                  <h3 class="card-title">${escapeHtml(app.name)}</h3>
-                  <div class="card-badges">
-                    ${app.featured ? `<span class="featured-pill">${escapeHtml(t("featuredBadge"))}</span>` : ""}
-                    ${ver ? `<span class="version-pill">${escapeHtml(ver)}</span>` : ""}
-                    ${stars !== null && stars > 0 ? `<span class="star-pill">★ ${stars}</span>` : ""}
-                    <span class="category-tag">${escapeHtml(appText(app, "categoryLabel"))}</span>
-                  </div>
-                </div>
-                <p class="card-tagline">${escapeHtml(appText(app, "tagline"))}</p>
+            <p class="card-tagline">${escapeHtml(appText(app, "tagline"))}</p>
+            <details class="app-info"${expanded.has(app.id) ? " open" : ""}>
+              <summary>${escapeHtml(t("details"))}</summary>
+              <p class="card-desc">${escapeHtml(appText(app, "description"))}</p>
+              <ul class="card-highlights">${highlights.map(h => `<li>${escapeHtml(h)}</li>`).join("")}</ul>
+              <div class="card-meta-pills">
+                ${(app.desktops || []).map(d => `<span class="desktop-pill">${escapeHtml(d)}</span>`).join("")}
+                <span class="tech-pill">${escapeHtml(app.tech)}</span>
               </div>
-            </div>
-
-            <p class="card-desc">${escapeHtml(appText(app, "description"))}</p>
-
-            <ul class="card-highlights">
-              ${highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
-            </ul>
-
-            <div class="card-meta-pills">
-              ${(app.desktops || [])
-                .map((d) => `<span class="desktop-pill${d === "Windows" ? " windows-pill" : ""}">${escapeHtml(d)}</span>`)
-                .join("")}
-              <span class="tech-pill">${escapeHtml(app.tech)}</span>
-            </div>
-
+              <a href="${escapeHtml(app.github)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </details>
             <div class="card-actions">
-              ${
-                primaryAsset
-                  ? `<a
-                      class="btn btn-primary"
-                      href="${escapeHtml(primaryAsset.url)}"
-                      download
-                      data-action="track-download"
-                      data-app-id="${escapeHtml(app.id)}"
-                    >
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                      ${escapeHtml(primaryLabel)}
-                    </a>
-                    <button
-                      type="button"
-                      class="btn btn-secondary"
-                      data-action="open-install"
-                      data-app-id="${escapeHtml(app.id)}"
-                    >${escapeHtml(t("installGuideBtn"))}</button>`
-                  : `<button
-                      type="button"
-                      class="btn btn-primary"
-                      data-action="open-install"
-                      data-app-id="${escapeHtml(app.id)}"
-                    >
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                      ${escapeHtml(t("downloadInstallBtn"))}
-                    </button>`
-              }
-              ${
-                relUrl && !primaryAsset
-                  ? `<a class="btn btn-secondary" href="${escapeHtml(relUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("releasesBtn"))} ↗</a>`
-                  : ""
-              }
-              ${
-                winRelUrl && !(preferWin && directWin)
-                  ? `<a class="btn btn-secondary btn-windows" href="${escapeHtml(directWin ? directWin.url : winRelUrl)}" ${directWin ? "download" : 'target="_blank" rel="noopener noreferrer"'}>${escapeHtml(t("windowsBtn"))}${directWin ? " ↓" : " ↗"}</a>`
-                  : ""
-              }
-              <a
-                class="btn btn-secondary"
-                href="${escapeHtml(app.github)}"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.38-3.88-1.38-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-                ${escapeHtml(t("githubBtn"))}
-              </a>
+              <span>${escapeHtml(ver || "")}</span>
+              <button type="button" class="btn btn-primary" data-action="open-install" data-app-id="${id}">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+                ${escapeHtml(t("installApp"))}
+              </button>
             </div>
           </div>
         </article>
@@ -697,31 +581,6 @@
       })
       .join("");
     observeCardReveals();
-  }
-
-  function updateCardSlide(appId, nextIdx) {
-    const app = apps.find((a) => a.id === appId);
-    const shots = getCardShots(app);
-    if (!app || shots.length < 2) return;
-    const total = shots.length;
-    const normalized = ((nextIdx % total) + total) % total;
-    state.cardSlide[appId] = normalized;
-
-    const card = gridEl.querySelector(`.app-card[data-app-id="${CSS.escape(appId)}"]`);
-    if (!card) return;
-    const img = card.querySelector(".card-media img");
-    const counter = card.querySelector(".shot-counter");
-    const dots = card.querySelectorAll(".media-dot");
-    const shot = shots[normalized];
-
-    if (img && shot) {
-      img.src = shot.src;
-      img.alt = shotCaption(shot, app);
-    }
-    if (counter) {
-      counter.textContent = `${normalized + 1} / ${total}`;
-    }
-    dots.forEach((d, i) => d.classList.toggle("active", i === normalized));
   }
 
   // Apply repository metadata map from server-side cache or fallback sync
@@ -860,6 +719,15 @@
   }
 
   // Lightbox logic
+  let lastTrigger;
+  function showModal(modal) {
+    lastTrigger = document.activeElement;
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    document.querySelectorAll("body > header, body > main, body > footer").forEach(el => { el.inert = true; });
+    modal.querySelector("[data-close-modal]").focus();
+  }
+
   function openLightbox(appId, index, platformOverride) {
     const app = apps.find((a) => a.id === appId);
     if (!app) return;
@@ -871,10 +739,9 @@
     if (!shots.length) return;
     state.lightbox.appId = appId;
     state.lightbox.platform = plat;
-    state.lightbox.index = typeof index === "number" ? index : state.cardSlide[appId] || 0;
+    state.lightbox.index = typeof index === "number" ? index : 0;
     syncLightbox();
-    lightboxEl.classList.add("open");
-    lightboxEl.setAttribute("aria-hidden", "false");
+    showModal(lightboxEl);
   }
 
   function openHeroLightbox() {
@@ -920,6 +787,10 @@
   }
 
   function closeModals() {
+    if (!lastTrigger) return;
+    document.querySelectorAll("body > header, body > main, body > footer").forEach(el => { el.inert = false; });
+    lastTrigger.focus({ preventScroll: true });
+    lastTrigger = null;
     if (lightboxEl) {
       lightboxEl.classList.remove("open");
       lightboxEl.setAttribute("aria-hidden", "true");
@@ -1005,8 +876,7 @@
     installModalState.appId = appId;
     installModalState.platform = resolvePreferredPlatform(app);
     renderInstallModalContent();
-    installModalEl.classList.add("open");
-    installModalEl.setAttribute("aria-hidden", "false");
+    showModal(installModalEl);
   }
 
   async function copyText(text, btn) {
@@ -1030,22 +900,7 @@
       const action = target.dataset.action;
       const appId = target.dataset.appId;
 
-      if (action === "slide-prev") {
-        updateCardSlide(appId, (state.cardSlide[appId] || 0) - 1);
-      } else if (action === "slide-next") {
-        updateCardSlide(appId, (state.cardSlide[appId] || 0) + 1);
-      } else if (action === "slide-goto") {
-        updateCardSlide(appId, Number(target.dataset.index || 0));
-      } else if (action === "card-platform") {
-        const nextPlat = target.dataset.platform === "windows" ? "windows" : "linux";
-        state.cardPlatform[appId] = nextPlat;
-        state.cardSlide[appId] = 0;
-        renderCards();
-        const focused = gridEl.querySelector(
-          `.app-card[data-app-id="${CSS.escape(appId)}"] [data-action="card-platform"][data-platform="${nextPlat}"]`
-        );
-        if (focused) focused.focus();
-      } else if (action === "open-lightbox") {
+      if (action === "open-lightbox") {
         openLightbox(appId);
       } else if (action === "open-install") {
         openInstallModal(appId);
@@ -1072,6 +927,7 @@
     link.addEventListener("click", () => {
       const cat = link.dataset.navCat;
       if (cat) {
+        if (cat === "all") return resetAllFilters();
         setCategoryActive(cat);
         renderCards();
       }
@@ -1220,96 +1076,6 @@
       if (pre) copyText(pre.textContent, btn);
     });
   });
-
-  // Theme switcher
-  const THEMES = {
-    dark: { mode: "dark", color: "#0a0e17" },
-    light: { mode: "light", color: "#f4f7fb" },
-    "tokyo-night": { mode: "dark", color: "#13141c" },
-    catppuccin: { mode: "dark", color: "#161622" },
-    nord: { mode: "dark", color: "#222730" },
-    gruvbox: { mode: "dark", color: "#1e1e1e" },
-    "flexoki-light": { mode: "light", color: "#f2efe4" }
-  };
-
-  function getSavedTheme() {
-    try {
-      const raw = localStorage.getItem("maprisma-site-theme");
-      if (raw && Object.prototype.hasOwnProperty.call(THEMES, raw)) {
-        return raw;
-      }
-    } catch (_) {
-      // Ignore storage access errors
-    }
-    return "dark";
-  }
-
-  function applyTheme(slug, persist) {
-    const valid = Object.prototype.hasOwnProperty.call(THEMES, slug) ? slug : "dark";
-    const info = THEMES[valid];
-    if (valid === "dark") {
-      document.documentElement.removeAttribute("data-theme");
-    } else {
-      document.documentElement.setAttribute("data-theme", valid);
-    }
-    document.documentElement.setAttribute("data-mode", info.mode);
-
-    const colorSchemeMeta = document.querySelector('meta[name="color-scheme"]');
-    if (colorSchemeMeta) colorSchemeMeta.setAttribute("content", info.mode);
-    const themeColorMeta = document.querySelector('meta[name="theme-color"]');
-    if (themeColorMeta) themeColorMeta.setAttribute("content", info.color);
-
-    if (themeSelect && themeSelect.value !== valid) {
-      themeSelect.value = valid;
-    }
-    if (persist) {
-      try {
-        localStorage.setItem("maprisma-site-theme", valid);
-      } catch (_) {
-        // Ignore storage quota or privacy mode errors
-      }
-    }
-  }
-
-  applyTheme(getSavedTheme(), false);
-
-  // Corners: rounded (default) or square, remembered like the theme
-  function applyCorners(value, persist) {
-    const corners = value === "square" ? "square" : "round";
-    if (corners === "square") {
-      document.documentElement.setAttribute("data-corners", "square");
-    } else {
-      document.documentElement.removeAttribute("data-corners");
-    }
-    cornerButtons.forEach((btn) => {
-      const on = btn.dataset.corners === corners;
-      btn.classList.toggle("active", on);
-      btn.setAttribute("aria-pressed", on ? "true" : "false");
-    });
-    if (persist) {
-      try {
-        localStorage.setItem("maprisma-site-corners", corners);
-      } catch (_) {
-        // Ignore storage quota or privacy mode errors
-      }
-    }
-  }
-
-  let savedCorners = "round";
-  try {
-    savedCorners = localStorage.getItem("maprisma-site-corners") || "round";
-  } catch (_) {
-    // Ignore storage access errors
-  }
-  applyCorners(savedCorners, false);
-  cornerButtons.forEach((btn) => {
-    btn.addEventListener("click", () => applyCorners(btn.dataset.corners, true));
-  });
-  if (themeSelect) {
-    themeSelect.addEventListener("change", () => {
-      applyTheme(themeSelect.value, true);
-    });
-  }
 
   updateCategoryCounts();
   if (gridEl) gridEl.classList.toggle("cols-3", state.cols === 3); viewButtons.forEach((b) => b.classList.toggle("active", Number(b.dataset.cols) === state.cols)); // init-cols

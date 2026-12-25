@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-layout="bento" data-motion="lively">
+<html lang="en" data-layout="classic" data-motion="subtle">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -472,40 +472,8 @@
   <!-- netcup-control:seo-jsonld:end -->
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#0a0e17" />
-  <script>
-    (function () {
-      var themes = {
-        dark: { mode: "dark", color: "#0a0e17" },
-        light: { mode: "light", color: "#f4f7fb" },
-        "tokyo-night": { mode: "dark", color: "#13141c" },
-        catppuccin: { mode: "dark", color: "#161622" },
-        nord: { mode: "dark", color: "#222730" },
-        gruvbox: { mode: "dark", color: "#1e1e1e" },
-        "flexoki-light": { mode: "light", color: "#f2efe4" }
-      };
-      try {
-        if (localStorage.getItem("maprisma-site-corners") === "square") {
-          document.documentElement.setAttribute("data-corners", "square");
-        }
-      } catch (_) {}
-      var saved = "dark";
-      try {
-        saved = localStorage.getItem("maprisma-site-theme") || "dark";
-      } catch (_) {}
-      if (!Object.prototype.hasOwnProperty.call(themes, saved)) saved = "dark";
-      var info = themes[saved];
-      var root = document.documentElement;
-      if (saved === "dark") root.removeAttribute("data-theme");
-      else root.setAttribute("data-theme", saved);
-      root.setAttribute("data-mode", info.mode);
-      var cs = document.querySelector('meta[name="color-scheme"]');
-      if (cs) cs.setAttribute("content", info.mode);
-      var tc = document.querySelector('meta[name="theme-color"]');
-      if (tc) tc.setAttribute("content", info.color);
-    })();
-  </script>
   <link rel="icon" type="image/svg+xml" href="assets/icons/maprisma.svg" />
-  <link rel="stylesheet" href="css/styles.css?v=20261224a" />
+  <link rel="stylesheet" href="css/styles.css?v=20261225b" />
   <!-- netcup-control:layout-css -->
   <style id="maprisma-motion-guard">
     html[data-motion="off"],
@@ -545,15 +513,11 @@
       <a href="#" class="brand">
         <img src="assets/icons/maprisma.svg" alt="Maprisma Logo" />
         <span>Maprisma</span>
-        <span class="brand-badge" data-i18n="brandBadge">Open Source · Linux &amp; Windows</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary">
-        <a href="#apps" data-nav-cat="all" data-i18n="navApps">All Apps</a>
-        <a href="#apps" data-nav-cat="ai" data-i18n="catAi">AI &amp; Agents</a>
-        <a href="#apps" data-nav-cat="home" data-i18n="catHome">Home &amp; Network</a>
+        <a href="#apps" data-nav-cat="all" data-i18n="ctaBrowse">Browse All 19 Apps</a>
         <a href="#install" data-i18n="navInstall">Download &amp; Install</a>
-        <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" data-i18n="navGithub">GitHub Org ↗</a>
       </nav>
 
       <div class="nav-actions">
@@ -562,26 +526,6 @@
           <button type="button" data-lang="de">DE</button>
         </div>
 
-        <div class="lang-switch corner-switch" role="group" aria-label="Corners">
-          <button type="button" data-corners="round" class="active" aria-pressed="true" title="Rounded corners" aria-label="Rounded corners"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 14V7a5 5 0 0 1 5-5h7"/></svg></button>
-          <button type="button" data-corners="square" aria-pressed="false" title="Square corners" aria-label="Square corners"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M2 14V2h12"/></svg></button>
-        </div>
-
-        <div class="theme-switch">
-          <span class="theme-swatch" aria-hidden="true"></span>
-          <select id="theme-select" class="theme-select" aria-label="Theme" title="Theme">
-            <option value="dark">Maprisma Dark</option>
-            <option value="light">Maprisma Light</option>
-            <option value="tokyo-night">Tokyo Night</option>
-            <option value="catppuccin">Catppuccin</option>
-            <option value="nord">Nord</option>
-            <option value="gruvbox">Gruvbox</option>
-            <option value="flexoki-light">Flexoki Light</option>
-          </select>
-          <svg class="theme-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <polyline points="4 6 8 10 12 6"></polyline>
-          </svg>
-        </div>
 
         <a
           class="btn btn-primary"
@@ -600,48 +544,55 @@
   <!-- Main Content -->
   <main>
     <section class="hero">
+      <svg class="hero-lines" viewBox="0 0 900 200" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="spectrum">
+            <stop stop-color="#45ded2" stop-opacity="0"/>
+            <stop offset=".46" stop-color="#45ded2" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#9482ff" stop-opacity=".65"/>
+          </linearGradient>
+          <path id="wave" d="M0 140 C280 260 360 -80 600 65 S850 240 1020 15" stroke="url(#spectrum)" />
+        </defs>
+        <use href="#wave" transform="translate(0 0) rotate(0.00 520 80)"/>
+        <use href="#wave" transform="translate(-4 3) rotate(-0.38 520 80)"/>
+        <use href="#wave" transform="translate(-8 6) rotate(-0.76 520 80)"/>
+        <use href="#wave" transform="translate(-12 9) rotate(-1.14 520 80)"/>
+        <use href="#wave" transform="translate(-16 12) rotate(-1.52 520 80)"/>
+        <use href="#wave" transform="translate(-20 15) rotate(-1.90 520 80)"/>
+        <use href="#wave" transform="translate(-24 18) rotate(-2.28 520 80)"/>
+        <use href="#wave" transform="translate(-28 21) rotate(-2.66 520 80)"/>
+        <use href="#wave" transform="translate(-32 24) rotate(-3.04 520 80)"/>
+        <use href="#wave" transform="translate(-36 27) rotate(-3.42 520 80)"/>
+        <use href="#wave" transform="translate(-40 30) rotate(-3.80 520 80)"/>
+        <use href="#wave" transform="translate(-44 33) rotate(-4.18 520 80)"/>
+        <use href="#wave" transform="translate(-48 36) rotate(-4.56 520 80)"/>
+        <use href="#wave" transform="translate(-52 39) rotate(-4.94 520 80)"/>
+        <use href="#wave" transform="translate(-56 42) rotate(-5.32 520 80)"/>
+        <use href="#wave" transform="translate(-60 45) rotate(-5.70 520 80)"/>
+        <use href="#wave" transform="translate(-64 48) rotate(-6.08 520 80)"/>
+        <use href="#wave" transform="translate(-68 51) rotate(-6.46 520 80)"/>
+        <use href="#wave" transform="translate(-72 54) rotate(-6.84 520 80)"/>
+        <use href="#wave" transform="translate(-76 57) rotate(-7.22 520 80)"/>
+        <use href="#wave" transform="translate(-80 60) rotate(-7.60 520 80)"/>
+        <use href="#wave" transform="translate(-84 63) rotate(-7.98 520 80)"/>
+        <use href="#wave" transform="translate(-88 66) rotate(-8.36 520 80)"/>
+        <use href="#wave" transform="translate(-92 69) rotate(-8.74 520 80)"/>
+      </svg>
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">
             <span class="eyebrow-dot"></span>
-            <span data-i18n="eyebrow">Built for COSMIC · KDE Plasma · Hyprland · GNOME · Linux &amp; Windows</span>
+            <span data-i18n="eyebrow">Open source · Linux &amp; Windows</span>
           </div>
           <h1>
-            <span data-i18n="heroTitleLead">Your AI agents, local models &amp; desktop tools — </span>
-            <span class="gradient-text" data-i18n="heroTitleAccent">crafted as one family.</span>
+            <span data-i18n="heroTitleLead">Apps for your </span>
+            <span class="gradient-text" data-i18n="heroTitleAccent">desktop.</span>
           </h1>
-          <p class="hero-lead" data-i18n-html="heroLead">
-            <strong>Maprisma</strong> brings local-first AI workflows and native desktop utilities together on Linux — with portable <strong>Windows (x64)</strong> builds for Maprisma, AI Journal, Mail, Chords, Radio, LLM Monitor, Bluetooth Monitor, and WLAN Monitor. Every app respects your privacy and installs straight from GitHub.
-          </p>
-
-          <div class="hero-cta">
-            <a href="#apps" class="btn btn-primary" data-i18n="ctaBrowse">Browse All 19 Apps</a>
-            <a
-              href="https://github.com/maprisma/maprisma/releases"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-              data-i18n="ctaReleases"
-            >Download Maprisma Releases</a>
-            <a href="#install" class="btn btn-ghost" data-i18n="ctaInstall">How to Install</a>
-          </div>
-
+          <p class="hero-lead" data-i18n="heroLead">Explore local AI tools, manage your devices, or find something to play.</p>
           <div class="hero-stats">
             <div class="stat-item">
               <strong>19</strong>
               <span data-i18n="statAppsLabel">Apps, Applets &amp; Add-ons</span>
-            </div>
-            <div class="stat-item">
-              <strong data-i18n="statDesktopsVal">Linux &amp; Windows</strong>
-              <span data-i18n="statDesktopsLabel">COSMIC, KDE, Hyprland &amp; x64</span>
-            </div>
-            <div class="stat-item">
-              <strong data-i18n="statVerifiedVal">SHA-256 &amp; Signed</strong>
-              <span data-i18n="statVerifiedLabel">Verified Releases &amp; Add-ons</span>
-            </div>
-            <div class="stat-item">
-              <strong data-i18n="statPrivacyVal">Local-First</strong>
-              <span data-i18n="statPrivacyLabel">No Cloud Lock-In or Telemetry</span>
             </div>
           </div>
         </div>
@@ -650,16 +601,14 @@
           type="button"
           class="hero-showcase"
           id="hero-showcase"
-          title="Click to view Maprisma screenshots"
-          aria-label="View Maprisma screenshots"
         >
           <img
             src="assets/screenshots/ai-monitor-history.webp"
-            alt="Maprisma visual map connecting coding agents, local LLMs, MCP servers, and models"
+            alt=""
           />
           <span class="hero-showcase-caption">
-            <span data-i18n="heroCaptionText">Maprisma AI Monitor — Live agent map, timelines &amp; collapsible topic group cards</span>
-            <span data-i18n="heroCaptionAction">⤢ Click to inspect</span>
+            <span data-i18n="heroCaptionText">AI Journal · Activity history</span>
+            <span aria-hidden="true">⤢</span>
           </span>
         </button>
       </div>
@@ -669,17 +618,6 @@
     <section id="apps" class="catalog-section">
       <div class="container">
         <div class="toolbar">
-          <div class="toolbar-platform-row">
-            <span class="os-switch-label" data-i18n="osFilterLabel">Platform &amp; Screenshots</span>
-            <div class="os-switch" id="os-switch" role="group" aria-label="Filter by operating system and screenshots">
-              <button type="button" class="os-btn active" data-os="all" aria-pressed="true" data-i18n="osAll">All</button>
-              <button type="button" class="os-btn" data-os="linux" aria-pressed="false" data-i18n="osLinux">Linux</button>
-              <button type="button" class="os-btn" data-os="windows" aria-pressed="false">
-                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2.5 7.4 1.6v6H1v-5.1Zm7.2-1L15 .5v7.1H8.2V1.5ZM1 8.4h6.4v6L1 13.5V8.4Zm7.2 0H15v7.1l-6.8-1V8.4Z"/></svg>
-                <span data-i18n="osWindows">Windows (x64)</span>
-              </button>
-            </div>
-          </div>
           <div class="toolbar-top">
             <div class="filter-tabs" role="tablist" aria-label="Filter apps by category">
               <button type="button" class="filter-chip active" data-category="all" role="tab" aria-selected="true"><span data-i18n="catAll">All Apps</span> <span class="chip-count" data-count-for="all">19</span></button>
@@ -714,65 +652,64 @@
                 <option value="Windows" data-i18n="desktopWindows">Windows (x64)</option>
               </select>
 
-              <button
-                type="button"
-                id="sync-github-btn"
-                class="sync-btn"
-                title="Refresh latest GitHub release versions (server-cached on maprisma.com)"
-              >↻ Check GitHub Releases</button>
-
-              <div class="view-toggle" aria-label="Grid column count">
-                <button type="button" class="active" data-cols="2" title="Large 2-column screenshot cards">2 Col</button>
-                <button type="button" data-cols="3" title="Compact 3-column grid">3 Col</button>
-              </div>
+            <div class="os-switch" id="os-switch" role="group" aria-label="Filter by operating system and screenshots">
+              <button type="button" class="os-btn active" data-os="all" aria-pressed="true" data-i18n="osAll">All</button>
+              <button type="button" class="os-btn" data-os="linux" aria-pressed="false" data-i18n="osLinux">Linux</button>
+              <button type="button" class="os-btn" data-os="windows" aria-pressed="false">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2.5 7.4 1.6v6H1v-5.1Zm7.2-1L15 .5v7.1H8.2V1.5ZM1 8.4h6.4v6L1 13.5V8.4Zm7.2 0H15v7.1l-6.8-1V8.4Z"/></svg>
+                <span data-i18n="osWindows">Windows (x64)</span>
+              </button>
+            </div>
             </div>
           </div>
 
           <div class="toolbar-meta">
-            <div class="toolbar-status">
+            <div class="toolbar-status" aria-live="polite">
               <span id="results-count">Showing all 19 Maprisma apps</span>
               <button type="button" id="toolbar-reset-btn" class="toolbar-reset-btn" hidden data-i18n="resetFilters">Reset filters</button>
             </div>
-            <span data-i18n="toolbarTip">Tip: hover a screenshot to flip through slides, or click to enlarge.</span>
+            <nav class="pages" aria-label="Pages"></nav>
           </div>
         </div>
 
-        <div id="apps-grid" class="apps-grid">
+        <div id="apps-grid" class="apps-grid cols-3">
           <!-- Cards populated dynamically; noscript fallback ensures crawlers and non-JS browsers see all apps -->
           <!-- netcup-control:noscript-catalog:start -->
           <noscript>
             <ul class="noscript-catalog">
-              <li><a href="https://github.com/maprisma/ai-monitor">Maprisma AI Journal</a> — A private, plain-language diary for your AI assistants — live map, token stats &amp; energy/water estimates (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
-              <li><a href="https://github.com/maprisma/maprisma">Maprisma</a> — Your AI agents, ACP tools, local LLMs, models &amp; MCP servers on one visual map (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
-              <li><a href="https://github.com/maprisma/playground">Maprisma Playground</a> — Benchmark, pit head-to-head, and play chess with your AI agents &amp; LLMs (COSMIC, KDE Plasma, Linux, GNOME).</li>
-              <li><a href="https://github.com/maprisma/llm-monitor">Maprisma LLM Monitor</a> — Live GPU/unified memory, context fill &amp; tok/s monitor for local LLMs (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
-              <li><a href="https://github.com/maprisma/dictation">Maprisma Dictation</a> — Local Whisper voice dictation &amp; top-center AI voice overlay for Linux (COSMIC, KDE Plasma, Hyprland).</li>
-              <li><a href="https://github.com/maprisma/maprisma-addons">Maprisma Add-ons</a> — Cryptographically signed, data-only agent &amp; LLM adapters for Maprisma (Linux).</li>
-              <li><a href="https://github.com/maprisma/hue-lights">Maprisma Hue Lights</a> — Local-only Philips Hue rooms, zones, dimmers &amp; scenes in your panel (COSMIC, KDE Plasma, Hyprland, GNOME).</li>
-              <li><a href="https://github.com/maprisma/wlan-monitor">Maprisma WLAN Monitor</a> — See who is on your Wi-Fi in plain words, right from the panel (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
-              <li><a href="https://github.com/maprisma/bluetooth-monitor">Maprisma Bluetooth Monitor</a> — Every wireless device, dongle &amp; battery level mapped in your panel (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
-              <li><a href="https://github.com/maprisma/chords">Maprisma Chords</a> — Chords, tabs, notation, Beat &amp; Rhythm Practice, and animated Guitar/Violin/Bass Tuner for any song (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
-              <li><a href="https://github.com/maprisma/radio">Maprisma Radio</a> — World radio, compact Widget Player, podcasts, topic pools &amp; live translation on a 3D Earth globe (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
-              <li><a href="https://github.com/maprisma/mail">Maprisma Mail</a> — Fast, keyboard-driven IMAP &amp; JMAP mail client for Linux &amp; Windows (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
-              <li><a href="https://github.com/maprisma/settings">Maprisma Settings</a> — The central Linux desktop &amp; Maprisma control hub — apps, displays, storage, shortcuts &amp; bar icons (COSMIC, KDE Plasma, Hyprland, Linux, GNOME).</li>
-              <li><a href="https://github.com/maprisma/theme">Maprisma Theme</a> — Unified theme manager, custom palette builder &amp; workspace presets (COSMIC, KDE Plasma, Hyprland, GNOME).</li>
-              <li><a href="https://github.com/maprisma/launcher">Maprisma Launcher</a> — Theme-aware app launcher, AI package advisor, live shortcut map &amp; dock (COSMIC, KDE Plasma, Hyprland).</li>
-              <li><a href="https://github.com/maprisma/screenshot">Maprisma Screenshot</a> — Fast, local Wayland screenshot &amp; OCR tool with bar icon, Ask AI &amp; MCP server (COSMIC, KDE Plasma, Hyprland, Linux, GNOME).</li>
-              <li><a href="https://github.com/maprisma/notifier">Maprisma Notifier</a> — Persistent notification history, unread badge &amp; scheduled Do Not Disturb (COSMIC, KDE Plasma, Hyprland).</li>
-              <li><a href="https://github.com/maprisma/shell">Maprisma Shell</a> — Complete theme-synced Hyprland desktop shell in one Quickshell config (Hyprland).</li>
-              <li><a href="https://github.com/maprisma/icons">Maprisma Icons</a> — Drag-to-reorder KDE Plasma 6 panel widget for all Maprisma tray icons (KDE Plasma).</li>
+              <li><a href="https://github.com/maprisma/ai-monitor">Maprisma AI Journal</a> — Review what your AI assistants did, grouped by topic, and see how many tokens they used. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
+              <li><a href="https://github.com/maprisma/maprisma">Maprisma</a> — See which AI agents, local models and MCP servers work together on an interactive map. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
+              <li><a href="https://github.com/maprisma/playground">Maprisma Playground</a> — Compare AI assistants on the same task, run benchmarks or watch them play chess. (COSMIC, KDE Plasma, Linux, GNOME).</li>
+              <li><a href="https://github.com/maprisma/llm-monitor">Maprisma LLM Monitor</a> — Track memory use, remaining context and generation speed as your local model runs. (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
+              <li><a href="https://github.com/maprisma/dictation">Maprisma Dictation</a> — Dictate text into your apps with Whisper running locally on Linux. (COSMIC, KDE Plasma, Hyprland).</li>
+              <li><a href="https://github.com/maprisma/maprisma-addons">Maprisma Add-ons</a> — Connect more agents and local models to Maprisma with signed adapters. (Linux).</li>
+              <li><a href="https://github.com/maprisma/hue-lights">Maprisma Hue Lights</a> — Dim Philips Hue lights and switch scenes by room or zone on your local network. (COSMIC, KDE Plasma, Hyprland, GNOME).</li>
+              <li><a href="https://github.com/maprisma/wlan-monitor">Maprisma WLAN Monitor</a> — Check which devices are connected to your Wi-Fi without opening your router settings. (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
+              <li><a href="https://github.com/maprisma/bluetooth-monitor">Maprisma Bluetooth Monitor</a> — Check the connection and battery level of wireless devices from your desktop panel. (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
+              <li><a href="https://github.com/maprisma/chords">Maprisma Chords</a> — Follow chords and tabs, practice rhythm and tune your guitar, violin or bass. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
+              <li><a href="https://github.com/maprisma/radio">Maprisma Radio</a> — Explore stations on a globe, listen to podcasts and translate broadcasts live. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
+              <li><a href="https://github.com/maprisma/mail">Maprisma Mail</a> — Read, search and reply to IMAP and JMAP mail using keyboard shortcuts. (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
+              <li><a href="https://github.com/maprisma/settings">Maprisma Settings</a> — Manage apps, arrange displays and set keyboard shortcuts from one Linux control panel. (COSMIC, KDE Plasma, Hyprland, Linux, GNOME).</li>
+              <li><a href="https://github.com/maprisma/theme">Maprisma Theme</a> — Build a color palette and switch your desktop theme and workspace presets together. (COSMIC, KDE Plasma, Hyprland, GNOME).</li>
+              <li><a href="https://github.com/maprisma/launcher">Maprisma Launcher</a> — Find and launch apps, look up shortcuts and keep favorites in a dock. (COSMIC, KDE Plasma, Hyprland).</li>
+              <li><a href="https://github.com/maprisma/screenshot">Maprisma Screenshot</a> — Capture part of your Wayland desktop and copy text from the image with local OCR. (COSMIC, KDE Plasma, Hyprland, Linux, GNOME).</li>
+              <li><a href="https://github.com/maprisma/notifier">Maprisma Notifier</a> — Catch up on missed notifications and schedule quiet hours. (COSMIC, KDE Plasma, Hyprland).</li>
+              <li><a href="https://github.com/maprisma/shell">Maprisma Shell</a> — Set up a coordinated Hyprland desktop with a single Quickshell configuration. (Hyprland).</li>
+              <li><a href="https://github.com/maprisma/icons">Maprisma Icons</a> — Group Maprisma tray icons in your KDE Plasma panel and drag them into order. (KDE Plasma).</li>
             </ul>
           </noscript>
           <!-- netcup-control:noscript-catalog:end -->
         </div>
+        <nav class="pages bottom-pages" aria-label="Pages"></nav>
       </div>
     </section>
 
     <!-- Download & Install from GitHub Section -->
     <section id="install" class="install-section">
       <div class="container">
+        <details class="guide">
+          <summary data-i18n="installHeading">Download &amp; Install from GitHub</summary>
         <div class="section-heading">
-          <h2 data-i18n="installHeading">Download &amp; Install from GitHub</h2>
           <p data-i18n-html="installSubheading">
             Every Maprisma app lives in the
             <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a>
@@ -837,6 +774,13 @@ cd wlan-monitor
             </div>
           </div>
         </div>
+              <button
+                type="button"
+                id="sync-github-btn"
+                class="sync-btn"
+                title="Refresh latest GitHub release versions (server-cached on maprisma.com)"
+              >↻ Check GitHub Releases</button>
+        </details>
       </div>
     </section>
   </main>
@@ -936,8 +880,8 @@ cd wlan-monitor
     </div>
   </div>
 
-  <script src="js/i18n.js?v=20261224a"></script>
-  <script src="js/apps.js?v=20261224a"></script>
-  <script src="js/main.js?v=20261224a"></script>
+  <script src="js/i18n.js?v=20261225b"></script>
+  <script src="js/apps.js?v=20261225b"></script>
+  <script src="js/main.js?v=20261225b"></script>
 </body>
 </html>
