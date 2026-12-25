@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:65a35d62a6f2)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:b60e1012fa0f)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -52,7 +52,7 @@ window.MAPRISMA_APPS = [
   {
     "id": "ai-monitor",
     "name": "Maprisma AI Journal",
-    "version": "v0.3.6",
+    "version": "v0.3.8",
     "repoSlug": "maprisma/ai-monitor",
     "tagline": "Review what your AI assistants did, grouped by topic, and see how many tokens they used.",
     "tagline_de": "Sieh nach, woran deine KI-Assistenten gearbeitet haben und wie viele Tokens sie pro Thema verbraucht haben.",
@@ -76,13 +76,13 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/ai-monitor/releases",
     "installCmd": "# Linux AppImage:\nsha256sum -c Maprisma-AI-Journal-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Journal-*-x86_64.AppImage\n./Maprisma-AI-Journal-*-x86_64.AppImage\n\n# Windows portable zip:\n# Download Maprisma-AI-Journal-Windows-x64.zip, extract, and run maprisma_ai_monitor.exe",
     "highlights": [
-      "New in v0.3.6: live receiving indicators on the Map and bar icon, exact-day History with Task Spans, and safe inline Edit/Delete",
+      "See which agents are sending updates, review work by day and edit or delete finished entries.",
       "Optional per-agent token collection (plus Pi & Claude session log import) and unified Time / Tokens / Cost Stats chart",
       "Opt-in Energy & Water scenario estimates in Developer mode with primary sources, cache-overlap caveats & JSON factor updates",
       "Linux & Windows support, Everyday / Developer modes, read-only Analyze tab, 8 languages, and zero network calls"
     ],
     "highlights_de": [
-      "Neu in v0.3.6: Live-Empfangsindikatoren auf Karte und Leistensymbol, tagesgenauer Verlauf mit Task-Spans sowie sicheres Bearbeiten/Löschen",
+      "Sieh, welche Agenten Daten senden, prüfe einzelne Tage und bearbeite oder lösche abgeschlossene Einträge.",
       "Optionale Token-Erfassung pro Agent (inkl. Pi- & Claude-Sitzungsimport) und kombiniertes Zeit-/Tokens-/Kosten-Diagramm",
       "Optionale Energie- & Wasserszenarioschätzungen im Entwicklermodus mit Primärquellen, Cache-Hinweisen & JSON-Faktorupdates",
       "Linux & Windows, Alltags-/Entwicklermodus, schreibgeschützter Analyze-Tab, 8 Sprachen und ohne Netzwerkverbindungen"

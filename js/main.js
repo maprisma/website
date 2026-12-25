@@ -395,6 +395,9 @@
       }
       if (q) {
         const hay = [
+          app.id,
+          app.repoSlug,
+          "Maprisma " + app.id.replace(/[-_]+/g, " "),
           app.name,
           app.tagline,
           app.tagline_de,
