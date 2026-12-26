@@ -74,7 +74,7 @@ window.MAPRISMA_APPS = [
     "icon": "assets/icons/ai-monitor.svg",
     "github": "https://github.com/maprisma/ai-monitor",
     "releases": "https://github.com/maprisma/ai-monitor/releases",
-    "installCmd": "# Linux AppImage:\nsha256sum -c Maprisma-AI-Journal-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Journal-*-x86_64.AppImage\n./Maprisma-AI-Journal-*-x86_64.AppImage\n\n# Windows portable zip:\n# Download Maprisma-AI-Journal-Windows-x64.zip, extract, and run maprisma_ai_monitor.exe",
+    "installCmd": "# Linux AppImage:\nsha256sum -c Maprisma-AI-Journal-*-x86_64.AppImage.sha256\nchmod +x Maprisma-AI-Journal-*-x86_64.AppImage\n./Maprisma-AI-Journal-*-x86_64.AppImage\n\n# Windows installer (or portable .zip):\n# Download & run Maprisma-AI-Journal-Setup-Windows-x64.exe from GitHub Releases",
     "highlights": [
       "See which agents are sending updates, review work by day and edit or delete finished entries.",
       "Optional per-agent token collection (plus Pi & Claude session log import) and unified Time / Tokens / Cost Stats chart",

@@ -713,7 +713,7 @@
           <p data-i18n-html="installSubheading">
             Every Maprisma app lives in the
             <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a>
-            organization. On Linux, download AppImages or archives, manage everything via <strong>Maprisma Settings</strong>, or run local installers — and on <strong>Windows (x64)</strong>, grab portable <code>.zip</code> releases for Maprisma, AI Journal, Mail, Settings, Chords, Radio, LLM Monitor, Lights, Bluetooth Monitor, and WLAN Monitor.
+            organization. On Linux, download AppImages or archives, manage everything via <strong>Maprisma Settings</strong>, or run local installers — and on <strong>Windows (x64)</strong>, run self-installing <code>*-Setup-Windows-x64.exe</code> installers (plus portable <code>.zip</code> archives) for Maprisma, AI Journal, Mail, Settings, Chords, Radio, LLM Monitor, Lights, Bluetooth Monitor, and WLAN Monitor.
           </p>
         </div>
 
@@ -765,12 +765,12 @@ cd wlan-monitor
             <span class="install-step">4</span>
             <h3 data-i18n="step4Title">Windows (x64) Apps</h3>
             <p data-i18n-html="step4Desc">
-              Portable <code>x64</code> Windows 10/11 releases are available for <strong>Maprisma</strong>, <strong>AI Journal</strong>, <strong>Mail</strong>, <strong>Settings</strong>, <strong>Chords</strong>, <strong>Radio</strong>, <strong>LLM Monitor</strong>, <strong>Lights</strong>, <strong>Bluetooth Monitor</strong>, and <strong>WLAN Monitor</strong>. Download the <code>.zip</code> archive from the app's GitHub Releases page, extract it with PowerShell or File Explorer, and launch the <code>.exe</code> directly — no installer or admin rights required.
+              Self-installing <code>x64</code> Windows 10/11 installers (<code>*-Setup-Windows-x64.exe</code>) and portable <code>.zip</code> archives are available for <strong>Maprisma</strong>, <strong>AI Journal</strong>, <strong>Mail</strong>, <strong>Settings</strong>, <strong>Chords</strong>, <strong>Radio</strong>, <strong>LLM Monitor</strong>, <strong>Lights</strong>, <strong>Bluetooth Monitor</strong>, and <strong>WLAN Monitor</strong>. Download the installer from the app's GitHub Releases page, verify its SHA-256 checksum if desired, and run it — installs cleanly per user (no admin rights required) or system-wide with Start Menu shortcuts and an uninstaller.
             </p>
             <div class="code-block">
               <button type="button" class="copy-inline-btn" data-copy-target="cmd-windows" data-i18n="copyBtn">Copy</button>
-              <pre id="cmd-windows">Expand-Archive Maprisma-Windows-x64.zip -DestinationPath "$env:LOCALAPPDATA\Maprisma"
-&amp; "$env:LOCALAPPDATA\Maprisma\maprisma.exe"</pre>
+              <pre id="cmd-windows"># Run the Windows installer (or verify SHA-256 first)
+.\Maprisma-Setup-Windows-x64.exe</pre>
             </div>
           </div>
         </div>

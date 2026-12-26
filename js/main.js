@@ -13,6 +13,11 @@
       releases: "https://github.com/maprisma/ai-monitor/releases",
       github: "https://github.com/maprisma/ai-monitor",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-AI-Journal-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/ai-monitor/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-AI-Journal-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-AI-Journal-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/ai-monitor/releases\n" +
         "Expand-Archive Maprisma-AI-Journal-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaAIJournal\"\n" +
@@ -22,6 +27,11 @@
       releases: "https://github.com/maprisma/maprisma/releases",
       github: "https://github.com/maprisma/maprisma",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/maprisma/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/maprisma/releases\n" +
         "Expand-Archive Maprisma-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\Maprisma\"\n" +
@@ -31,6 +41,11 @@
       releases: "https://github.com/maprisma/mail/releases",
       github: "https://github.com/maprisma/mail",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-Mail-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/mail/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-Mail-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-Mail-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/mail/releases\n" +
         "Expand-Archive Maprisma-Mail-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaMail\"\n" +
@@ -40,6 +55,11 @@
       releases: "https://github.com/maprisma/settings/releases",
       github: "https://github.com/maprisma/settings",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-Settings-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/settings/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-Settings-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-Settings-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/settings/releases\n" +
         "Expand-Archive Maprisma-Settings-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaSettings\"\n" +
@@ -49,6 +69,11 @@
       releases: "https://github.com/maprisma/radio/releases",
       github: "https://github.com/maprisma/radio",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-Audio-Atlas-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/radio/releases\n" +
+        "# (Requires mpv on PATH, e.g. winget install mpv.net or scoop install mpv; portable .zip also available.)\n" +
+        ".\\Maprisma-Audio-Atlas-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-Audio-Atlas-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/radio/releases\n" +
         "# (Requires mpv on PATH, e.g. winget install mpv.net or scoop install mpv)\n" +
@@ -59,6 +84,11 @@
       releases: "https://github.com/maprisma/chords/releases",
       github: "https://github.com/maprisma/chords",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-Chords-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/chords/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-Chords-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-Chords-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/chords/releases\n" +
         "Expand-Archive Maprisma-Chords-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaChords\"\n" +
@@ -68,6 +98,11 @@
       releases: "https://github.com/maprisma/hue-lights/releases",
       github: "https://github.com/maprisma/hue-lights",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-Lights-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/hue-lights/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-Lights-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-Lights-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/hue-lights/releases\n" +
         "Expand-Archive Maprisma-Lights-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaLights\"\n" +
@@ -77,6 +112,11 @@
       releases: "https://github.com/maprisma/llm-monitor/releases",
       github: "https://github.com/maprisma/llm-monitor",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-LLM-Monitor-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/llm-monitor/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-LLM-Monitor-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-LLM-Monitor-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/llm-monitor/releases\n" +
         "Expand-Archive Maprisma-LLM-Monitor-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaLlmMonitor\"\n" +
@@ -86,6 +126,11 @@
       releases: "https://github.com/maprisma/bluetooth-monitor/releases",
       github: "https://github.com/maprisma/bluetooth-monitor",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-Bluetooth-Monitor-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/bluetooth-monitor/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-Bluetooth-Monitor-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-Bluetooth-Monitor-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/bluetooth-monitor/releases\n" +
         "Expand-Archive Maprisma-Bluetooth-Monitor-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaBluetoothMonitor\"\n" +
@@ -95,6 +140,11 @@
       releases: "https://github.com/maprisma/wlan-monitor/releases",
       github: "https://github.com/maprisma/wlan-monitor",
       installCmd:
+        "# Download & run the Windows installer (Maprisma-WLAN-Monitor-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/wlan-monitor/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-WLAN-Monitor-Setup-Windows-x64.exe",
+      zipCmd:
         "# Download Maprisma-WLAN-Monitor-Windows-x64.zip from GitHub Releases:\n" +
         "# https://github.com/maprisma/wlan-monitor/releases\n" +
         "Expand-Archive Maprisma-WLAN-Monitor-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaWlanMonitor\"\n" +
@@ -260,7 +310,12 @@
     if (!assets.length) return null;
     const usable = assets.filter((a) => a && a.name && a.url && !/\.(sha256|sig|asc|zsync)$/i.test(a.name));
     if (platform === "windows") {
-      return usable.find((a) => /win/i.test(a.name) && /\.(zip|exe|msi)$/i.test(a.name)) || null;
+      return (
+        usable.find((a) => /setup-windows-x64\.exe$/i.test(a.name)) ||
+        usable.find((a) => /win/i.test(a.name) && /\.(exe|msi)$/i.test(a.name)) ||
+        usable.find((a) => /win/i.test(a.name) && /\.zip$/i.test(a.name)) ||
+        null
+      );
     }
     const linuxAssets = usable.filter((a) => !/win|macos|darwin/i.test(a.name));
     if (app.id === "maprisma") {
@@ -858,9 +913,12 @@
     const ver = getEffectiveVersion(app);
     const relUrl = getEffectiveReleasesUrl(app) || (useWindows ? win.releases : null);
     const githubUrl = useWindows ? win.github : app.github;
-    const installCmd = useWindows ? win.installCmd : app.installCmd;
-    const platformSuffix = useWindows ? " · Windows" : "";
     const directAsset = pickBestAsset(app, activePlatform);
+    let installCmd = useWindows ? win.installCmd : app.installCmd;
+    if (useWindows && directAsset && /\.zip$/i.test(directAsset.name) && win.zipCmd) {
+      installCmd = win.zipCmd;
+    }
+    const platformSuffix = useWindows ? " · Windows" : "";
 
     imTitle.textContent = `${t("modalInstallPrefix")} ${app.name}${platformSuffix} ${ver ? `(${ver})` : ""}`.trim();
     imDesc.textContent = appText(app, "tagline");
