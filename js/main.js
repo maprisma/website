@@ -55,6 +55,15 @@
         "Expand-Archive Maprisma-Chords-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaChords\"\n" +
         "& \"$env:LOCALAPPDATA\\MaprismaChords\\maprisma_chords.exe\""
     },
+    "hue-lights": {
+      releases: "https://github.com/maprisma/hue-lights/releases",
+      github: "https://github.com/maprisma/hue-lights",
+      installCmd:
+        "# Download Maprisma-Lights-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/hue-lights/releases\n" +
+        "Expand-Archive Maprisma-Lights-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaLights\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaLights\\Maprisma-Lights.exe\""
+    },
     "llm-monitor": {
       releases: "https://github.com/maprisma/llm-monitor/releases",
       github: "https://github.com/maprisma/llm-monitor",

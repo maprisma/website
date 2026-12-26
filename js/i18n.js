@@ -67,7 +67,7 @@ window.MAPRISMA_I18N = {
 
     installHeading: "Download & Install from GitHub",
     installSubheading:
-      'Every Maprisma app lives in the <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a> organization. On Linux, download AppImages or archives, manage everything via <strong>Maprisma Settings</strong>, or run local installers — and on <strong>Windows (x64)</strong>, grab portable <code>.zip</code> releases for Maprisma, AI Journal, Mail, Chords, Radio, LLM Monitor, Bluetooth Monitor, and WLAN Monitor.',
+      'Every Maprisma app lives in the <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a> organization. On Linux, download AppImages or archives, manage everything via <strong>Maprisma Settings</strong>, or run local installers — and on <strong>Windows (x64)</strong>, grab portable <code>.zip</code> releases for Maprisma, AI Journal, Mail, Chords, Radio, LLM Monitor, Lights, Bluetooth Monitor, and WLAN Monitor.',
     step1Title: "AppImage or Release Archive",
     step1Desc:
       "Maprisma, Maprisma Settings, Theme, Launcher and Playground have a portable <code>x86_64</code> AppImage and a release archive on each app's GitHub Releases page. Check the SHA-256 checksum, make the AppImage executable and start it. For Maprisma the archive is recommended (background local LLM service). Panel applets, tray icons and the shell are installed from source (step 3).",
@@ -79,7 +79,7 @@ window.MAPRISMA_I18N = {
       "Every Rust panel applet and Flutter app includes an idempotent installer (<code>./install.sh</code> or <code>./tools/install-local</code>) that installs cleanly into <code>~/.local</code> without touching system files.",
     step4Title: "Windows (x64) Apps",
     step4Desc:
-      "Portable <code>x64</code> Windows 10/11 releases are available for <strong>Maprisma</strong>, <strong>AI Journal</strong>, <strong>Mail</strong>, <strong>Chords</strong>, <strong>Radio</strong>, <strong>LLM Monitor</strong>, <strong>Bluetooth Monitor</strong>, and <strong>WLAN Monitor</strong>. Download the <code>.zip</code> archive from the app's GitHub Releases page, extract it with PowerShell or File Explorer, and launch the <code>.exe</code> directly — no installer or admin rights required.",
+      "Portable <code>x64</code> Windows 10/11 releases are available for <strong>Maprisma</strong>, <strong>AI Journal</strong>, <strong>Mail</strong>, <strong>Chords</strong>, <strong>Radio</strong>, <strong>LLM Monitor</strong>, <strong>Lights</strong>, <strong>Bluetooth Monitor</strong>, and <strong>WLAN Monitor</strong>. Download the <code>.zip</code> archive from the app's GitHub Releases page, extract it with PowerShell or File Explorer, and launch the <code>.exe</code> directly — no installer or admin rights required.",
 
     copyBtn: "Copy",
     copiedBtn: "Copied ✓",
@@ -162,7 +162,7 @@ window.MAPRISMA_I18N = {
 
     installHeading: "Download & Installation von GitHub",
     installSubheading:
-      'Alle Maprisma-Apps sind unter <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a> verfügbar. Unter Linux gibt es AppImages, Archive, <strong>Maprisma Settings</strong> und lokale Skripte — und für <strong>Windows (x64)</strong> portable <code>.zip</code>-Releases für Maprisma, AI Journal, Mail, Chords, Radio, LLM Monitor, Bluetooth Monitor und WLAN Monitor.',
+      'Alle Maprisma-Apps sind unter <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a> verfügbar. Unter Linux gibt es AppImages, Archive, <strong>Maprisma Settings</strong> und lokale Skripte — und für <strong>Windows (x64)</strong> portable <code>.zip</code>-Releases für Maprisma, AI Journal, Mail, Chords, Radio, LLM Monitor, Lights, Bluetooth Monitor und WLAN Monitor.',
     step1Title: "AppImage oder Release-Archiv",
     step1Desc:
       "Maprisma, Maprisma Settings, Theme, Launcher und Playground gibt es als portables <code>x86_64</code>-AppImage und als Release-Archiv auf der GitHub-Releases-Seite der jeweiligen App. Prüfe die SHA-256-Prüfsumme, mach das AppImage ausführbar und starte es. Für Maprisma wird das Archiv empfohlen (lokaler LLM-Hintergrunddienst). Panel-Applets, Tray-Icons und die Shell werden aus dem Quellcode installiert (Schritt 3).",
@@ -174,7 +174,7 @@ window.MAPRISMA_I18N = {
       "Jedes Rust-Panel-Applet und jede Flutter-App bringt ein sauberes Installationsskript (<code>./install.sh</code> bzw. <code>./tools/install-local</code>) für <code>~/.local</code> mit — ohne Systemdateien zu verändern.",
     step4Title: "Windows-Apps (x64)",
     step4Desc:
-      "Portable <code>x64</code>-Releases für Windows 10/11 gibt es für <strong>Maprisma</strong>, <strong>AI Journal</strong>, <strong>Mail</strong>, <strong>Chords</strong>, <strong>Radio</strong>, <strong>LLM Monitor</strong>, <strong>Bluetooth Monitor</strong> und <strong>WLAN Monitor</strong>. Lade das <code>.zip</code>-Archiv von der GitHub-Releases-Seite der jeweiligen App, entpacke es mit PowerShell oder dem Explorer und starte die <code>.exe</code> direkt — ohne Installer oder Admin-Rechte.",
+      "Portable <code>x64</code>-Releases für Windows 10/11 gibt es für <strong>Maprisma</strong>, <strong>AI Journal</strong>, <strong>Mail</strong>, <strong>Chords</strong>, <strong>Radio</strong>, <strong>LLM Monitor</strong>, <strong>Lights</strong>, <strong>Bluetooth Monitor</strong> und <strong>WLAN Monitor</strong>. Lade das <code>.zip</code>-Archiv von der GitHub-Releases-Seite der jeweiligen App, entpacke es mit PowerShell oder dem Explorer und starte die <code>.exe</code> direkt — ohne Installer oder Admin-Rechte.",
 
     copyBtn: "Kopieren",
     copiedBtn: "Kopiert ✓",

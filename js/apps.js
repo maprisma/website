@@ -425,37 +425,38 @@ window.MAPRISMA_APPS = [
   },
   {
     "id": "hue-lights",
-    "name": "Maprisma Hue Lights",
-    "version": "v0.2.0",
+    "name": "Maprisma Lights",
+    "version": "v0.6.0",
     "repoSlug": "maprisma/hue-lights",
     "tagline": "Dim Philips Hue lights and switch scenes by room or zone on your local network.",
     "tagline_de": "Dimme Philips-Hue-Lampen und wechsle Szenen pro Raum oder Zone im lokalen Netz.",
-    "description": "Control Philips Hue rooms, zones, individual bulbs, and scenes straight from your Linux panel applet or tray. Communicates strictly over local HTTPS with pinned bridge certificates — zero cloud account required, translated into 8 languages.",
-    "description_de": "Steuere Philips-Hue-Räume, Zonen, einzelne Lampen und Szenen direkt über dein Linux-Panel oder Tray. Kommuniziert ausschließlich lokal per HTTPS mit deiner Hue Bridge — komplett ohne Cloud-Konto und in 8 Sprachen übersetzt.",
+    "description": "Control Philips Hue rooms, zones, individual bulbs, scenes, light maps, and adaptive lighting straight from COSMIC, KDE, Hyprland, GNOME, or the native Windows x64 tray app. Communicates strictly over local HTTPS with pinned bridge certificates — zero cloud account required, translated into 8 languages.",
+    "description_de": "Steuere Philips-Hue-Räume, Zonen, einzelne Lampen, Szenen, Lichtkarten und adaptives Licht direkt unter COSMIC, KDE, Hyprland, GNOME oder mit der nativen Windows-x64-Tray-App. Kommuniziert ausschließlich lokal per HTTPS mit angepinnten Bridge-Zertifikaten — komplett ohne Cloud-Konto und in 8 Sprachen übersetzt.",
     "category": "home",
     "categoryLabel": "Home & Network",
     "categoryLabel_de": "Home & Netzwerk",
     "featured": false,
-    "tech": "Rust (libcosmic) · Python",
+    "tech": "Rust (libcosmic / egui) · Python",
     "desktops": [
       "COSMIC",
       "KDE Plasma",
       "Hyprland",
+      "Windows",
       "GNOME"
     ],
     "icon": "assets/icons/hue.svg",
     "github": "https://github.com/maprisma/hue-lights",
-    "releases": null,
+    "releases": "https://github.com/maprisma/hue-lights/releases",
     "installCmd": "git clone https://github.com/maprisma/hue-lights.git maprisma-hue-lights\ncd maprisma-hue-lights\n./install.sh",
     "highlights": [
       "Room & zone cards glowing in their live light color",
-      "100% local HTTPS to bridge · 8 UI languages",
-      "Available for COSMIC, KDE Plasma & Hyprland panels"
+      "100% local HTTPS to bridge · 8 UI languages · MCP server",
+      "Available for COSMIC, KDE Plasma, Hyprland, GNOME & Windows x64"
     ],
     "highlights_de": [
       "Raum- & Zonenkarten leuchten in ihrer aktuellen Lichtfarbe",
-      "100 % lokal über deine Bridge · 8 Oberflächensprachen",
-      "Für COSMIC, KDE Plasma & Hyprland Panels"
+      "100 % lokal über deine Bridge · 8 Sprachen · MCP-Server",
+      "Für COSMIC, KDE Plasma, Hyprland, GNOME & Windows x64"
     ],
     "screenshots": [
       {
@@ -467,6 +468,23 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/hue-scenes-v3.webp",
         "caption": "Expanded room card with individual light sliders and one-click scenes",
         "caption_de": "Aufgeklappter Raum mit Einzellampen und Szenenauswahl"
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/hue-lights-win-lights.webp",
+        "caption": "Native Windows x64 egui app — room & zone cards with live color bars, per-bulb dimming sliders, scenes, and permanent system tray icon",
+        "caption_de": "Native Windows-x64-egui-App — Raum- & Zonenkarten mit Live-Farbleisten, Einzellampen-Reglern, Szenen und dauerhaftem Tray-Icon"
+      },
+      {
+        "src": "assets/screenshots/hue-lights-win-map.webp",
+        "caption": "Interactive 2D floorplan & room map canvas synced with live lamp states, favorites, and quick room dimming",
+        "caption_de": "Interaktive 2D-Grundriss- & Raumkarte synchronisiert mit Live-Lampenstatus, Favoriten und Schnelldimmung"
+      },
+      {
+        "src": "assets/screenshots/hue-lights-win-synth.webp",
+        "caption": "Synth & Effects tab — gradient animation presets, speed/brightness controls, and native Windows ambient effect loops",
+        "caption_de": "Synth- & Effekte-Tab — Farbverlauf-Vorgaben, Tempo-/Helligkeitsregler und native Effekt-Schleifen unter Windows"
       }
     ]
   },
