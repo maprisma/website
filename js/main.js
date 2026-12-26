@@ -36,6 +36,15 @@
         "Expand-Archive Maprisma-Mail-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaMail\"\n" +
         "& \"$env:LOCALAPPDATA\\MaprismaMail\\maprisma_mail.exe\""
     },
+    settings: {
+      releases: "https://github.com/maprisma/settings/releases",
+      github: "https://github.com/maprisma/settings",
+      installCmd:
+        "# Download Maprisma-Settings-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/settings/releases\n" +
+        "Expand-Archive Maprisma-Settings-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaSettings\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaSettings\\maprisma_settings.exe\""
+    },
     radio: {
       releases: "https://github.com/maprisma/radio/releases",
       github: "https://github.com/maprisma/radio",

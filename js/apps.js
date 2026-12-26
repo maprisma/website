@@ -426,12 +426,12 @@ window.MAPRISMA_APPS = [
   {
     "id": "hue-lights",
     "name": "Maprisma Lights",
-    "version": "v0.6.0",
+    "version": "v0.6.1",
     "repoSlug": "maprisma/hue-lights",
-    "tagline": "Dim Philips Hue lights and switch scenes by room or zone on your local network.",
-    "tagline_de": "Dimme Philips-Hue-Lampen und wechsle Szenen pro Raum oder Zone im lokalen Netz.",
-    "description": "Control Philips Hue rooms, zones, individual bulbs, scenes, light maps, and adaptive lighting straight from COSMIC, KDE, Hyprland, GNOME, or the native Windows x64 tray app. Communicates strictly over local HTTPS with pinned bridge certificates — zero cloud account required, translated into 8 languages.",
-    "description_de": "Steuere Philips-Hue-Räume, Zonen, einzelne Lampen, Szenen, Lichtkarten und adaptives Licht direkt unter COSMIC, KDE, Hyprland, GNOME oder mit der nativen Windows-x64-Tray-App. Kommuniziert ausschließlich lokal per HTTPS mit angepinnten Bridge-Zertifikaten — komplett ohne Cloud-Konto und in 8 Sprachen übersetzt.",
+    "tagline": "Local-only multi-brand lighting, Floorplan Studio & Audio Synth for Linux and Windows.",
+    "tagline_de": "Lokale Multi-Brand-Lichtsteuerung, Grundriss-Studio & Audio-Synth für Linux und Windows.",
+    "description": "Control Philips Hue bridges plus 8 local lighting integrations (Home Assistant, WLED, WiZ, LIFX, Govee, Nanoleaf, Shelly, IKEA DIRIGERA) straight from your Linux panel or native Windows x64 desktop & tray app in 8 UI languages. Features Floorplan Studio v2 with multi-floor rooms & furniture stamps, Bridge & Local schedules, linked automation rules, WASAPI/PipeWire Audio Synth, offline Ask AI, MCP stdio server, and zero cloud lock-in.",
+    "description_de": "Steuere Philips Hue Bridges sowie 8 lokale Lichtsysteme (Home Assistant, WLED, WiZ, LIFX, Govee, Nanoleaf, Shelly, IKEA DIRIGERA) direkt über dein Linux-Panel oder die native Windows-x64-Desktop- & Tray-App mit 8 Oberflächensprachen. Mit Grundriss-Studio v2, Bridge- & PC-Zeitplänen, verknüpften Regeln, WASAPI-/PipeWire-Audio-Synth, lokalem Ask AI und MCP-Server — komplett ohne Cloud-Konto.",
     "category": "home",
     "categoryLabel": "Home & Network",
     "categoryLabel_de": "Home & Netzwerk",
@@ -449,14 +449,16 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/hue-lights/releases",
     "installCmd": "git clone https://github.com/maprisma/hue-lights.git maprisma-hue-lights\ncd maprisma-hue-lights\n./install.sh",
     "highlights": [
-      "Room & zone cards glowing in their live light color",
-      "100% local HTTPS to bridge · 8 UI languages · MCP server",
-      "Available for COSMIC, KDE Plasma, Hyprland, GNOME & Windows x64"
+      "Philips Hue Bridge (local HTTPS) + 8 local multi-brand providers, MCP & Ask AI",
+      "Interactive 2D Floorplan Studio v2 with multi-floor rooms, lamp icons & furniture stamps",
+      "Native Windows x64 egui shell with WASAPI Audio Synth & permanent tray autostart",
+      "Available for COSMIC, KDE Plasma, Hyprland, GNOME & Windows (8 languages)"
     ],
     "highlights_de": [
-      "Raum- & Zonenkarten leuchten in ihrer aktuellen Lichtfarbe",
-      "100 % lokal über deine Bridge · 8 Sprachen · MCP-Server",
-      "Für COSMIC, KDE Plasma, Hyprland, GNOME & Windows x64"
+      "Philips Hue Bridge (lokales HTTPS) + 8 lokale Lichtanbieter, MCP & Ask AI",
+      "Interaktives 2D-Grundriss-Studio v2 mit Etagen, Lampen-Icons & Möbel-Elementen",
+      "Native Windows-x64-egui-App mit WASAPI-Audio-Synth & dauerhaftem Tray-Autostart",
+      "Für COSMIC, KDE Plasma, Hyprland, GNOME & Windows (8 Sprachen)"
     ],
     "screenshots": [
       {
@@ -473,18 +475,18 @@ window.MAPRISMA_APPS = [
     "windowsScreenshots": [
       {
         "src": "assets/screenshots/hue-lights-win-lights.webp",
-        "caption": "Native Windows x64 egui app — room & zone cards with live color bars, per-bulb dimming sliders, scenes, and permanent system tray icon",
-        "caption_de": "Native Windows-x64-egui-App — Raum- & Zonenkarten mit Live-Farbleisten, Einzellampen-Reglern, Szenen und dauerhaftem Tray-Icon"
+        "caption": "Native Windows x64 egui app — room & zone cards with live status counts, brightness sliders & one-click scenes",
+        "caption_de": "Native Windows-x64-egui-App — Raum- & Zonenkarten mit Live-Status, Helligkeitsreglern & Szenen-Kacheln"
       },
       {
         "src": "assets/screenshots/hue-lights-win-map.webp",
-        "caption": "Interactive 2D floorplan & room map canvas synced with live lamp states, favorites, and quick room dimming",
-        "caption_de": "Interaktive 2D-Grundriss- & Raumkarte synchronisiert mit Live-Lampenstatus, Favoriten und Schnelldimmung"
+        "caption": "Floorplan Studio v2 on Windows — interactive 2D home map with multi-floor rooms, furniture stamps & live light glows",
+        "caption_de": "Grundriss-Studio v2 unter Windows — interaktive 2D-Wohnungskarte mit Etagen, Möbeln & Live-Leuchteffekten"
       },
       {
         "src": "assets/screenshots/hue-lights-win-synth.webp",
-        "caption": "Synth & Effects tab — gradient animation presets, speed/brightness controls, and native Windows ambient effect loops",
-        "caption_de": "Synth- & Effekte-Tab — Farbverlauf-Vorgaben, Tempo-/Helligkeitsregler und native Effekt-Schleifen unter Windows"
+        "caption": "Audio-Reactive Light Synthesizer on Windows — real-time WASAPI loopback Bass/Mids/Treble beat analyzer",
+        "caption_de": "Audioreaktiver Licht-Synthesizer unter Windows — Echtzeit-WASAPI-Loopback für Bass/Mitten/Höhen & Beat"
       }
     ]
   },
@@ -886,12 +888,12 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.19.0",
+    "version": "v0.23.1",
     "repoSlug": "maprisma/settings",
-    "tagline": "Manage apps, arrange displays and set keyboard shortcuts from one Linux control panel.",
-    "tagline_de": "Verwalte Apps, ordne Bildschirme an und lege Tastenkürzel für deinen Linux-Desktop fest.",
-    "description": "The central control hub for the Maprisma family and your Linux desktop on COSMIC, KDE Plasma, and Hyprland. Install, update, and cleanly remove any Maprisma app, manage system packages, place panel and tray icons, and check desktop compatibility automatically after OS upgrades. Includes an interactive Display arrangement canvas (Hyprland), a Storage & System Overview page (hardware, memory, mounts, and disk usage), a customizable sidebar with hide/pin/Everyday-or-Power-User presets and header legend, global/per-app App Skins, and a unified Shortcuts page for every desktop keybinding. Shared Ask AI rules, Appearance, Voice, Notifications, Presets, and Optimize live here too.",
-    "description_de": "Die zentrale Steuerung für alle Maprisma-Apps und deinen Linux-Desktop unter COSMIC, KDE Plasma und Hyprland. Installiere, aktualisiere und entferne Maprisma-Apps per Klick, verwalte Systempakete, platziere Leisten- und Tray-Symbole und prüfe die Desktop-Kompatibilität automatisch nach OS-Upgrades. Mit interaktiver Display-Anordnung (Hyprland), Speicher- & Systemübersicht (Hardware, Arbeitsspeicher, Einhängepunkte und Laufwerke), anpassbarer Seitenleiste mit Ausblenden/Anheften/Alltags- oder Power-User-Presets samt Header-Legende, App-Skins sowie einer gemeinsamen Tastenkürzel-Seite. Ask-AI-Regeln, Darstellung, Spracheingabe, Benachrichtigungen, Presets und Optimieren sind ebenfalls integriert.",
+    "tagline": "Manage Maprisma apps, tray icons, hotkeys and system settings across Linux and Windows (x64).",
+    "tagline_de": "Verwalte Maprisma-Apps, Tray-Icons, Hotkeys und Systemeinstellungen unter Linux und Windows (x64).",
+    "description": "The central control hub for the Maprisma family across Linux (COSMIC, KDE Plasma, Hyprland, GNOME) and native Windows (x64). On Windows, inspect PC RAM, CPUs, drive space, and master audio volume on the Overview dashboard; install, batch-update (with automatic updates and backups), remove, and launch portable Maprisma Windows apps; manage Start menu and Desktop shortcuts, global launch hotkeys, and independent per-app Windows tray icons with sign-in autostart; tune per-device audio output/microphone levels, display & input settings, and Windows power plans with direct links to Windows Settings. On Linux, also includes an interactive Display arrangement canvas (Hyprland), Storage & System Overview, customizable sidebar presets, App Skins, and unified desktop Shortcuts.",
+    "description_de": "Die zentrale Steuerung für alle Maprisma-Apps unter Linux (COSMIC, KDE Plasma, Hyprland, GNOME) und nativem Windows (x64). Unter Windows zeigt die App in der Übersicht RAM, CPUs, Speicherplatz und Lautstärke; sie installiert, aktualisiert im Stapel (inkl. automatischer Updates und Backups), entfernt und startet portable Maprisma-Windows-Apps, verwaltet Startmenü- und Desktop-Verknüpfungen, globale Start-Hotkeys sowie eigenständige Tray-Icons pro App mit Autostart beim Anmelden und regelt Ausgabe-/Mikrofonpegel pro Gerät, Anzeige-/Eingabe-Optionen sowie Energiepläne samt Direktlinks zu den Windows-Einstellungen. Unter Linux zudem mit interaktiver Display-Anordnung (Hyprland), Speicher- & Systemübersicht, anpassbarer Seitenleiste, App-Skins und gemeinsamen Desktop-Tastenkürzeln.",
     "category": "desktop",
     "categoryLabel": "Desktop & System",
     "categoryLabel_de": "Desktop & System",
@@ -902,6 +904,7 @@ window.MAPRISMA_APPS = [
       "KDE Plasma",
       "Hyprland",
       "Linux",
+      "Windows",
       "GNOME"
     ],
     "icon": "assets/icons/settings.svg",
@@ -909,16 +912,16 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/settings/releases",
     "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/settings/releases):\nsha256sum -c Maprisma-Settings-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Settings-*-x86_64.AppImage\n./Maprisma-Settings-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/settings.git maprisma-settings\ncd maprisma-settings\n./tools/install-local",
     "highlights": [
-      "New in v0.19.0: Interactive Display arrangement canvas (Hyprland), Storage & System Overview page, sidebar hide/pin/presets, and header legend",
-      "Global & per-app App Skin support, Background Desktop Compatibility Monitor, and one-click atomic Maprisma app updates",
-      "Unified Shortcuts page with readable names across Hyprland, KDE Plasma (kglobalaccel), and COSMIC",
-      "Panel & system tray icon placement + shared Appearance, Ask AI safety rules, Voice, Presets, and Optimize"
+      "Native Windows (x64) control hub (v0.23.1): install, batch-update with backups, remove & launch portable Maprisma Windows apps",
+      "Independent Windows system tray icons with themed menus, sign-in autostart, global launch hotkeys & Start menu/Desktop shortcuts",
+      "Windows Overview dashboard, per-device audio & microphone sliders, display/input tuning, power plans & Windows Settings quick links",
+      "Linux desktop hub (COSMIC, KDE Plasma, Hyprland, GNOME): Display arrangement canvas, Storage Overview, unified Shortcuts, App Skins & bar icons"
     ],
     "highlights_de": [
-      "Neu in v0.19.0: Interaktive Display-Anordnung (Hyprland), Speicher- & Systemübersicht, anpassbare Seitenleiste mit Presets und Header-Legende",
-      "Globale & App-spezifische App-Skins, automatische Kompatibilitätsprüfung nach Desktop-Upgrades und atomare 1-Klick-Updates",
-      "Einheitliche Tastenkürzel-Seite mit lesbaren Namen unter Hyprland, KDE Plasma (kglobalaccel) und COSMIC",
-      "Leisten- und System-Tray-Icons + gemeinsame Darstellungs-, Ask-AI-, Spracheingabe-, Preset- und Optimieren-Einstellungen"
+      "Native Windows-x64-Steuerzentrale (v0.23.1): portable Maprisma-Windows-Apps installieren, im Stapel samt Backups aktualisieren, entfernen & starten",
+      "Eigenständige Windows-Tray-Icons mit passenden Menüs, Autostart beim Anmelden, globalen Start-Hotkeys sowie Startmenü-/Desktop-Verknüpfungen",
+      "Windows-Übersicht, Audio-/Mikrofonregler pro Gerät, Anzeige-/Eingabe-Optionen, Energiepläne & Direktlinks zu Windows-Einstellungen",
+      "Linux-Desktop-Zentrale (COSMIC, KDE Plasma, Hyprland, GNOME): Display-Anordnung, Speicherübersicht, Tastenkürzel, App-Skins & Leisten-Icons"
     ],
     "screenshots": [
       {
@@ -935,6 +938,28 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/settings-shortcuts-v2.webp",
         "caption": "Every keyboard shortcut of the desktop in one place, sorted into categories, with search and filters",
         "caption_de": "Alle Tastenkürzel des Desktops an einem Ort, nach Kategorien sortiert, mit Suche und Filtern"
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/settings-win-overview.webp",
+        "caption": "Windows x64 Overview — PC hardware summary, managed Maprisma app updates, master volume & quick Windows Settings links",
+        "caption_de": "Windows-x64-Übersicht — PC-Hardware-Status, verwaltete Maprisma-App-Updates, Lautstärkeregler & Schnellzugriffe auf Windows-Einstellungen"
+      },
+      {
+        "src": "assets/screenshots/settings-win-apps.webp",
+        "caption": "Windows x64 Maprisma Apps — one-click install, batch updates with backups, independent tray icons & global launch hotkeys",
+        "caption_de": "Windows-x64-Maprisma-Apps — 1-Klick-Installation, Sammel-Updates mit Backups, eigenständige Tray-Icons & globale Start-Hotkeys"
+      },
+      {
+        "src": "assets/screenshots/settings-win-devices.webp",
+        "caption": "Windows x64 Devices — per-device output & microphone level sliders plus display resolution, pointer speed & keyboard repeat tuning",
+        "caption_de": "Windows-x64-Geräte — Pegelregler pro Audio-Ausgabe/Mikrofon sowie Bildschirmauflösung, Zeiger- & Tastatureinstellungen"
+      },
+      {
+        "src": "assets/screenshots/settings-win-system.webp",
+        "caption": "Windows x64 System — live power status, Windows power plan switcher & direct system settings shortcuts",
+        "caption_de": "Windows-x64-System — aktueller Energiestatus, Windows-Energiepläne & direkte System-Verknüpfungen"
       }
     ]
   },
