@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:b60e1012fa0f)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:9cd2a1a1ce5b)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -428,8 +428,8 @@ window.MAPRISMA_APPS = [
     "name": "Maprisma Lights",
     "version": "v0.6.1",
     "repoSlug": "maprisma/hue-lights",
-    "tagline": "Local-only multi-brand lighting, Floorplan Studio & Audio Synth for Linux and Windows.",
-    "tagline_de": "Lokale Multi-Brand-Lichtsteuerung, Grundriss-Studio & Audio-Synth für Linux und Windows.",
+    "tagline": "Local-only multi-brand lighting, Floorplan Studio & Audio Synth for Linux and Windows",
+    "tagline_de": "Lokale Multi-Brand-Lichtsteuerung, Grundriss-Studio & Audio-Synth für Linux und Windows",
     "description": "Control Philips Hue bridges plus 8 local lighting integrations (Home Assistant, WLED, WiZ, LIFX, Govee, Nanoleaf, Shelly, IKEA DIRIGERA) straight from your Linux panel or native Windows x64 desktop & tray app in 8 UI languages. Features Floorplan Studio v2 with multi-floor rooms & furniture stamps, Bridge & Local schedules, linked automation rules, WASAPI/PipeWire Audio Synth, offline Ask AI, MCP stdio server, and zero cloud lock-in.",
     "description_de": "Steuere Philips Hue Bridges sowie 8 lokale Lichtsysteme (Home Assistant, WLED, WiZ, LIFX, Govee, Nanoleaf, Shelly, IKEA DIRIGERA) direkt über dein Linux-Panel oder die native Windows-x64-Desktop- & Tray-App mit 8 Oberflächensprachen. Mit Grundriss-Studio v2, Bridge- & PC-Zeitplänen, verknüpften Regeln, WASAPI-/PipeWire-Audio-Synth, lokalem Ask AI und MCP-Server — komplett ohne Cloud-Konto.",
     "category": "home",
@@ -890,8 +890,8 @@ window.MAPRISMA_APPS = [
     "name": "Maprisma Settings",
     "version": "v0.23.1",
     "repoSlug": "maprisma/settings",
-    "tagline": "Manage Maprisma apps, tray icons, hotkeys and system settings across Linux and Windows (x64).",
-    "tagline_de": "Verwalte Maprisma-Apps, Tray-Icons, Hotkeys und Systemeinstellungen unter Linux und Windows (x64).",
+    "tagline": "The central Linux & Windows (x64) Maprisma control hub — apps, trays, hotkeys, devices & system tools",
+    "tagline_de": "Die zentrale Steuerung für Linux & Windows (x64) — Apps, Tray-Icons, Kürzel, Geräte & System-Tools",
     "description": "The central control hub for the Maprisma family across Linux (COSMIC, KDE Plasma, Hyprland, GNOME) and native Windows (x64). On Windows, inspect PC RAM, CPUs, drive space, and master audio volume on the Overview dashboard; install, batch-update (with automatic updates and backups), remove, and launch portable Maprisma Windows apps; manage Start menu and Desktop shortcuts, global launch hotkeys, and independent per-app Windows tray icons with sign-in autostart; tune per-device audio output/microphone levels, display & input settings, and Windows power plans with direct links to Windows Settings. On Linux, also includes an interactive Display arrangement canvas (Hyprland), Storage & System Overview, customizable sidebar presets, App Skins, and unified desktop Shortcuts.",
     "description_de": "Die zentrale Steuerung für alle Maprisma-Apps unter Linux (COSMIC, KDE Plasma, Hyprland, GNOME) und nativem Windows (x64). Unter Windows zeigt die App in der Übersicht RAM, CPUs, Speicherplatz und Lautstärke; sie installiert, aktualisiert im Stapel (inkl. automatischer Updates und Backups), entfernt und startet portable Maprisma-Windows-Apps, verwaltet Startmenü- und Desktop-Verknüpfungen, globale Start-Hotkeys sowie eigenständige Tray-Icons pro App mit Autostart beim Anmelden und regelt Ausgabe-/Mikrofonpegel pro Gerät, Anzeige-/Eingabe-Optionen sowie Energiepläne samt Direktlinks zu den Windows-Einstellungen. Unter Linux zudem mit interaktiver Display-Anordnung (Hyprland), Speicher- & Systemübersicht, anpassbarer Seitenleiste, App-Skins und gemeinsamen Desktop-Tastenkürzeln.",
     "category": "desktop",
