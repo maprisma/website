@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:3c6cc4cd8729)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:fd4b7889d1d3)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -892,8 +892,8 @@ window.MAPRISMA_APPS = [
     "repoSlug": "maprisma/settings",
     "tagline": "Manage Maprisma apps on Linux and Windows, and bring Omarchy colors and wallpapers to your Windows desktop.",
     "tagline_de": "Verwalte Maprisma-Apps unter Linux und Windows und nutze Omarchy-Farben und -Hintergrundbilder auf deinem Windows-Desktop.",
-    "description": "On Windows, browse Omarchy themes by name, preview their palettes and wallpapers, and download a theme to your library. Choose which parts to apply, including the wallpaper, light or dark mode and window accents. Settings also manages Maprisma app installs and updates with backups, tray icons, launch hotkeys and shortcuts. The Windows overview shows CPU, memory and storage, with controls for audio, displays, input and power plans. On Linux, manage apps and desktop shortcuts across COSMIC, KDE Plasma, Hyprland and GNOME, customize the sidebar and app skins, and arrange displays on Hyprland.",
-    "description_de": "Unter Windows kannst du Omarchy-Themes nach Namen suchen, Farbpaletten und Hintergrundbilder ansehen und Themes in deine Bibliothek laden. Wähle aus, was du anwenden möchtest, etwa Hintergrundbild, Hell- oder Dunkelmodus und Fensterakzente. In Settings verwaltest du außerdem Maprisma-Apps, Updates mit Sicherungskopien, Tray-Icons, Start-Tastenkürzel und Verknüpfungen. Die Windows-Übersicht zeigt CPU, Arbeitsspeicher und Laufwerke. Dazu kommen Einstellungen für Audio, Anzeige, Eingabe und Energiesparpläne. Unter Linux verwaltest du Apps und Desktop-Tastenkürzel für COSMIC, KDE Plasma, Hyprland und GNOME, passt Seitenleiste und App-Skins an und ordnest unter Hyprland Bildschirme an.",
+    "description": "In the Windows preview, create and edit workspace layouts in Settings and apply them to open windows without installing Maprisma Presets. The Apps page lists installed Windows software and lets you manage keyboard shortcuts for apps you can launch. On Windows, browse Omarchy themes by name, preview their palettes and wallpapers, and download a theme to your library. Choose which parts to apply, including the wallpaper, light or dark mode and window accents. Settings also manages Maprisma app installs and updates with backups, tray icons, launch hotkeys and shortcuts. The Windows overview shows CPU, memory and storage, with controls for audio, displays, input and power plans. On Linux, manage apps and desktop shortcuts across COSMIC, KDE Plasma, Hyprland and GNOME, customize the sidebar and app skins, and arrange displays on Hyprland.",
+    "description_de": "In der Windows-Vorschau lassen sich Fensterlayouts direkt in Settings erstellen, bearbeiten und auf offene Fenster anwenden. Eine separate Installation von Maprisma Presets ist dafür nicht erforderlich. Unter Apps findest du installierte Windows-Programme und kannst Tastenkombinationen für startbare Apps verwalten. Unter Windows kannst du Omarchy-Themes nach Namen suchen, Farbpaletten und Hintergrundbilder ansehen und Themes in deine Bibliothek laden. Wähle aus, was du anwenden möchtest, etwa Hintergrundbild, Hell- oder Dunkelmodus und Fensterakzente. In Settings verwaltest du außerdem Maprisma-Apps, Updates mit Sicherungskopien, Tray-Icons, Start-Tastenkürzel und Verknüpfungen. Die Windows-Übersicht zeigt CPU, Arbeitsspeicher und Laufwerke. Dazu kommen Einstellungen für Audio, Anzeige, Eingabe und Energiesparpläne. Unter Linux verwaltest du Apps und Desktop-Tastenkürzel für COSMIC, KDE Plasma, Hyprland und GNOME, passt Seitenleiste und App-Skins an und ordnest unter Hyprland Bildschirme an.",
     "category": "desktop",
     "categoryLabel": "Desktop & System",
     "categoryLabel_de": "Desktop & System",
@@ -943,6 +943,16 @@ window.MAPRISMA_APPS = [
       }
     ],
     "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/settings-win-preset-editor.webp",
+        "caption": "Windows preview: name a layout and choose how many windows to arrange, directly in Settings.",
+        "caption_de": "Windows-Vorschau: Ein Layout direkt in Settings benennen und die Anzahl der Fenster festlegen."
+      },
+      {
+        "src": "assets/screenshots/settings-win-app-shortcuts.webp",
+        "caption": "Windows preview: filter installed apps and open the keyboard shortcuts menu for an app.",
+        "caption_de": "Windows-Vorschau: Installierte Apps filtern und die Tastenkombinationen einer App aufrufen."
+      },
       {
         "src": "assets/screenshots/settings-win-theme-library.webp",
         "caption": "Windows preview · Browse built-in skins and downloaded themes. In this upcoming update, Set to Windows default keeps your theme library.",
