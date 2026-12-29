@@ -26,9 +26,9 @@ const KEEP_DAYS        = 400;
 const MAX_UNIQUE_PER_DAY = 20000;
 const APP_IDS = [
     'ai-monitor', 'maprisma', 'playground', 'llm-monitor', 'dictation', 'addons', 'hue-lights',
-    'wlan-monitor', 'bluetooth-monitor', 'chords', 'radio', 'mail', 'settings', 'theme',
-    'launcher', 'screenshot', 'notifier', 'shell', 'icons', 'video-translator', 'narrator',
-    'control', 'home', 'tiling', 'price-watch',
+    'wlan-monitor', 'bluetooth-monitor', 'chords', 'radio', 'mail', 'settings', 'presets',
+    'theme', 'launcher', 'screenshot', 'notifier', 'shell', 'icons', 'video-translator',
+    'narrator', 'control', 'home', 'tiling', 'price-watch',
 ];
 
 function done(int $code): void

@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:9cd2a1a1ce5b)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:fd4b7889d1d3)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -428,8 +428,8 @@ window.MAPRISMA_APPS = [
     "name": "Maprisma Lights",
     "version": "v0.6.1",
     "repoSlug": "maprisma/hue-lights",
-    "tagline": "Local-only multi-brand lighting, Floorplan Studio & Audio Synth for Linux and Windows",
-    "tagline_de": "Lokale Multi-Brand-Lichtsteuerung, Grundriss-Studio & Audio-Synth für Linux und Windows",
+    "tagline": "Local-only multi-brand lighting, Floorplan Studio & Audio Synth for Linux and Windows.",
+    "tagline_de": "Lokale Multi-Brand-Lichtsteuerung, Grundriss-Studio & Audio-Synth für Linux und Windows.",
     "description": "Control Philips Hue bridges plus 8 local lighting integrations (Home Assistant, WLED, WiZ, LIFX, Govee, Nanoleaf, Shelly, IKEA DIRIGERA) straight from your Linux panel or native Windows x64 desktop & tray app in 8 UI languages. Features Floorplan Studio v2 with multi-floor rooms & furniture stamps, Bridge & Local schedules, linked automation rules, WASAPI/PipeWire Audio Synth, offline Ask AI, MCP stdio server, and zero cloud lock-in.",
     "description_de": "Steuere Philips Hue Bridges sowie 8 lokale Lichtsysteme (Home Assistant, WLED, WiZ, LIFX, Govee, Nanoleaf, Shelly, IKEA DIRIGERA) direkt über dein Linux-Panel oder die native Windows-x64-Desktop- & Tray-App mit 8 Oberflächensprachen. Mit Grundriss-Studio v2, Bridge- & PC-Zeitplänen, verknüpften Regeln, WASAPI-/PipeWire-Audio-Synth, lokalem Ask AI und MCP-Server — komplett ohne Cloud-Konto.",
     "category": "home",
@@ -888,12 +888,12 @@ window.MAPRISMA_APPS = [
   {
     "id": "settings",
     "name": "Maprisma Settings",
-    "version": "v0.23.1",
+    "version": "v0.24.2",
     "repoSlug": "maprisma/settings",
-    "tagline": "The central Linux & Windows (x64) Maprisma control hub — apps, trays, hotkeys, devices & system tools",
-    "tagline_de": "Die zentrale Steuerung für Linux & Windows (x64) — Apps, Tray-Icons, Kürzel, Geräte & System-Tools",
-    "description": "The central control hub for the Maprisma family across Linux (COSMIC, KDE Plasma, Hyprland, GNOME) and native Windows (x64). On Windows, inspect PC RAM, CPUs, drive space, and master audio volume on the Overview dashboard; install, batch-update (with automatic updates and backups), remove, and launch portable Maprisma Windows apps; manage Start menu and Desktop shortcuts, global launch hotkeys, and independent per-app Windows tray icons with sign-in autostart; tune per-device audio output/microphone levels, display & input settings, and Windows power plans with direct links to Windows Settings. On Linux, also includes an interactive Display arrangement canvas (Hyprland), Storage & System Overview, customizable sidebar presets, App Skins, and unified desktop Shortcuts.",
-    "description_de": "Die zentrale Steuerung für alle Maprisma-Apps unter Linux (COSMIC, KDE Plasma, Hyprland, GNOME) und nativem Windows (x64). Unter Windows zeigt die App in der Übersicht RAM, CPUs, Speicherplatz und Lautstärke; sie installiert, aktualisiert im Stapel (inkl. automatischer Updates und Backups), entfernt und startet portable Maprisma-Windows-Apps, verwaltet Startmenü- und Desktop-Verknüpfungen, globale Start-Hotkeys sowie eigenständige Tray-Icons pro App mit Autostart beim Anmelden und regelt Ausgabe-/Mikrofonpegel pro Gerät, Anzeige-/Eingabe-Optionen sowie Energiepläne samt Direktlinks zu den Windows-Einstellungen. Unter Linux zudem mit interaktiver Display-Anordnung (Hyprland), Speicher- & Systemübersicht, anpassbarer Seitenleiste, App-Skins und gemeinsamen Desktop-Tastenkürzeln.",
+    "tagline": "Manage Maprisma apps on Linux and Windows, and bring Omarchy colors and wallpapers to your Windows desktop.",
+    "tagline_de": "Verwalte Maprisma-Apps unter Linux und Windows und nutze Omarchy-Farben und -Hintergrundbilder auf deinem Windows-Desktop.",
+    "description": "In the Windows preview, create and edit workspace layouts in Settings and apply them to open windows without installing Maprisma Presets. The Apps page lists installed Windows software and lets you manage keyboard shortcuts for apps you can launch. On Windows, browse Omarchy themes by name, preview their palettes and wallpapers, and download a theme to your library. Choose which parts to apply, including the wallpaper, light or dark mode and window accents. Settings also manages Maprisma app installs and updates with backups, tray icons, launch hotkeys and shortcuts. The Windows overview shows CPU, memory and storage, with controls for audio, displays, input and power plans. On Linux, manage apps and desktop shortcuts across COSMIC, KDE Plasma, Hyprland and GNOME, customize the sidebar and app skins, and arrange displays on Hyprland.",
+    "description_de": "In der Windows-Vorschau lassen sich Fensterlayouts direkt in Settings erstellen, bearbeiten und auf offene Fenster anwenden. Eine separate Installation von Maprisma Presets ist dafür nicht erforderlich. Unter Apps findest du installierte Windows-Programme und kannst Tastenkombinationen für startbare Apps verwalten. Unter Windows kannst du Omarchy-Themes nach Namen suchen, Farbpaletten und Hintergrundbilder ansehen und Themes in deine Bibliothek laden. Wähle aus, was du anwenden möchtest, etwa Hintergrundbild, Hell- oder Dunkelmodus und Fensterakzente. In Settings verwaltest du außerdem Maprisma-Apps, Updates mit Sicherungskopien, Tray-Icons, Start-Tastenkürzel und Verknüpfungen. Die Windows-Übersicht zeigt CPU, Arbeitsspeicher und Laufwerke. Dazu kommen Einstellungen für Audio, Anzeige, Eingabe und Energiesparpläne. Unter Linux verwaltest du Apps und Desktop-Tastenkürzel für COSMIC, KDE Plasma, Hyprland und GNOME, passt Seitenleiste und App-Skins an und ordnest unter Hyprland Bildschirme an.",
     "category": "desktop",
     "categoryLabel": "Desktop & System",
     "categoryLabel_de": "Desktop & System",
@@ -912,13 +912,15 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/settings/releases",
     "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/settings/releases):\nsha256sum -c Maprisma-Settings-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Settings-*-x86_64.AppImage\n./Maprisma-Settings-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/settings.git maprisma-settings\ncd maprisma-settings\n./tools/install-local",
     "highlights": [
-      "Native Windows (x64) control hub (v0.23.1): install, batch-update with backups, remove & launch portable Maprisma Windows apps",
+      "Browse Omarchy palettes and wallpapers, import a local theme folder and choose which Windows appearance settings to apply",
+      "Native Windows (x64) control hub: install, batch-update with backups, remove & launch portable Maprisma Windows apps",
       "Independent Windows system tray icons with themed menus, sign-in autostart, global launch hotkeys & Start menu/Desktop shortcuts",
       "Windows Overview dashboard, per-device audio & microphone sliders, display/input tuning, power plans & Windows Settings quick links",
       "Linux desktop hub (COSMIC, KDE Plasma, Hyprland, GNOME): Display arrangement canvas, Storage Overview, unified Shortcuts, App Skins & bar icons"
     ],
     "highlights_de": [
-      "Native Windows-x64-Steuerzentrale (v0.23.1): portable Maprisma-Windows-Apps installieren, im Stapel samt Backups aktualisieren, entfernen & starten",
+      "Omarchy-Farbpaletten und Hintergrundbilder durchsuchen, lokale Theme-Ordner importieren und die gewünschten Windows-Designoptionen auswählen",
+      "Native Windows-x64-Steuerzentrale: portable Maprisma-Windows-Apps installieren, im Stapel samt Backups aktualisieren, entfernen & starten",
       "Eigenständige Windows-Tray-Icons mit passenden Menüs, Autostart beim Anmelden, globalen Start-Hotkeys sowie Startmenü-/Desktop-Verknüpfungen",
       "Windows-Übersicht, Audio-/Mikrofonregler pro Gerät, Anzeige-/Eingabe-Optionen, Energiepläne & Direktlinks zu Windows-Einstellungen",
       "Linux-Desktop-Zentrale (COSMIC, KDE Plasma, Hyprland, GNOME): Display-Anordnung, Speicherübersicht, Tastenkürzel, App-Skins & Leisten-Icons"
@@ -942,6 +944,26 @@ window.MAPRISMA_APPS = [
     ],
     "windowsScreenshots": [
       {
+        "src": "assets/screenshots/settings-win-preset-editor.webp",
+        "caption": "Windows preview: name a layout and choose how many windows to arrange, directly in Settings.",
+        "caption_de": "Windows-Vorschau: Ein Layout direkt in Settings benennen und die Anzahl der Fenster festlegen."
+      },
+      {
+        "src": "assets/screenshots/settings-win-app-shortcuts.webp",
+        "caption": "Windows preview: filter installed apps and open the keyboard shortcuts menu for an app.",
+        "caption_de": "Windows-Vorschau: Installierte Apps filtern und die Tastenkombinationen einer App aufrufen."
+      },
+      {
+        "src": "assets/screenshots/settings-win-theme-library.webp",
+        "caption": "Windows preview · Browse built-in skins and downloaded themes. In this upcoming update, Set to Windows default keeps your theme library.",
+        "caption_de": "Windows-Vorschau · Integrierte Skins und heruntergeladene Themes durchsuchen. Im kommenden Update bleibt deine Bibliothek beim Zurücksetzen auf den Windows-Standard erhalten."
+      },
+      {
+        "src": "assets/screenshots/settings-win-omarchy-discovery.webp",
+        "caption": "Omarchy discovery on Windows · Compare palettes, filter light or dark themes, then download a theme or apply it immediately.",
+        "caption_de": "Omarchy-Themes unter Windows · Farbpaletten vergleichen, nach hellen oder dunklen Themes filtern und Themes herunterladen oder sofort anwenden."
+      },
+      {
         "src": "assets/screenshots/settings-win-overview.webp",
         "caption": "Windows x64 Overview — PC hardware summary, managed Maprisma app updates, master volume & quick Windows Settings links",
         "caption_de": "Windows-x64-Übersicht — PC-Hardware-Status, verwaltete Maprisma-App-Updates, Lautstärkeregler & Schnellzugriffe auf Windows-Einstellungen"
@@ -960,6 +982,62 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/settings-win-system.webp",
         "caption": "Windows x64 System — live power status, Windows power plan switcher & direct system settings shortcuts",
         "caption_de": "Windows-x64-System — aktueller Energiestatus, Windows-Energiepläne & direkte System-Verknüpfungen"
+      }
+    ]
+  },
+  {
+    "id": "presets",
+    "name": "Maprisma Presets",
+    "version": "v0.1.0",
+    "repoSlug": "maprisma/presets",
+    "tagline": "Save your Windows workspace and restore it at sign-in.",
+    "tagline_de": "Speichere deine Fensteranordnung und stelle sie bei der Windows-Anmeldung wieder her.",
+    "description": "Arrange windows on the current virtual desktop using one of eight preset cards. Pick a monitor and a layout, or save the positions of specific app windows. For a workspace you use every day, enable login restore and choose which apps Presets may launch.",
+    "description_de": "Ordne die Fenster auf dem aktuellen virtuellen Desktop mit einer von acht Vorlagen an. Wähle einen Monitor und ein Layout oder speichere die Positionen bestimmter App-Fenster. Für deinen täglichen Arbeitsplatz kannst du die Wiederherstellung bei der Anmeldung aktivieren und festlegen, welche Apps Presets starten darf.",
+    "category": "desktop",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
+    "featured": false,
+    "tech": "Rust · egui",
+    "desktops": [
+      "Windows"
+    ],
+    "icon": "assets/icons/presets.png",
+    "github": "https://github.com/maprisma/presets",
+    "releases": "https://github.com/maprisma/presets/releases",
+    "installCmd": ".\\Maprisma-Presets-Setup-Windows-x64.exe",
+    "highlights": [
+      "Side-by-side, stacked and grid layouts",
+      "Saved app windows and per-monitor placement",
+      "Optional sign-in restore and system tray controls"
+    ],
+    "highlights_de": [
+      "Fenster nebeneinander, übereinander oder im Raster",
+      "Gespeicherte App-Fenster und Platzierung pro Monitor",
+      "Optionale Wiederherstellung bei der Anmeldung und Bedienung im Infobereich"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/presets-win-layouts-v1.webp",
+        "caption": "The side-by-side preset divides the primary monitor evenly between two windows.",
+        "caption_de": "Die Vorlage „Nebeneinander“ teilt den Hauptmonitor gleichmäßig zwischen zwei Fenstern auf."
+      },
+      {
+        "src": "assets/screenshots/presets-win-preferences-v1.webp",
+        "caption": "Choose the window gap, tray icon and startup behavior.",
+        "caption_de": "Fensterabstand, Symbol im Infobereich und Start bei der Anmeldung lassen sich einzeln einstellen."
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/presets-win-layouts-v1.webp",
+        "caption": "The side-by-side preset divides the primary monitor evenly between two windows.",
+        "caption_de": "Die Vorlage „Nebeneinander“ teilt den Hauptmonitor gleichmäßig zwischen zwei Fenstern auf."
+      },
+      {
+        "src": "assets/screenshots/presets-win-preferences-v1.webp",
+        "caption": "Choose the window gap, tray icon and startup behavior.",
+        "caption_de": "Fensterabstand, Symbol im Infobereich und Start bei der Anmeldung lassen sich einzeln einstellen."
       }
     ]
   },
