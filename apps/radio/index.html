@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-layout="classic" data-motion="subtle">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maprisma Radio — Explore stations on a globe, listen to podcasts and translate broadcasts live. | Maprisma</title>
+  <meta name="description" content="Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Audio Atlas (formerly Maprisma Radio) combines a GPU-accelerated 3D Eart..." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://maprisma.com/apps/radio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Maprisma" />
+  <meta property="og:url" content="https://maprisma.com/apps/radio/" />
+  <meta property="og:title" content="Maprisma Radio — Explore stations on a globe, listen to podcasts and translate broadcasts live. | Maprisma" />
+  <meta property="og:description" content="Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Audio Atlas (formerly Maprisma Radio) combines a GPU-accelerated 3D Eart..." />
+  <meta property="og:image" content="https://maprisma.com/assets/screenshots/radio-atlas-globe.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maprisma Radio — Explore stations on a globe, listen to podcasts and translate broadcasts live. | Maprisma" />
+  <meta name="twitter:description" content="Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Audio Atlas (formerly Maprisma Radio) combines a GPU-accelerated 3D Eart..." />
+  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/radio-atlas-globe.webp" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://maprisma.com/apps/radio/#app",
+      "name": "Maprisma Radio",
+      "description": "Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Audio Atlas (formerly Maprisma Radio) combines a GPU-accelerated 3D Earth globe and OpenStreetMap continent maps with podcast discovery & RSS subscriptions, Topic Knowledge Pools, optional audio-only YouTube channels, and opt-in Live & Podcast Translation using shared local Whisper models. New in v0.12.0: a compact day-to-day Widget Player with pulsing live beacon, equalizer, inline schedule drawer, per-station schedule badges, Continue listening resume, expandable RSS episodes, local-first search, and full Linux & Windows releases.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, Windows, GNOME)",
+      "softwareVersion": "0.12.0",
+      "url": "https://maprisma.com/apps/radio/",
+      "codeRepository": "https://github.com/maprisma/radio",
+      "downloadUrl": "https://github.com/maprisma/radio/releases",
+      "image": "https://maprisma.com/assets/screenshots/radio-atlas-globe.webp",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://maprisma.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "featureList": [
+        "Compact Widget Player (v0.12.0): single-column day-to-day view (340×420 min on Linux & Windows) with pulsing live beacon, 4-bar equalizer, reduced-motion-safe animations, scroll-wheel volume, drag-safe seek bar, sleep timer chip, and click-to-copy track",
+        "Inline schedule controls & per-station badges: header alarm pill, next-schedule strip with countdown, collapsible drawer (enable switches, Pause all / Resume, Add, Manage), and systemd background wakeups on Linux",
+        "Full podcast & RSS support: directory search, RSS subscriptions, Continue listening resume progress, inline expandable episode drawers with Up Next toggle, and violet podcast studio hubs on the 3D/2D maps",
+        "Interactive 3D Earth globe (GLSL raycast shader + Natural Earth 50m coastlines) and 6 OpenStreetMap continent maps with non-interrupting station preview cards, Day/Night terminator, and 14 genre filters",
+        "Topic Knowledge Pools & timed listening planner (30 / 60 / 90-minute sessions with safe Undo), reorderable Up Next queue, optional YouTube audio (yt-dlp), and opt-in Live & Podcast Translation via local Whisper models",
+        "Local-first Widget search (typing filters locally; online queries only on Enter), hardened StreamRelay (mpv only connects to loopback 127.0.0.1 with OS-user binding on Linux), ffmpeg fallback, and symlink/number-hardened podcast storage",
+        "Native Linux (AppImage, tar.gz) & Windows (x64 zip) releases with DPI scaling, dynamic window resizing, light/dark themes, glassy windows, bar icon/applet, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Maprisma",
+          "item": "https://maprisma.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Maprisma Radio",
+          "item": "https://maprisma.com/apps/radio/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0e17" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/maprisma.svg" />
+  <link rel="stylesheet" href="../../css/styles.css?v=20261225b" />
+  <style>
+    .app-detail-main { padding: 3rem 0 4rem; }
+    .app-detail-header { display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .app-detail-icon { width: 56px; height: 56px; border-radius: 14px; flex: 0 0 auto; }
+    .app-detail-header h1 { margin: 0 0 0.4rem; font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+    .app-detail-tagline { margin: 0 0 0.9rem; color: var(--text-muted, #9fb0c7); font-size: 1.1rem; }
+    .app-detail-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .app-detail-pill { font-size: 0.82rem; padding: 0.25rem 0.65rem; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); }
+    .app-detail-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 2rem; }
+    .app-detail-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.15rem; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid rgba(255,255,255,0.16); color: inherit; background: rgba(255,255,255,0.06); }
+    .app-detail-btn.primary { background: var(--accent-cyan, #38bdf8); color: #071019; border-color: transparent; }
+    .app-detail-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .app-detail-card h2 { margin-top: 0; font-size: 1.2rem; }
+    .app-detail-card ul { padding-left: 1.25rem; line-height: 1.65; }
+    .app-detail-code { display: block; overflow-x: auto; padding: 0.9rem 1rem; border-radius: 10px; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+    .app-detail-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+    .app-detail-shot { margin: 0; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden; }
+    .app-detail-shot img { width: 100%; height: auto; display: block; }
+    .app-detail-shot figcaption { padding: 0.65rem 0.85rem; font-size: 0.85rem; color: var(--text-muted, #9fb0c7); }
+    .app-detail-related { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.92rem; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../../" class="brand">
+        <img src="../../assets/icons/maprisma.svg" alt="Maprisma Logo" />
+        <span>Maprisma</span>
+        <span class="brand-badge">Omarchy-style · CachyOS, Linux &amp; Windows</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../#apps">← All Maprisma Apps</a>
+        <a href="../../#install">Install Guide</a>
+        <a href="https://github.com/maprisma/radio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-detail-main">
+    <div class="container">
+      <div class="app-detail-header">
+        <img class="app-detail-icon" src="../../assets/icons/radio.svg" alt="Maprisma Radio icon" />
+        <div>
+          <h1>Maprisma Radio <span class="app-detail-pill">v0.12.0</span></h1>
+          <p class="app-detail-tagline">Explore stations on a globe, listen to podcasts and translate broadcasts live.</p>
+          <div class="app-detail-pills"><span class="app-detail-pill">COSMIC</span> <span class="app-detail-pill">KDE Plasma</span> <span class="app-detail-pill">Hyprland</span> <span class="app-detail-pill">Linux</span> <span class="app-detail-pill">Windows</span> <span class="app-detail-pill">GNOME</span></div>
+        </div>
+      </div>
+
+      <div class="app-detail-actions">
+        <a class="app-detail-btn primary" href="https://github.com/maprisma/radio/releases" target="_blank" rel="noopener noreferrer">Download Releases ↗</a>
+        <a class="app-detail-btn" href="https://github.com/maprisma/radio" target="_blank" rel="noopener noreferrer">Source Code on GitHub ↗</a>
+        <a class="app-detail-btn" href="../../#apps">Browse All 19 Apps</a>
+      </div>
+
+      <section class="app-detail-card">
+        <h2>Overview</h2>
+        <p>Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Audio Atlas (formerly Maprisma Radio) combines a GPU-accelerated 3D Earth globe and OpenStreetMap continent maps with podcast discovery &amp; RSS subscriptions, Topic Knowledge Pools, optional audio-only YouTube channels, and opt-in Live &amp; Podcast Translation using shared local Whisper models. New in v0.12.0: a compact day-to-day Widget Player with pulsing live beacon, equalizer, inline schedule drawer, per-station schedule badges, Continue listening resume, expandable RSS episodes, local-first search, and full Linux &amp; Windows releases.</p>
+        <ul>
+          <li>Compact Widget Player (v0.12.0): single-column day-to-day view (340×420 min on Linux &amp; Windows) with pulsing live beacon, 4-bar equalizer, reduced-motion-safe animations, scroll-wheel volume, drag-safe seek bar, sleep timer chip, and click-to-copy track</li>
+          <li>Inline schedule controls &amp; per-station badges: header alarm pill, next-schedule strip with countdown, collapsible drawer (enable switches, Pause all / Resume, Add, Manage), and systemd background wakeups on Linux</li>
+          <li>Full podcast &amp; RSS support: directory search, RSS subscriptions, Continue listening resume progress, inline expandable episode drawers with Up Next toggle, and violet podcast studio hubs on the 3D/2D maps</li>
+          <li>Interactive 3D Earth globe (GLSL raycast shader + Natural Earth 50m coastlines) and 6 OpenStreetMap continent maps with non-interrupting station preview cards, Day/Night terminator, and 14 genre filters</li>
+          <li>Topic Knowledge Pools &amp; timed listening planner (30 / 60 / 90-minute sessions with safe Undo), reorderable Up Next queue, optional YouTube audio (yt-dlp), and opt-in Live &amp; Podcast Translation via local Whisper models</li>
+          <li>Local-first Widget search (typing filters locally; online queries only on Enter), hardened StreamRelay (mpv only connects to loopback 127.0.0.1 with OS-user binding on Linux), ffmpeg fallback, and symlink/number-hardened podcast storage</li>
+          <li>Native Linux (AppImage, tar.gz) &amp; Windows (x64 zip) releases with DPI scaling, dynamic window resizing, light/dark themes, glassy windows, bar icon/applet, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)</li>
+        </ul>
+      </section>
+
+      <section class="app-detail-card">
+        <h2>Quick Install</h2>
+        <pre class="app-detail-code"><code># Clone &amp; install locally (builds the Flutter desktop app, GLSL 3D globe, and Rust bar icon; requires mpv):
+git clone https://github.com/maprisma/radio.git maprisma-radio
+cd maprisma-radio
+./tools/install-local</code></pre>
+      </section>
+
+      <section>
+        <h2>Screenshots</h2>
+        <div class="app-detail-gallery">
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/radio-atlas-globe.webp" alt="Explore 3D Earth globe with 5,200+ live radio beacons, violet podcast studio hubs, Navigation Rail, and Up Next queue badge" loading="lazy" />
+          <figcaption>Explore 3D Earth globe with 5,200+ live radio beacons, violet podcast studio hubs, Navigation Rail, and Up Next queue badge</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/radio-atlas-widget.webp" alt="New v0.12.0 compact Widget Player: live radio with inline schedule drawer alongside podcast resume, seek slider, and expandable RSS episodes" loading="lazy" />
+          <figcaption>New v0.12.0 compact Widget Player: live radio with inline schedule drawer alongside podcast resume, seek slider, and expandable RSS episodes</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/radio-atlas-library.webp" alt="Unified Library combining Favorites (groups, drag-to-reorder, 1–9 quick-play), Continue Listening, Recent stations, and Heard Songs" loading="lazy" />
+          <figcaption>Unified Library combining Favorites (groups, drag-to-reorder, 1–9 quick-play), Continue Listening, Recent stations, and Heard Songs</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/radio-atlas-podcasts.webp" alt="Podcast discovery across shows and episodes with free directory search and public HTTPS RSS subscriptions" loading="lazy" />
+          <figcaption>Podcast discovery across shows and episodes with free directory search and public HTTPS RSS subscriptions</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/radio-atlas-pools.webp" alt="Topic Knowledge Pools with length filters and a 30/60/90-minute timed listening session planner" loading="lazy" />
+          <figcaption>Topic Knowledge Pools with length filters and a 30/60/90-minute timed listening session planner</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/radio-win-globe.webp" alt="Windows x64 Explore — interactive 3D Earth globe with 5,200+ live radio beacons, genre chips, and bottom transport bar" loading="lazy" />
+          <figcaption>Windows x64 Explore — interactive 3D Earth globe with 5,200+ live radio beacons, genre chips, and bottom transport bar</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <nav class="app-detail-related" aria-label="More Maprisma Apps">
+        <strong>More Maprisma Apps:</strong> <a href="../ai-monitor/">Maprisma AI Journal</a> · <a href="../maprisma/">Maprisma</a> · <a href="../playground/">Maprisma Playground</a> · <a href="../llm-monitor/">Maprisma LLM Monitor</a> · <a href="../dictation/">Maprisma Dictation</a> · <a href="../addons/">Maprisma Add-ons</a> · <a href="../hue-lights/">Maprisma Lights</a> · <a href="../wlan-monitor/">Maprisma WLAN Monitor</a> · <a href="../bluetooth-monitor/">Maprisma Bluetooth Monitor</a> · <a href="../chords/">Maprisma Chords</a> · <a href="../mail/">Maprisma Mail</a> · <a href="../settings/">Maprisma Settings</a> · <a href="../theme/">Maprisma Theme</a> · <a href="../launcher/">Maprisma Launcher</a> · <a href="../screenshot/">Maprisma Screenshot</a> · <a href="../notifier/">Maprisma Notifier</a> · <a href="../shell/">Maprisma Shell</a> · <a href="../icons/">Maprisma Icons</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Maprisma — Omarchy-style open-source suite for CachyOS, Linux &amp; Windows (MIT)</div>
+      <div class="footer-links">
+        <a href="../../">Home</a>
+        <a href="../../legal.html#impressum">Imprint</a>
+        <a href="../../legal.html#privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

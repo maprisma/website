@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-layout="classic" data-motion="subtle">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maprisma LLM Monitor — Track memory use, remaining context and generation speed as your local model runs. | Maprisma</title>
+  <meta name="description" content="See at a glance from your Linux panel when llama.cpp, Ollama, LM Studio, or vLLM is holding GPU memory, how full its context window is (green-to-red bar), live to..." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://maprisma.com/apps/llm-monitor/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Maprisma" />
+  <meta property="og:url" content="https://maprisma.com/apps/llm-monitor/" />
+  <meta property="og:title" content="Maprisma LLM Monitor — Track memory use, remaining context and generation speed as your local model runs. | Maprisma" />
+  <meta property="og:description" content="See at a glance from your Linux panel when llama.cpp, Ollama, LM Studio, or vLLM is holding GPU memory, how full its context window is (green-to-red bar), live to..." />
+  <meta property="og:image" content="https://maprisma.com/assets/screenshots/llm-monitor-v4.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maprisma LLM Monitor — Track memory use, remaining context and generation speed as your local model runs. | Maprisma" />
+  <meta name="twitter:description" content="See at a glance from your Linux panel when llama.cpp, Ollama, LM Studio, or vLLM is holding GPU memory, how full its context window is (green-to-red bar), live to..." />
+  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/llm-monitor-v4.webp" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://maprisma.com/apps/llm-monitor/#app",
+      "name": "Maprisma LLM Monitor",
+      "description": "See at a glance from your Linux panel when llama.cpp, Ollama, LM Studio, or vLLM is holding GPU memory, how full its context window is (green-to-red bar), live tokens/sec, which agent is using it, and free VRAM with a single click.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, Windows, GNOME)",
+      "softwareVersion": "0.2.0",
+      "url": "https://maprisma.com/apps/llm-monitor/",
+      "codeRepository": "https://github.com/maprisma/llm-monitor",
+      "downloadUrl": "https://github.com/maprisma/llm-monitor/releases",
+      "image": "https://maprisma.com/assets/screenshots/llm-monitor-v4.webp",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://maprisma.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "featureList": [
+        "Live VRAM / unified memory split: LLM vs. desktop vs. free memory",
+        "Context & output buffer fill + live tok/s + one-click memory unload",
+        "Available for COSMIC, KDE Plasma, Hyprland panels & Windows (x64)"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Maprisma",
+          "item": "https://maprisma.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Maprisma LLM Monitor",
+          "item": "https://maprisma.com/apps/llm-monitor/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0e17" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/maprisma.svg" />
+  <link rel="stylesheet" href="../../css/styles.css?v=20261225b" />
+  <style>
+    .app-detail-main { padding: 3rem 0 4rem; }
+    .app-detail-header { display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .app-detail-icon { width: 56px; height: 56px; border-radius: 14px; flex: 0 0 auto; }
+    .app-detail-header h1 { margin: 0 0 0.4rem; font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+    .app-detail-tagline { margin: 0 0 0.9rem; color: var(--text-muted, #9fb0c7); font-size: 1.1rem; }
+    .app-detail-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .app-detail-pill { font-size: 0.82rem; padding: 0.25rem 0.65rem; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); }
+    .app-detail-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 2rem; }
+    .app-detail-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.15rem; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid rgba(255,255,255,0.16); color: inherit; background: rgba(255,255,255,0.06); }
+    .app-detail-btn.primary { background: var(--accent-cyan, #38bdf8); color: #071019; border-color: transparent; }
+    .app-detail-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .app-detail-card h2 { margin-top: 0; font-size: 1.2rem; }
+    .app-detail-card ul { padding-left: 1.25rem; line-height: 1.65; }
+    .app-detail-code { display: block; overflow-x: auto; padding: 0.9rem 1rem; border-radius: 10px; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+    .app-detail-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+    .app-detail-shot { margin: 0; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden; }
+    .app-detail-shot img { width: 100%; height: auto; display: block; }
+    .app-detail-shot figcaption { padding: 0.65rem 0.85rem; font-size: 0.85rem; color: var(--text-muted, #9fb0c7); }
+    .app-detail-related { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.92rem; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../../" class="brand">
+        <img src="../../assets/icons/maprisma.svg" alt="Maprisma Logo" />
+        <span>Maprisma</span>
+        <span class="brand-badge">Omarchy-style · CachyOS, Linux &amp; Windows</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../#apps">← All Maprisma Apps</a>
+        <a href="../../#install">Install Guide</a>
+        <a href="https://github.com/maprisma/llm-monitor" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-detail-main">
+    <div class="container">
+      <div class="app-detail-header">
+        <img class="app-detail-icon" src="../../assets/icons/llm.svg" alt="Maprisma LLM Monitor icon" />
+        <div>
+          <h1>Maprisma LLM Monitor <span class="app-detail-pill">v0.2.0</span></h1>
+          <p class="app-detail-tagline">Track memory use, remaining context and generation speed as your local model runs.</p>
+          <div class="app-detail-pills"><span class="app-detail-pill">COSMIC</span> <span class="app-detail-pill">KDE Plasma</span> <span class="app-detail-pill">Hyprland</span> <span class="app-detail-pill">Windows</span> <span class="app-detail-pill">GNOME</span></div>
+        </div>
+      </div>
+
+      <div class="app-detail-actions">
+        <a class="app-detail-btn primary" href="https://github.com/maprisma/llm-monitor/releases" target="_blank" rel="noopener noreferrer">Download Releases ↗</a>
+        <a class="app-detail-btn" href="https://github.com/maprisma/llm-monitor" target="_blank" rel="noopener noreferrer">Source Code on GitHub ↗</a>
+        <a class="app-detail-btn" href="../../#apps">Browse All 19 Apps</a>
+      </div>
+
+      <section class="app-detail-card">
+        <h2>Overview</h2>
+        <p>See at a glance from your Linux panel when llama.cpp, Ollama, LM Studio, or vLLM is holding GPU memory, how full its context window is (green-to-red bar), live tokens/sec, which agent is using it, and free VRAM with a single click.</p>
+        <ul>
+          <li>Live VRAM / unified memory split: LLM vs. desktop vs. free memory</li>
+          <li>Context &amp; output buffer fill + live tok/s + one-click memory unload</li>
+          <li>Available for COSMIC, KDE Plasma, Hyprland panels &amp; Windows (x64)</li>
+        </ul>
+      </section>
+
+      <section class="app-detail-card">
+        <h2>Quick Install</h2>
+        <pre class="app-detail-code"><code>git clone https://github.com/maprisma/llm-monitor.git maprisma-llm-monitor
+cd maprisma-llm-monitor
+./install.sh</code></pre>
+      </section>
+
+      <section>
+        <h2>Screenshots</h2>
+        <div class="app-detail-gallery">
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/llm-monitor-v4.webp" alt="Detailed GPU VRAM, context buffer fill, tokens/sec, and active runtime breakdown" loading="lazy" />
+          <figcaption>Detailed GPU VRAM, context buffer fill, tokens/sec, and active runtime breakdown</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/llm-monitor-win.webp" alt="Native Windows x64 egui desktop widget — live GPU VRAM, system CPU/RAM bars, local runtime status &amp; Task Manager shortcut" loading="lazy" />
+          <figcaption>Native Windows x64 egui desktop widget — live GPU VRAM, system CPU/RAM bars, local runtime status &amp; Task Manager shortcut</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <nav class="app-detail-related" aria-label="More Maprisma Apps">
+        <strong>More Maprisma Apps:</strong> <a href="../ai-monitor/">Maprisma AI Journal</a> · <a href="../maprisma/">Maprisma</a> · <a href="../playground/">Maprisma Playground</a> · <a href="../dictation/">Maprisma Dictation</a> · <a href="../addons/">Maprisma Add-ons</a> · <a href="../hue-lights/">Maprisma Lights</a> · <a href="../wlan-monitor/">Maprisma WLAN Monitor</a> · <a href="../bluetooth-monitor/">Maprisma Bluetooth Monitor</a> · <a href="../chords/">Maprisma Chords</a> · <a href="../radio/">Maprisma Radio</a> · <a href="../mail/">Maprisma Mail</a> · <a href="../settings/">Maprisma Settings</a> · <a href="../theme/">Maprisma Theme</a> · <a href="../launcher/">Maprisma Launcher</a> · <a href="../screenshot/">Maprisma Screenshot</a> · <a href="../notifier/">Maprisma Notifier</a> · <a href="../shell/">Maprisma Shell</a> · <a href="../icons/">Maprisma Icons</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Maprisma — Omarchy-style open-source suite for CachyOS, Linux &amp; Windows (MIT)</div>
+      <div class="footer-links">
+        <a href="../../">Home</a>
+        <a href="../../legal.html#impressum">Imprint</a>
+        <a href="../../legal.html#privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

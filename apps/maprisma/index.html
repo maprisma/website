@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-layout="classic" data-motion="subtle">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maprisma — See which AI agents, local models and MCP servers work together on an interactive map. | Maprisma</title>
+  <meta name="description" content="See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode,..." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://maprisma.com/apps/maprisma/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Maprisma" />
+  <meta property="og:url" content="https://maprisma.com/apps/maprisma/" />
+  <meta property="og:title" content="Maprisma — See which AI agents, local models and MCP servers work together on an interactive map. | Maprisma" />
+  <meta property="og:description" content="See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode,..." />
+  <meta property="og:image" content="https://maprisma.com/assets/screenshots/maprisma-projects-tab-v3.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maprisma — See which AI agents, local models and MCP servers work together on an interactive map. | Maprisma" />
+  <meta name="twitter:description" content="See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode,..." />
+  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/maprisma-projects-tab-v3.webp" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://maprisma.com/apps/maprisma/#app",
+      "name": "Maprisma",
+      "description": "See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) to local LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP servers, and skill folders — with read-only Agent Client Protocol (ACP) readiness & editor client detection across Zed, Neovim, JetBrains, VS Code, and Cursor. Plan and run projects in the AI Project Center with isolated per-run Git worktrees, cross-agent USD budgets, interactive ACP live permission brokering architecture, SHA-256 verified installs, security checks, and full Undo.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, Windows, GNOME)",
+      "softwareVersion": "2.3.0",
+      "url": "https://maprisma.com/apps/maprisma/",
+      "codeRepository": "https://github.com/maprisma/maprisma",
+      "downloadUrl": "https://github.com/maprisma/maprisma/releases",
+      "image": "https://maprisma.com/assets/screenshots/maprisma-projects-tab-v3.webp",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://maprisma.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "featureList": [
+        "New in 2.3.0: Agent Client Protocol (ACP) readiness & editor client detection (Zed, Neovim, JetBrains, VS Code, Cursor) plus hardened live permission broker architecture",
+        "New in 2.3.0: per-run isolated Git worktrees, cross-agent USD budgets, and modal keyboard & WCAG accessibility improvements",
+        "AI Project Center: plan & run projects with a team of agents on a schedule or interactively, approved by you",
+        "Draw-to-connect 2D/3D map with live preview & Undo",
+        "Live agent activity reports & opt-in local activity log (TXT/JSON/MCP)",
+        "SHA-256 verified local LLM downloads & per-agent security check",
+        "Available as Linux tarball & AppImage, plus Windows (x64)"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Maprisma",
+          "item": "https://maprisma.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Maprisma",
+          "item": "https://maprisma.com/apps/maprisma/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0e17" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/maprisma.svg" />
+  <link rel="stylesheet" href="../../css/styles.css?v=20261225b" />
+  <style>
+    .app-detail-main { padding: 3rem 0 4rem; }
+    .app-detail-header { display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .app-detail-icon { width: 56px; height: 56px; border-radius: 14px; flex: 0 0 auto; }
+    .app-detail-header h1 { margin: 0 0 0.4rem; font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+    .app-detail-tagline { margin: 0 0 0.9rem; color: var(--text-muted, #9fb0c7); font-size: 1.1rem; }
+    .app-detail-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .app-detail-pill { font-size: 0.82rem; padding: 0.25rem 0.65rem; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); }
+    .app-detail-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 2rem; }
+    .app-detail-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.15rem; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid rgba(255,255,255,0.16); color: inherit; background: rgba(255,255,255,0.06); }
+    .app-detail-btn.primary { background: var(--accent-cyan, #38bdf8); color: #071019; border-color: transparent; }
+    .app-detail-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .app-detail-card h2 { margin-top: 0; font-size: 1.2rem; }
+    .app-detail-card ul { padding-left: 1.25rem; line-height: 1.65; }
+    .app-detail-code { display: block; overflow-x: auto; padding: 0.9rem 1rem; border-radius: 10px; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+    .app-detail-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+    .app-detail-shot { margin: 0; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden; }
+    .app-detail-shot img { width: 100%; height: auto; display: block; }
+    .app-detail-shot figcaption { padding: 0.65rem 0.85rem; font-size: 0.85rem; color: var(--text-muted, #9fb0c7); }
+    .app-detail-related { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.92rem; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../../" class="brand">
+        <img src="../../assets/icons/maprisma.svg" alt="Maprisma Logo" />
+        <span>Maprisma</span>
+        <span class="brand-badge">Omarchy-style · CachyOS, Linux &amp; Windows</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../#apps">← All Maprisma Apps</a>
+        <a href="../../#install">Install Guide</a>
+        <a href="https://github.com/maprisma/maprisma" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-detail-main">
+    <div class="container">
+      <div class="app-detail-header">
+        <img class="app-detail-icon" src="../../assets/icons/maprisma.svg" alt="Maprisma icon" />
+        <div>
+          <h1>Maprisma <span class="app-detail-pill">v2.3.0</span></h1>
+          <p class="app-detail-tagline">See which AI agents, local models and MCP servers work together on an interactive map.</p>
+          <div class="app-detail-pills"><span class="app-detail-pill">COSMIC</span> <span class="app-detail-pill">KDE Plasma</span> <span class="app-detail-pill">Hyprland</span> <span class="app-detail-pill">Linux</span> <span class="app-detail-pill">Windows</span> <span class="app-detail-pill">GNOME</span></div>
+        </div>
+      </div>
+
+      <div class="app-detail-actions">
+        <a class="app-detail-btn primary" href="https://github.com/maprisma/maprisma/releases" target="_blank" rel="noopener noreferrer">Download Releases ↗</a>
+        <a class="app-detail-btn" href="https://github.com/maprisma/maprisma" target="_blank" rel="noopener noreferrer">Source Code on GitHub ↗</a>
+        <a class="app-detail-btn" href="../../#apps">Browse All 19 Apps</a>
+      </div>
+
+      <section class="app-detail-card">
+        <h2>Overview</h2>
+        <p>See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) to local LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP servers, and skill folders — with read-only Agent Client Protocol (ACP) readiness &amp; editor client detection across Zed, Neovim, JetBrains, VS Code, and Cursor. Plan and run projects in the AI Project Center with isolated per-run Git worktrees, cross-agent USD budgets, interactive ACP live permission brokering architecture, SHA-256 verified installs, security checks, and full Undo.</p>
+        <ul>
+          <li>New in 2.3.0: Agent Client Protocol (ACP) readiness &amp; editor client detection (Zed, Neovim, JetBrains, VS Code, Cursor) plus hardened live permission broker architecture</li>
+          <li>New in 2.3.0: per-run isolated Git worktrees, cross-agent USD budgets, and modal keyboard &amp; WCAG accessibility improvements</li>
+          <li>AI Project Center: plan &amp; run projects with a team of agents on a schedule or interactively, approved by you</li>
+          <li>Draw-to-connect 2D/3D map with live preview &amp; Undo</li>
+          <li>Live agent activity reports &amp; opt-in local activity log (TXT/JSON/MCP)</li>
+          <li>SHA-256 verified local LLM downloads &amp; per-agent security check</li>
+          <li>Available as Linux tarball &amp; AppImage, plus Windows (x64)</li>
+        </ul>
+      </section>
+
+      <section class="app-detail-card">
+        <h2>Quick Install</h2>
+        <pre class="app-detail-code"><code># Download the latest release archive from GitHub Releases, verify &amp; install:
+sha256sum -c maprisma-*-x86_64.tar.gz.sha256
+tar -xzf maprisma-*-x86_64.tar.gz &amp;&amp; cd maprisma-*
+./install.sh</code></pre>
+      </section>
+
+      <section>
+        <h2>Screenshots</h2>
+        <div class="app-detail-gallery">
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/maprisma-projects-tab-v3.webp" alt="The Projects tab showing Needs permission, worktree &amp; budget status next to AI Map" loading="lazy" />
+          <figcaption>The Projects tab showing Needs permission, worktree &amp; budget status next to AI Map</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/maprisma-project-center-v3.webp" alt="AI Project Center: live ACP permission brokering (Allow once, Allow for run, Deny)" loading="lazy" />
+          <figcaption>AI Project Center: live ACP permission brokering (Allow once, Allow for run, Deny)</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/maprisma-acp-details-v3.webp" alt="Agent Details: ACP readiness badge and detected editor clients (Zed, Neovim, VS Code)" loading="lazy" />
+          <figcaption>Agent Details: ACP readiness badge and detected editor clients (Zed, Neovim, VS Code)</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/maprisma-map.webp" alt="Visual map connecting MCP servers, coding agents, providers, and local models" loading="lazy" />
+          <figcaption>Visual map connecting MCP servers, coding agents, providers, and local models</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/maprisma-demo.gif" alt="Animated demo: wire an agent to a local LLM, model, MCP server, and skill folder" loading="lazy" />
+          <figcaption>Animated demo: wire an agent to a local LLM, model, MCP server, and skill folder</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/maprisma-connect.webp" alt="Preview every connection before applying, with one-click Undo" loading="lazy" />
+          <figcaption>Preview every connection before applying, with one-click Undo</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <nav class="app-detail-related" aria-label="More Maprisma Apps">
+        <strong>More Maprisma Apps:</strong> <a href="../ai-monitor/">Maprisma AI Journal</a> · <a href="../playground/">Maprisma Playground</a> · <a href="../llm-monitor/">Maprisma LLM Monitor</a> · <a href="../dictation/">Maprisma Dictation</a> · <a href="../addons/">Maprisma Add-ons</a> · <a href="../hue-lights/">Maprisma Lights</a> · <a href="../wlan-monitor/">Maprisma WLAN Monitor</a> · <a href="../bluetooth-monitor/">Maprisma Bluetooth Monitor</a> · <a href="../chords/">Maprisma Chords</a> · <a href="../radio/">Maprisma Radio</a> · <a href="../mail/">Maprisma Mail</a> · <a href="../settings/">Maprisma Settings</a> · <a href="../theme/">Maprisma Theme</a> · <a href="../launcher/">Maprisma Launcher</a> · <a href="../screenshot/">Maprisma Screenshot</a> · <a href="../notifier/">Maprisma Notifier</a> · <a href="../shell/">Maprisma Shell</a> · <a href="../icons/">Maprisma Icons</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Maprisma — Omarchy-style open-source suite for CachyOS, Linux &amp; Windows (MIT)</div>
+      <div class="footer-links">
+        <a href="../../">Home</a>
+        <a href="../../legal.html#impressum">Imprint</a>
+        <a href="../../legal.html#privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

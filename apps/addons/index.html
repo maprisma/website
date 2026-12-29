@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-layout="classic" data-motion="subtle">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maprisma Add-ons — Connect more agents and local models to Maprisma with signed adapters. | Maprisma</title>
+  <meta name="description" content="The public catalog of agent adapters, local LLM definitions, and online provider specs fetched by Maprisma. Every catalog and zip is Ed25519 SSH-signed and verifi..." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://maprisma.com/apps/addons/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Maprisma" />
+  <meta property="og:url" content="https://maprisma.com/apps/addons/" />
+  <meta property="og:title" content="Maprisma Add-ons — Connect more agents and local models to Maprisma with signed adapters. | Maprisma" />
+  <meta property="og:description" content="The public catalog of agent adapters, local LLM definitions, and online provider specs fetched by Maprisma. Every catalog and zip is Ed25519 SSH-signed and verifi..." />
+  <meta property="og:image" content="https://maprisma.com/assets/screenshots/addons-catalog.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maprisma Add-ons — Connect more agents and local models to Maprisma with signed adapters. | Maprisma" />
+  <meta name="twitter:description" content="The public catalog of agent adapters, local LLM definitions, and online provider specs fetched by Maprisma. Every catalog and zip is Ed25519 SSH-signed and verifi..." />
+  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/addons-catalog.webp" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://maprisma.com/apps/addons/#app",
+      "name": "Maprisma Add-ons",
+      "description": "The public catalog of agent adapters, local LLM definitions, and online provider specs fetched by Maprisma. Every catalog and zip is Ed25519 SSH-signed and verified against the built-in author key — pure declarative data with zero add-on code execution.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Linux",
+      "softwareVersion": "2.1.5",
+      "url": "https://maprisma.com/apps/addons/",
+      "codeRepository": "https://github.com/maprisma/maprisma-addons",
+      "downloadUrl": "https://github.com/maprisma/maprisma-addons/releases",
+      "image": "https://maprisma.com/assets/screenshots/addons-catalog.webp",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://maprisma.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "featureList": [
+        "Ed25519 signature verification built into Maprisma",
+        "Pure data definitions — no arbitrary plugin code",
+        "Adapters for Claude, Codex, Gemini, Ollama, llama.cpp & more"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Maprisma",
+          "item": "https://maprisma.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Maprisma Add-ons",
+          "item": "https://maprisma.com/apps/addons/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0e17" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/maprisma.svg" />
+  <link rel="stylesheet" href="../../css/styles.css?v=20261225b" />
+  <style>
+    .app-detail-main { padding: 3rem 0 4rem; }
+    .app-detail-header { display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .app-detail-icon { width: 56px; height: 56px; border-radius: 14px; flex: 0 0 auto; }
+    .app-detail-header h1 { margin: 0 0 0.4rem; font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+    .app-detail-tagline { margin: 0 0 0.9rem; color: var(--text-muted, #9fb0c7); font-size: 1.1rem; }
+    .app-detail-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .app-detail-pill { font-size: 0.82rem; padding: 0.25rem 0.65rem; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); }
+    .app-detail-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 2rem; }
+    .app-detail-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.15rem; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid rgba(255,255,255,0.16); color: inherit; background: rgba(255,255,255,0.06); }
+    .app-detail-btn.primary { background: var(--accent-cyan, #38bdf8); color: #071019; border-color: transparent; }
+    .app-detail-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .app-detail-card h2 { margin-top: 0; font-size: 1.2rem; }
+    .app-detail-card ul { padding-left: 1.25rem; line-height: 1.65; }
+    .app-detail-code { display: block; overflow-x: auto; padding: 0.9rem 1rem; border-radius: 10px; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+    .app-detail-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+    .app-detail-shot { margin: 0; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden; }
+    .app-detail-shot img { width: 100%; height: auto; display: block; }
+    .app-detail-shot figcaption { padding: 0.65rem 0.85rem; font-size: 0.85rem; color: var(--text-muted, #9fb0c7); }
+    .app-detail-related { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.92rem; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../../" class="brand">
+        <img src="../../assets/icons/maprisma.svg" alt="Maprisma Logo" />
+        <span>Maprisma</span>
+        <span class="brand-badge">Omarchy-style · CachyOS, Linux &amp; Windows</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../#apps">← All Maprisma Apps</a>
+        <a href="../../#install">Install Guide</a>
+        <a href="https://github.com/maprisma/maprisma-addons" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-detail-main">
+    <div class="container">
+      <div class="app-detail-header">
+        <img class="app-detail-icon" src="../../assets/icons/addons.svg" alt="Maprisma Add-ons icon" />
+        <div>
+          <h1>Maprisma Add-ons <span class="app-detail-pill">v2.1.5</span></h1>
+          <p class="app-detail-tagline">Connect more agents and local models to Maprisma with signed adapters.</p>
+          <div class="app-detail-pills"><span class="app-detail-pill">Linux</span></div>
+        </div>
+      </div>
+
+      <div class="app-detail-actions">
+        <a class="app-detail-btn primary" href="https://github.com/maprisma/maprisma-addons/releases" target="_blank" rel="noopener noreferrer">Download Releases ↗</a>
+        <a class="app-detail-btn" href="https://github.com/maprisma/maprisma-addons" target="_blank" rel="noopener noreferrer">Source Code on GitHub ↗</a>
+        <a class="app-detail-btn" href="../../#apps">Browse All 19 Apps</a>
+      </div>
+
+      <section class="app-detail-card">
+        <h2>Overview</h2>
+        <p>The public catalog of agent adapters, local LLM definitions, and online provider specs fetched by Maprisma. Every catalog and zip is Ed25519 SSH-signed and verified against the built-in author key — pure declarative data with zero add-on code execution.</p>
+        <ul>
+          <li>Ed25519 signature verification built into Maprisma</li>
+          <li>Pure data definitions — no arbitrary plugin code</li>
+          <li>Adapters for Claude, Codex, Gemini, Ollama, llama.cpp &amp; more</li>
+        </ul>
+      </section>
+
+      <section class="app-detail-card">
+        <h2>Quick Install</h2>
+        <pre class="app-detail-code"><code># Verified &amp; fetched automatically inside Maprisma (Setup → Add-ons).
+# Inspect or verify the signed catalog repository directly:
+git clone https://github.com/maprisma/maprisma-addons.git</code></pre>
+      </section>
+
+      <section>
+        <h2>Screenshots</h2>
+        <div class="app-detail-gallery">
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/addons-catalog.webp" alt="Install, update and switch off signed add-ons for agents and local LLM providers" loading="lazy" />
+          <figcaption>Install, update and switch off signed add-ons for agents and local LLM providers</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <nav class="app-detail-related" aria-label="More Maprisma Apps">
+        <strong>More Maprisma Apps:</strong> <a href="../ai-monitor/">Maprisma AI Journal</a> · <a href="../maprisma/">Maprisma</a> · <a href="../playground/">Maprisma Playground</a> · <a href="../llm-monitor/">Maprisma LLM Monitor</a> · <a href="../dictation/">Maprisma Dictation</a> · <a href="../hue-lights/">Maprisma Lights</a> · <a href="../wlan-monitor/">Maprisma WLAN Monitor</a> · <a href="../bluetooth-monitor/">Maprisma Bluetooth Monitor</a> · <a href="../chords/">Maprisma Chords</a> · <a href="../radio/">Maprisma Radio</a> · <a href="../mail/">Maprisma Mail</a> · <a href="../settings/">Maprisma Settings</a> · <a href="../theme/">Maprisma Theme</a> · <a href="../launcher/">Maprisma Launcher</a> · <a href="../screenshot/">Maprisma Screenshot</a> · <a href="../notifier/">Maprisma Notifier</a> · <a href="../shell/">Maprisma Shell</a> · <a href="../icons/">Maprisma Icons</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Maprisma — Omarchy-style open-source suite for CachyOS, Linux &amp; Windows (MIT)</div>
+      <div class="footer-links">
+        <a href="../../">Home</a>
+        <a href="../../legal.html#impressum">Imprint</a>
+        <a href="../../legal.html#privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

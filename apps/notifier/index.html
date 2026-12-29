@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-layout="classic" data-motion="subtle">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maprisma Notifier — Catch up on missed notifications and schedule quiet hours. | Maprisma</title>
+  <meta name="description" content="A lightweight notification center for COSMIC, KDE Plasma, and Hyprland. Keeps your desktop&#39;s native popups intact while recording a searchable, per-app grouped no..." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://maprisma.com/apps/notifier/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Maprisma" />
+  <meta property="og:url" content="https://maprisma.com/apps/notifier/" />
+  <meta property="og:title" content="Maprisma Notifier — Catch up on missed notifications and schedule quiet hours. | Maprisma" />
+  <meta property="og:description" content="A lightweight notification center for COSMIC, KDE Plasma, and Hyprland. Keeps your desktop&#39;s native popups intact while recording a searchable, per-app grouped no..." />
+  <meta property="og:image" content="https://maprisma.com/assets/screenshots/notifier-history.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maprisma Notifier — Catch up on missed notifications and schedule quiet hours. | Maprisma" />
+  <meta name="twitter:description" content="A lightweight notification center for COSMIC, KDE Plasma, and Hyprland. Keeps your desktop&#39;s native popups intact while recording a searchable, per-app grouped no..." />
+  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/notifier-history.webp" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://maprisma.com/apps/notifier/#app",
+      "name": "Maprisma Notifier",
+      "description": "A lightweight notification center for COSMIC, KDE Plasma, and Hyprland. Keeps your desktop's native popups intact while recording a searchable, per-app grouped notification history with unread counts and manual or scheduled Do Not Disturb.",
+      "applicationCategory": "DesktopEnhancementApplication",
+      "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland)",
+      "softwareVersion": "0.1.0",
+      "url": "https://maprisma.com/apps/notifier/",
+      "codeRepository": "https://github.com/maprisma/notifier",
+      "downloadUrl": "https://github.com/maprisma/notifier/releases",
+      "image": "https://maprisma.com/assets/screenshots/notifier-history.webp",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://maprisma.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "featureList": [
+        "History grouped by app with critical/unread markers",
+        "Works alongside native COSMIC, Plasma & Shell popups",
+        "One-click or scheduled Do Not Disturb"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Maprisma",
+          "item": "https://maprisma.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Maprisma Notifier",
+          "item": "https://maprisma.com/apps/notifier/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0e17" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/maprisma.svg" />
+  <link rel="stylesheet" href="../../css/styles.css?v=20261225b" />
+  <style>
+    .app-detail-main { padding: 3rem 0 4rem; }
+    .app-detail-header { display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .app-detail-icon { width: 56px; height: 56px; border-radius: 14px; flex: 0 0 auto; }
+    .app-detail-header h1 { margin: 0 0 0.4rem; font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+    .app-detail-tagline { margin: 0 0 0.9rem; color: var(--text-muted, #9fb0c7); font-size: 1.1rem; }
+    .app-detail-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .app-detail-pill { font-size: 0.82rem; padding: 0.25rem 0.65rem; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); }
+    .app-detail-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 2rem; }
+    .app-detail-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.15rem; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid rgba(255,255,255,0.16); color: inherit; background: rgba(255,255,255,0.06); }
+    .app-detail-btn.primary { background: var(--accent-cyan, #38bdf8); color: #071019; border-color: transparent; }
+    .app-detail-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .app-detail-card h2 { margin-top: 0; font-size: 1.2rem; }
+    .app-detail-card ul { padding-left: 1.25rem; line-height: 1.65; }
+    .app-detail-code { display: block; overflow-x: auto; padding: 0.9rem 1rem; border-radius: 10px; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+    .app-detail-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+    .app-detail-shot { margin: 0; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden; }
+    .app-detail-shot img { width: 100%; height: auto; display: block; }
+    .app-detail-shot figcaption { padding: 0.65rem 0.85rem; font-size: 0.85rem; color: var(--text-muted, #9fb0c7); }
+    .app-detail-related { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.92rem; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../../" class="brand">
+        <img src="../../assets/icons/maprisma.svg" alt="Maprisma Logo" />
+        <span>Maprisma</span>
+        <span class="brand-badge">Omarchy-style · CachyOS, Linux &amp; Windows</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../#apps">← All Maprisma Apps</a>
+        <a href="../../#install">Install Guide</a>
+        <a href="https://github.com/maprisma/notifier" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-detail-main">
+    <div class="container">
+      <div class="app-detail-header">
+        <img class="app-detail-icon" src="../../assets/icons/notifier.svg" alt="Maprisma Notifier icon" />
+        <div>
+          <h1>Maprisma Notifier <span class="app-detail-pill">v0.1.0</span></h1>
+          <p class="app-detail-tagline">Catch up on missed notifications and schedule quiet hours.</p>
+          <div class="app-detail-pills"><span class="app-detail-pill">COSMIC</span> <span class="app-detail-pill">KDE Plasma</span> <span class="app-detail-pill">Hyprland</span></div>
+        </div>
+      </div>
+
+      <div class="app-detail-actions">
+        <a class="app-detail-btn primary" href="https://github.com/maprisma/notifier/releases" target="_blank" rel="noopener noreferrer">Download Releases ↗</a>
+        <a class="app-detail-btn" href="https://github.com/maprisma/notifier" target="_blank" rel="noopener noreferrer">Source Code on GitHub ↗</a>
+        <a class="app-detail-btn" href="../../#apps">Browse All 19 Apps</a>
+      </div>
+
+      <section class="app-detail-card">
+        <h2>Overview</h2>
+        <p>A lightweight notification center for COSMIC, KDE Plasma, and Hyprland. Keeps your desktop&#39;s native popups intact while recording a searchable, per-app grouped notification history with unread counts and manual or scheduled Do Not Disturb.</p>
+        <ul>
+          <li>History grouped by app with critical/unread markers</li>
+          <li>Works alongside native COSMIC, Plasma &amp; Shell popups</li>
+          <li>One-click or scheduled Do Not Disturb</li>
+        </ul>
+      </section>
+
+      <section class="app-detail-card">
+        <h2>Quick Install</h2>
+        <pre class="app-detail-code"><code>git clone https://github.com/maprisma/notifier.git maprisma-notifier
+cd maprisma-notifier
+./install.sh</code></pre>
+      </section>
+
+      <section>
+        <h2>Screenshots</h2>
+        <div class="app-detail-gallery">
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/notifier-history.webp" alt="Notification history grouped by app, with unread markers" loading="lazy" />
+          <figcaption>Notification history grouped by app, with unread markers</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <nav class="app-detail-related" aria-label="More Maprisma Apps">
+        <strong>More Maprisma Apps:</strong> <a href="../ai-monitor/">Maprisma AI Journal</a> · <a href="../maprisma/">Maprisma</a> · <a href="../playground/">Maprisma Playground</a> · <a href="../llm-monitor/">Maprisma LLM Monitor</a> · <a href="../dictation/">Maprisma Dictation</a> · <a href="../addons/">Maprisma Add-ons</a> · <a href="../hue-lights/">Maprisma Lights</a> · <a href="../wlan-monitor/">Maprisma WLAN Monitor</a> · <a href="../bluetooth-monitor/">Maprisma Bluetooth Monitor</a> · <a href="../chords/">Maprisma Chords</a> · <a href="../radio/">Maprisma Radio</a> · <a href="../mail/">Maprisma Mail</a> · <a href="../settings/">Maprisma Settings</a> · <a href="../theme/">Maprisma Theme</a> · <a href="../launcher/">Maprisma Launcher</a> · <a href="../screenshot/">Maprisma Screenshot</a> · <a href="../shell/">Maprisma Shell</a> · <a href="../icons/">Maprisma Icons</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Maprisma — Omarchy-style open-source suite for CachyOS, Linux &amp; Windows (MIT)</div>
+      <div class="footer-links">
+        <a href="../../">Home</a>
+        <a href="../../legal.html#impressum">Imprint</a>
+        <a href="../../legal.html#privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

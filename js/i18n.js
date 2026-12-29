@@ -3,7 +3,7 @@
  */
 window.MAPRISMA_I18N = {
   en: {
-    pageTitle: "Maprisma — Local-First AI Agents, MCP & Linux / Windows Desktop Suite",
+    pageTitle: "Maprisma — Omarchy-Style Suite for CachyOS, Linux & Windows | Local AI",
     brandBadge: "Open Source · Linux & Windows",
     navApps: "All Apps",
     navInstall: "Download & Install",
@@ -98,7 +98,7 @@ window.MAPRISMA_I18N = {
   },
 
   de: {
-    pageTitle: "Maprisma — Lokale KI-Agenten, MCP & Linux- & Windows-Desktop-Suite",
+    pageTitle: "Maprisma — Desktop-Suite im Omarchy-Stil für CachyOS, Linux & Windows | Lokale KI",
     brandBadge: "Open Source · Linux & Windows",
     navApps: "Alle Apps",
     navInstall: "Download & Installation",

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-layout="classic" data-motion="subtle">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maprisma Playground — Compare AI assistants on the same task, run benchmarks or watch them play chess. | Maprisma</title>
+  <meta name="description" content="Test what the AI agents and local models on your PC can really do — one experiment per tab. Compare speed and token cost side-by-side, judge blind head-to-head an..." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://maprisma.com/apps/playground/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Maprisma" />
+  <meta property="og:url" content="https://maprisma.com/apps/playground/" />
+  <meta property="og:title" content="Maprisma Playground — Compare AI assistants on the same task, run benchmarks or watch them play chess. | Maprisma" />
+  <meta property="og:description" content="Test what the AI agents and local models on your PC can really do — one experiment per tab. Compare speed and token cost side-by-side, judge blind head-to-head an..." />
+  <meta property="og:image" content="https://maprisma.com/assets/screenshots/playground-chess.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maprisma Playground — Compare AI assistants on the same task, run benchmarks or watch them play chess. | Maprisma" />
+  <meta name="twitter:description" content="Test what the AI agents and local models on your PC can really do — one experiment per tab. Compare speed and token cost side-by-side, judge blind head-to-head an..." />
+  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/playground-chess.webp" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://maprisma.com/apps/playground/#app",
+      "name": "Maprisma Playground",
+      "description": "Test what the AI agents and local models on your PC can really do — one experiment per tab. Compare speed and token cost side-by-side, judge blind head-to-head answers, play chess against agents, test vision models, or generate images locally via Vulkan.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Linux (COSMIC, KDE Plasma, GNOME)",
+      "softwareVersion": "0.3.1",
+      "url": "https://maprisma.com/apps/playground/",
+      "codeRepository": "https://github.com/maprisma/playground",
+      "downloadUrl": "https://github.com/maprisma/playground/releases",
+      "image": "https://maprisma.com/assets/screenshots/playground-chess.webp",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "author": {
+        "@id": "https://maprisma.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "featureList": [
+        "Speed, token & cost benchmarks across agents",
+        "Blind head-to-head judging & agent Chess",
+        "Local Vulkan image generation (stable-diffusion.cpp)"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Maprisma",
+          "item": "https://maprisma.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Maprisma Playground",
+          "item": "https://maprisma.com/apps/playground/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0e17" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/maprisma.svg" />
+  <link rel="stylesheet" href="../../css/styles.css?v=20261225b" />
+  <style>
+    .app-detail-main { padding: 3rem 0 4rem; }
+    .app-detail-header { display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .app-detail-icon { width: 56px; height: 56px; border-radius: 14px; flex: 0 0 auto; }
+    .app-detail-header h1 { margin: 0 0 0.4rem; font-size: clamp(1.75rem, 3.5vw, 2.5rem); }
+    .app-detail-tagline { margin: 0 0 0.9rem; color: var(--text-muted, #9fb0c7); font-size: 1.1rem; }
+    .app-detail-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .app-detail-pill { font-size: 0.82rem; padding: 0.25rem 0.65rem; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); }
+    .app-detail-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 2rem; }
+    .app-detail-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.65rem 1.15rem; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid rgba(255,255,255,0.16); color: inherit; background: rgba(255,255,255,0.06); }
+    .app-detail-btn.primary { background: var(--accent-cyan, #38bdf8); color: #071019; border-color: transparent; }
+    .app-detail-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .app-detail-card h2 { margin-top: 0; font-size: 1.2rem; }
+    .app-detail-card ul { padding-left: 1.25rem; line-height: 1.65; }
+    .app-detail-code { display: block; overflow-x: auto; padding: 0.9rem 1rem; border-radius: 10px; background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; }
+    .app-detail-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+    .app-detail-shot { margin: 0; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; overflow: hidden; }
+    .app-detail-shot img { width: 100%; height: auto; display: block; }
+    .app-detail-shot figcaption { padding: 0.65rem 0.85rem; font-size: 0.85rem; color: var(--text-muted, #9fb0c7); }
+    .app-detail-related { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.92rem; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../../" class="brand">
+        <img src="../../assets/icons/maprisma.svg" alt="Maprisma Logo" />
+        <span>Maprisma</span>
+        <span class="brand-badge">Omarchy-style · CachyOS, Linux &amp; Windows</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../#apps">← All Maprisma Apps</a>
+        <a href="../../#install">Install Guide</a>
+        <a href="https://github.com/maprisma/playground" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-detail-main">
+    <div class="container">
+      <div class="app-detail-header">
+        <img class="app-detail-icon" src="../../assets/icons/playground.svg" alt="Maprisma Playground icon" />
+        <div>
+          <h1>Maprisma Playground <span class="app-detail-pill">v0.3.1</span></h1>
+          <p class="app-detail-tagline">Compare AI assistants on the same task, run benchmarks or watch them play chess.</p>
+          <div class="app-detail-pills"><span class="app-detail-pill">COSMIC</span> <span class="app-detail-pill">KDE Plasma</span> <span class="app-detail-pill">Linux</span> <span class="app-detail-pill">GNOME</span></div>
+        </div>
+      </div>
+
+      <div class="app-detail-actions">
+        <a class="app-detail-btn primary" href="https://github.com/maprisma/playground/releases" target="_blank" rel="noopener noreferrer">Download Releases ↗</a>
+        <a class="app-detail-btn" href="https://github.com/maprisma/playground" target="_blank" rel="noopener noreferrer">Source Code on GitHub ↗</a>
+        <a class="app-detail-btn" href="../../#apps">Browse All 19 Apps</a>
+      </div>
+
+      <section class="app-detail-card">
+        <h2>Overview</h2>
+        <p>Test what the AI agents and local models on your PC can really do — one experiment per tab. Compare speed and token cost side-by-side, judge blind head-to-head answers, play chess against agents, test vision models, or generate images locally via Vulkan.</p>
+        <ul>
+          <li>Speed, token &amp; cost benchmarks across agents</li>
+          <li>Blind head-to-head judging &amp; agent Chess</li>
+          <li>Local Vulkan image generation (stable-diffusion.cpp)</li>
+        </ul>
+      </section>
+
+      <section class="app-detail-card">
+        <h2>Quick Install</h2>
+        <pre class="app-detail-code"><code># AppImage from GitHub Releases (github.com/maprisma/playground/releases):
+sha256sum -c Maprisma-Playground-*-x86_64.AppImage.sha256
+chmod +x Maprisma-Playground-*-x86_64.AppImage
+./Maprisma-Playground-*-x86_64.AppImage
+# Or from source, with bar icon and desktop integration:
+git clone https://github.com/maprisma/playground.git maprisma-playground
+cd maprisma-playground
+./tools/install-local</code></pre>
+      </section>
+
+      <section>
+        <h2>Screenshots</h2>
+        <div class="app-detail-gallery">
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/playground-chess.webp" alt="Play chess against local LLMs or coding agents, or watch two agents play" loading="lazy" />
+          <figcaption>Play chess against local LLMs or coding agents, or watch two agents play</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/playground-speed.webp" alt="Run identical prompts across multiple agents and local models to compare speed &amp; cost" loading="lazy" />
+          <figcaption>Run identical prompts across multiple agents and local models to compare speed &amp; cost</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/playground-automaton.webp" alt="Interactive cellular automaton playground tab" loading="lazy" />
+          <figcaption>Interactive cellular automaton playground tab</figcaption>
+        </figure>
+        <figure class="app-detail-shot">
+          <img src="../../assets/screenshots/playground-generate.webp" alt="100% local text-to-image generation on your GPU with SHA-256 verified weights" loading="lazy" />
+          <figcaption>100% local text-to-image generation on your GPU with SHA-256 verified weights</figcaption>
+        </figure>
+        </div>
+      </section>
+
+      <nav class="app-detail-related" aria-label="More Maprisma Apps">
+        <strong>More Maprisma Apps:</strong> <a href="../ai-monitor/">Maprisma AI Journal</a> · <a href="../maprisma/">Maprisma</a> · <a href="../llm-monitor/">Maprisma LLM Monitor</a> · <a href="../dictation/">Maprisma Dictation</a> · <a href="../addons/">Maprisma Add-ons</a> · <a href="../hue-lights/">Maprisma Lights</a> · <a href="../wlan-monitor/">Maprisma WLAN Monitor</a> · <a href="../bluetooth-monitor/">Maprisma Bluetooth Monitor</a> · <a href="../chords/">Maprisma Chords</a> · <a href="../radio/">Maprisma Radio</a> · <a href="../mail/">Maprisma Mail</a> · <a href="../settings/">Maprisma Settings</a> · <a href="../theme/">Maprisma Theme</a> · <a href="../launcher/">Maprisma Launcher</a> · <a href="../screenshot/">Maprisma Screenshot</a> · <a href="../notifier/">Maprisma Notifier</a> · <a href="../shell/">Maprisma Shell</a> · <a href="../icons/">Maprisma Icons</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Maprisma — Omarchy-style open-source suite for CachyOS, Linux &amp; Windows (MIT)</div>
+      <div class="footer-links">
+        <a href="../../">Home</a>
+        <a href="../../legal.html#impressum">Imprint</a>
+        <a href="../../legal.html#privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
