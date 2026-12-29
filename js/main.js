@@ -37,6 +37,20 @@
         "Expand-Archive Maprisma-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\Maprisma\"\n" +
         "& \"$env:LOCALAPPDATA\\Maprisma\\maprisma.exe\""
     },
+    presets: {
+      releases: "https://github.com/maprisma/presets/releases",
+      github: "https://github.com/maprisma/presets",
+      installCmd:
+        "# Download & run the Windows installer (Maprisma-Presets-Setup-Windows-x64.exe):\n" +
+        "# https://github.com/maprisma/presets/releases\n" +
+        "# (A portable .zip archive is also attached to each GitHub Release.)\n" +
+        ".\\Maprisma-Presets-Setup-Windows-x64.exe",
+      zipCmd:
+        "# Download Maprisma-Presets-Windows-x64.zip from GitHub Releases:\n" +
+        "# https://github.com/maprisma/presets/releases\n" +
+        "Expand-Archive Maprisma-Presets-Windows-x64.zip -DestinationPath \"$env:LOCALAPPDATA\\MaprismaPresets\"\n" +
+        "& \"$env:LOCALAPPDATA\\MaprismaPresets\\Maprisma-Presets.exe\""
+    },
     mail: {
       releases: "https://github.com/maprisma/mail/releases",
       github: "https://github.com/maprisma/mail",
@@ -338,7 +352,7 @@
 
   function getCardShotPlatform(app) {
     if (!hasWindowsShots(app)) return "linux";
-    return state.os === "windows" ? "windows" : "linux";
+    return state.os === "windows" || !matchesOsFilter(app, "linux") ? "windows" : "linux";
   }
 
   function getCardShots(app, platformOverride) {
@@ -540,7 +554,9 @@
 
   function resolvePreferredPlatform(app) {
     const win = app && getWindowsInfo(app.id);
-    if (!win || state.os === "linux") return "linux";
+    if (!win) return "linux";
+    if (!matchesOsFilter(app, "linux")) return "windows";
+    if (state.os === "linux") return "linux";
     if (state.os === "windows") return "windows";
     return state.desktop === "Windows" || isWindowsVisitor ? "windows" : "linux";
   }
@@ -836,8 +852,9 @@
   function syncLightbox() {
     const app = apps.find((a) => a.id === state.lightbox.appId);
     if (!app) return;
-    const dual = hasWindowsShots(app);
-    const plat = dual && state.lightbox.platform === "windows" ? "windows" : "linux";
+    const hasLinux = matchesOsFilter(app, "linux");
+    const dual = hasWindowsShots(app) && hasLinux;
+    const plat = hasWindowsShots(app) && (!hasLinux || state.lightbox.platform === "windows") ? "windows" : "linux";
     state.lightbox.platform = plat;
     if (lbPlatformTabs) {
       lbPlatformTabs.style.display = dual ? "inline-flex" : "none";
@@ -900,7 +917,7 @@
     const activePlatform = useWindows ? "windows" : "linux";
 
     if (imPlatformTabs) {
-      imPlatformTabs.style.display = win ? "inline-flex" : "none";
+      imPlatformTabs.style.display = win && matchesOsFilter(app, "linux") ? "inline-flex" : "none";
       imPlatformButtons.forEach((btn) => {
         const p = btn.dataset.platform;
         if (p === "windows") btn.style.display = win ? "inline-flex" : "none";

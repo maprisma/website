@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:c8df73276c38)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:3c6cc4cd8729)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -972,6 +972,62 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/settings-win-system.webp",
         "caption": "Windows x64 System — live power status, Windows power plan switcher & direct system settings shortcuts",
         "caption_de": "Windows-x64-System — aktueller Energiestatus, Windows-Energiepläne & direkte System-Verknüpfungen"
+      }
+    ]
+  },
+  {
+    "id": "presets",
+    "name": "Maprisma Presets",
+    "version": "v0.1.0",
+    "repoSlug": "maprisma/presets",
+    "tagline": "Save your Windows workspace and restore it at sign-in.",
+    "tagline_de": "Speichere deine Fensteranordnung und stelle sie bei der Windows-Anmeldung wieder her.",
+    "description": "Arrange windows on the current virtual desktop using one of eight preset cards. Pick a monitor and a layout, or save the positions of specific app windows. For a workspace you use every day, enable login restore and choose which apps Presets may launch.",
+    "description_de": "Ordne die Fenster auf dem aktuellen virtuellen Desktop mit einer von acht Vorlagen an. Wähle einen Monitor und ein Layout oder speichere die Positionen bestimmter App-Fenster. Für deinen täglichen Arbeitsplatz kannst du die Wiederherstellung bei der Anmeldung aktivieren und festlegen, welche Apps Presets starten darf.",
+    "category": "desktop",
+    "categoryLabel": "Desktop & System",
+    "categoryLabel_de": "Desktop & System",
+    "featured": false,
+    "tech": "Rust · egui",
+    "desktops": [
+      "Windows"
+    ],
+    "icon": "assets/icons/presets.png",
+    "github": "https://github.com/maprisma/presets",
+    "releases": "https://github.com/maprisma/presets/releases",
+    "installCmd": ".\\Maprisma-Presets-Setup-Windows-x64.exe",
+    "highlights": [
+      "Side-by-side, stacked and grid layouts",
+      "Saved app windows and per-monitor placement",
+      "Optional sign-in restore and system tray controls"
+    ],
+    "highlights_de": [
+      "Fenster nebeneinander, übereinander oder im Raster",
+      "Gespeicherte App-Fenster und Platzierung pro Monitor",
+      "Optionale Wiederherstellung bei der Anmeldung und Bedienung im Infobereich"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/presets-win-layouts-v1.webp",
+        "caption": "The side-by-side preset divides the primary monitor evenly between two windows.",
+        "caption_de": "Die Vorlage „Nebeneinander“ teilt den Hauptmonitor gleichmäßig zwischen zwei Fenstern auf."
+      },
+      {
+        "src": "assets/screenshots/presets-win-preferences-v1.webp",
+        "caption": "Choose the window gap, tray icon and startup behavior.",
+        "caption_de": "Fensterabstand, Symbol im Infobereich und Start bei der Anmeldung lassen sich einzeln einstellen."
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/presets-win-layouts-v1.webp",
+        "caption": "The side-by-side preset divides the primary monitor evenly between two windows.",
+        "caption_de": "Die Vorlage „Nebeneinander“ teilt den Hauptmonitor gleichmäßig zwischen zwei Fenstern auf."
+      },
+      {
+        "src": "assets/screenshots/presets-win-preferences-v1.webp",
+        "caption": "Choose the window gap, tray icon and startup behavior.",
+        "caption_de": "Fensterabstand, Symbol im Infobereich und Start bei der Anmeldung lassen sich einzeln einstellen."
       }
     ]
   },

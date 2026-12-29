@@ -101,6 +101,7 @@ $defaultSlugs = [
     'maprisma/radio',
     'maprisma/mail',
     'maprisma/settings',
+    'maprisma/presets',
     'maprisma/theme',
     'maprisma/launcher',
     'maprisma/screenshot',
