@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:f28e902e0814)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:5ff586fa1e8e)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -337,43 +337,91 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
-    "id": "dictation",
-    "name": "Maprisma Dictation",
-    "version": "v0.1.0",
-    "repoSlug": "maprisma/dictation",
-    "tagline": "Dictate text into your apps with Whisper running locally on Linux.",
-    "tagline_de": "Diktiere Texte direkt in deine Apps. Whisper läuft lokal unter Linux.",
-    "description": "Local GPU-accelerated voice dictation and a sleek top-center aura pill overlay. Provides one shared D-Bus voice service (`com.maprisma.Voice1`) via whisper.cpp + Vulkan for hands-free dictation and safe desktop voice commands.",
-    "description_de": "Lokale GPU-beschleunigte Spracheingabe mit schwebendem Aura-Overlay am oberen Bildschirmrand. Stellt einen gemeinsamen D-Bus-Sprachdienst (`com.maprisma.Voice1`) über whisper.cpp + Vulkan für freihändige Spracheingabe und sichere Desktop-Sprachbefehle bereit.",
-    "category": "ai",
-    "categoryLabel": "AI & Agents",
-    "categoryLabel_de": "KI & Agenten",
-    "featured": false,
-    "tech": "Rust · whisper.cpp · Vulkan",
+    "id": "radio",
+    "name": "Maprisma Audio Atlas",
+    "version": "v0.12.0",
+    "repoSlug": "maprisma/radio",
+    "tagline": "Explore stations on a globe, listen to podcasts and translate broadcasts live.",
+    "tagline_de": "Entdecke Sender auf dem Globus, höre Podcasts und übersetze Sendungen live.",
+    "description": "Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Audio Atlas (formerly Maprisma Radio) combines a GPU-accelerated 3D Earth globe and OpenStreetMap continent maps with podcast discovery & RSS subscriptions, Topic Knowledge Pools, optional audio-only YouTube channels, and opt-in Live & Podcast Translation using shared local Whisper models. New in v0.12.0: a compact day-to-day Widget Player with pulsing live beacon, equalizer, inline schedule drawer, per-station schedule badges, Continue listening resume, expandable RSS episodes, local-first search, and full Linux & Windows releases.",
+    "description_de": "Drehe die Erdkugel mit der Maus und höre Live-Radiosender aus aller Welt. Maprisma Audio Atlas (ehemals Maprisma Radio) vereint einen GPU-beschleunigten 3D-Globus und OpenStreetMap-Kontinentkarten mit Podcast-Suche & RSS-Abos, Themen-Wissenspools, optionalen Audio-YouTube-Kanälen sowie optionaler Live- & Podcast-Übersetzung mit lokalen Whisper-Modellen. Neu in v0.12.0: ein kompakter Widget-Player für den Alltag mit pulsierendem Live-Signal, Equalizer, aufklappbarer Zeitplan-Steuerung, Zeitplan-Badges pro Sender, Weiterhören-Resume, ausklappbaren RSS-Folgen, lokaler Sofortsuche und vollen Linux- & Windows-Releases.",
+    "category": "media",
+    "categoryLabel": "Media & Mail",
+    "categoryLabel_de": "Medien & Mail",
+    "featured": true,
+    "tech": "Flutter · Rust · GLSL · mpv",
     "desktops": [
       "COSMIC",
       "KDE Plasma",
-      "Hyprland"
+      "Hyprland",
+      "Linux",
+      "Windows",
+      "GNOME"
     ],
-    "icon": "assets/icons/dictation.svg",
-    "github": "https://github.com/maprisma/dictation",
-    "releases": null,
-    "installCmd": "git clone https://github.com/maprisma/dictation.git maprisma-dictation\ncd maprisma-dictation\n./install.sh",
+    "icon": "assets/icons/radio.svg",
+    "github": "https://github.com/maprisma/radio",
+    "releases": "https://github.com/maprisma/radio/releases",
+    "installCmd": "# Clone & install locally (builds the Flutter desktop app, GLSL 3D globe, and Rust bar icon; requires mpv):\ngit clone https://github.com/maprisma/radio.git maprisma-radio\ncd maprisma-radio\n./tools/install-local",
     "highlights": [
-      "Offline GPU speech-to-text via whisper.cpp (Vulkan)",
-      "Shared D-Bus service (com.maprisma.Voice1) for all Maprisma apps",
-      "Top-center aura pill overlay & 8 UI languages"
+      "Compact Widget Player (v0.12.0): single-column day-to-day view (340×420 min on Linux & Windows) with pulsing live beacon, 4-bar equalizer, reduced-motion-safe animations, scroll-wheel volume, drag-safe seek bar, sleep timer chip, and click-to-copy track",
+      "Inline schedule controls & per-station badges: header alarm pill, next-schedule strip with countdown, collapsible drawer (enable switches, Pause all / Resume, Add, Manage), and systemd background wakeups on Linux",
+      "Full podcast & RSS support: directory search, RSS subscriptions, Continue listening resume progress, inline expandable episode drawers with Up Next toggle, and violet podcast studio hubs on the 3D/2D maps",
+      "Interactive 3D Earth globe (GLSL raycast shader + Natural Earth 50m coastlines) and 6 OpenStreetMap continent maps with non-interrupting station preview cards, Day/Night terminator, and 14 genre filters",
+      "Topic Knowledge Pools & timed listening planner (30 / 60 / 90-minute sessions with safe Undo), reorderable Up Next queue, optional YouTube audio (yt-dlp), and opt-in Live & Podcast Translation via local Whisper models",
+      "Local-first Widget search (typing filters locally; online queries only on Enter), hardened StreamRelay (mpv only connects to loopback 127.0.0.1 with OS-user binding on Linux), ffmpeg fallback, and symlink/number-hardened podcast storage",
+      "Native Linux (AppImage, tar.gz) & Windows (x64 zip) releases with DPI scaling, dynamic window resizing, light/dark themes, glassy windows, bar icon/applet, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
     ],
     "highlights_de": [
-      "Offline-Spracherkennung auf der GPU via whisper.cpp (Vulkan)",
-      "Gemeinsamer D-Bus-Dienst (com.maprisma.Voice1) für alle Maprisma-Apps",
-      "Aura-Overlay am oberen Bildschirmrand & 8 Oberflächensprachen"
+      "Kompakter Widget-Player (v0.12.0): einspaltige Alltagsansicht (min. 340×420 unter Linux & Windows) mit pulsierendem Live-Signal, 4-Balken-Equalizer, barrierefreien Animationen, Mausrad-Lautstärke, ziehbarer Fortschrittsleiste, Sleep-Timer-Chip und Klick-zum-Kopieren",
+      "Direkte Zeitplan-Steuerung & Sender-Badges: Alarm-Chip in der Kopfzeile, Nächster-Start-Leiste mit Countdown, aufklappbare Liste (Schalter, Alle pausieren / Fortsetzen, Hinzufügen, Verwalten) und systemd-Hintergrundstarts unter Linux",
+      "Volle Podcast- & RSS-Unterstützung: Verzeichnissuche, RSS-Abos, Weiterhören-Fortschritt, ausklappbare Episodenlisten mit Warteschlangen-Toggle und violette Podcast-Studio-Hubs auf den 3D-/2D-Karten",
+      "Interaktiver 3D-Globus (GLSL-Raycast-Shader + Natural-Earth-50m-Küstenlinien) und 6 OpenStreetMap-Kontinentkarten mit nicht-unterbrechenden Sender-Vorschaukarten, Tag/Nacht-Grenze und 14 Genre-Filtern",
+      "Themen-Wissenspools & zeitgesteuerter Hörplaner (30 / 60 / 90 Minuten mit Rückgängig), sortierbare Warteschlange, optionales YouTube-Audio (yt-dlp) sowie optionale Live- & Podcast-Übersetzung mit lokalen Whisper-Modellen",
+      "Lokale Sofortsuche im Widget-Player (Online-Suche erst auf Enter), gehärtetes StreamRelay (mpv spricht nur lokal mit 127.0.0.1), ffmpeg-Fallback sowie gegen Symlinks und fehlerhafte Zahlen gehärteter Podcast-Speicher",
+      "Native Linux- (AppImage, tar.gz) & Windows-Releases (x64 zip) mit DPI-Skalierung, dynamischer Fenstergröße, hellen/dunklen Designs, transparenten Fenstern, Bar-Icon/Applet und 8 Sprachen (DE, EN, FR, ES, IT, PT, NL, PL)"
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/dictation-preview.svg",
-        "caption": "Top-center aura voice pill and session D-Bus voice service",
-        "caption_de": "Schwebendes Sprach-Overlay mit Aura-Ring und lokalem D-Bus-Sprachdienst"
+        "src": "assets/screenshots/radio-atlas-globe.webp",
+        "caption": "Explore 3D Earth globe with 5,200+ live radio beacons, violet podcast studio hubs, Navigation Rail, and Up Next queue badge",
+        "caption_de": "3D-Globus mit über 5.200 Live-Radiosendern, violetten Podcast-Studio-Hubs, Navigationsleiste und Warteschlangen-Zähler"
+      },
+      {
+        "src": "assets/screenshots/radio-atlas-widget.webp",
+        "caption": "New v0.12.0 compact Widget Player: live radio with inline schedule drawer alongside podcast resume, seek slider, and expandable RSS episodes",
+        "caption_de": "Neuer kompakter Widget-Player (v0.12.0): Live-Radio mit aufklappbarem Zeitplan neben Podcast-Resume, Fortschrittsregler und RSS-Folgen"
+      },
+      {
+        "src": "assets/screenshots/radio-atlas-library.webp",
+        "caption": "Unified Library combining Favorites (groups, drag-to-reorder, 1–9 quick-play), Continue Listening, Recent stations, and Heard Songs",
+        "caption_de": "Einheitliche Bibliothek mit Favoriten (Gruppen, Drag-and-Drop, 1–9 Schnellstart), Weiterhören, Zuletzt gehört und Song-Verlauf"
+      },
+      {
+        "src": "assets/screenshots/radio-atlas-podcasts.webp",
+        "caption": "Podcast discovery across shows and episodes with free directory search and public HTTPS RSS subscriptions",
+        "caption_de": "Podcast-Suche nach Shows und Episoden im freien Verzeichnis sowie öffentliche HTTPS-RSS-Abonnements"
+      },
+      {
+        "src": "assets/screenshots/radio-atlas-pools.webp",
+        "caption": "Topic Knowledge Pools with length filters and a 30/60/90-minute timed listening session planner",
+        "caption_de": "Themen-Wissenspools mit Längenfiltern und zeitgesteuertem 30/60/90-Minuten-Hörplaner"
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/radio-win-globe.webp",
+        "caption": "Windows x64 Explore — interactive 3D Earth globe with 5,200+ live radio beacons, genre chips, and bottom transport bar",
+        "caption_de": "Windows-x64-Entdecken — interaktiver 3D-Globus mit über 5.200 Live-Sendern, Genre-Filtern und Player-Leiste"
+      },
+      {
+        "src": "assets/screenshots/radio-win-topics.webp",
+        "caption": "Windows x64 Topic Search — search on-demand radio reports and podcasts across ARD, Dlf, BBC, NPR, Radio France, ORF, SRF & CBC",
+        "caption_de": "Windows-x64-Themensuche — On-Demand-Radiobeiträge & Podcasts von ARD, Dlf, BBC, NPR, Radio France, ORF, SRF & CBC durchsuchen"
+      },
+      {
+        "src": "assets/screenshots/radio-win-pools.webp",
+        "caption": "Windows x64 Topic Knowledge Pools — build themed keyword and podcast pools for timed listening sessions",
+        "caption_de": "Windows-x64-Wissenspools — Themen- und Podcast-Pools für zeitgesteuerte Hörsitzungen zusammenstellen"
       }
     ]
   },
@@ -703,91 +751,43 @@ window.MAPRISMA_APPS = [
     ]
   },
   {
-    "id": "radio",
-    "name": "Maprisma Radio",
-    "version": "v0.12.0",
-    "repoSlug": "maprisma/radio",
-    "tagline": "Explore stations on a globe, listen to podcasts and translate broadcasts live.",
-    "tagline_de": "Entdecke Sender auf dem Globus, höre Podcasts und übersetze Sendungen live.",
-    "description": "Spin the planet with your mouse and tune into live broadcasts anywhere on Earth. Maprisma Audio Atlas (formerly Maprisma Radio) combines a GPU-accelerated 3D Earth globe and OpenStreetMap continent maps with podcast discovery & RSS subscriptions, Topic Knowledge Pools, optional audio-only YouTube channels, and opt-in Live & Podcast Translation using shared local Whisper models. New in v0.12.0: a compact day-to-day Widget Player with pulsing live beacon, equalizer, inline schedule drawer, per-station schedule badges, Continue listening resume, expandable RSS episodes, local-first search, and full Linux & Windows releases.",
-    "description_de": "Drehe die Erdkugel mit der Maus und höre Live-Radiosender aus aller Welt. Maprisma Audio Atlas (ehemals Maprisma Radio) vereint einen GPU-beschleunigten 3D-Globus und OpenStreetMap-Kontinentkarten mit Podcast-Suche & RSS-Abos, Themen-Wissenspools, optionalen Audio-YouTube-Kanälen sowie optionaler Live- & Podcast-Übersetzung mit lokalen Whisper-Modellen. Neu in v0.12.0: ein kompakter Widget-Player für den Alltag mit pulsierendem Live-Signal, Equalizer, aufklappbarer Zeitplan-Steuerung, Zeitplan-Badges pro Sender, Weiterhören-Resume, ausklappbaren RSS-Folgen, lokaler Sofortsuche und vollen Linux- & Windows-Releases.",
-    "category": "media",
-    "categoryLabel": "Media & Mail",
-    "categoryLabel_de": "Medien & Mail",
-    "featured": true,
-    "tech": "Flutter · Rust · GLSL · mpv",
+    "id": "dictation",
+    "name": "Maprisma Dictation",
+    "version": "v0.1.0",
+    "repoSlug": "maprisma/dictation",
+    "tagline": "Dictate text into your apps with Whisper running locally on Linux.",
+    "tagline_de": "Diktiere Texte direkt in deine Apps. Whisper läuft lokal unter Linux.",
+    "description": "Local GPU-accelerated voice dictation and a sleek top-center aura pill overlay. Provides one shared D-Bus voice service (`com.maprisma.Voice1`) via whisper.cpp + Vulkan for hands-free dictation and safe desktop voice commands.",
+    "description_de": "Lokale GPU-beschleunigte Spracheingabe mit schwebendem Aura-Overlay am oberen Bildschirmrand. Stellt einen gemeinsamen D-Bus-Sprachdienst (`com.maprisma.Voice1`) über whisper.cpp + Vulkan für freihändige Spracheingabe und sichere Desktop-Sprachbefehle bereit.",
+    "category": "ai",
+    "categoryLabel": "AI & Agents",
+    "categoryLabel_de": "KI & Agenten",
+    "featured": false,
+    "tech": "Rust · whisper.cpp · Vulkan",
     "desktops": [
       "COSMIC",
       "KDE Plasma",
-      "Hyprland",
-      "Linux",
-      "Windows",
-      "GNOME"
+      "Hyprland"
     ],
-    "icon": "assets/icons/radio.svg",
-    "github": "https://github.com/maprisma/radio",
-    "releases": "https://github.com/maprisma/radio/releases",
-    "installCmd": "# Clone & install locally (builds the Flutter desktop app, GLSL 3D globe, and Rust bar icon; requires mpv):\ngit clone https://github.com/maprisma/radio.git maprisma-radio\ncd maprisma-radio\n./tools/install-local",
+    "icon": "assets/icons/dictation.svg",
+    "github": "https://github.com/maprisma/dictation",
+    "releases": null,
+    "installCmd": "git clone https://github.com/maprisma/dictation.git maprisma-dictation\ncd maprisma-dictation\n./install.sh",
     "highlights": [
-      "Compact Widget Player (v0.12.0): single-column day-to-day view (340×420 min on Linux & Windows) with pulsing live beacon, 4-bar equalizer, reduced-motion-safe animations, scroll-wheel volume, drag-safe seek bar, sleep timer chip, and click-to-copy track",
-      "Inline schedule controls & per-station badges: header alarm pill, next-schedule strip with countdown, collapsible drawer (enable switches, Pause all / Resume, Add, Manage), and systemd background wakeups on Linux",
-      "Full podcast & RSS support: directory search, RSS subscriptions, Continue listening resume progress, inline expandable episode drawers with Up Next toggle, and violet podcast studio hubs on the 3D/2D maps",
-      "Interactive 3D Earth globe (GLSL raycast shader + Natural Earth 50m coastlines) and 6 OpenStreetMap continent maps with non-interrupting station preview cards, Day/Night terminator, and 14 genre filters",
-      "Topic Knowledge Pools & timed listening planner (30 / 60 / 90-minute sessions with safe Undo), reorderable Up Next queue, optional YouTube audio (yt-dlp), and opt-in Live & Podcast Translation via local Whisper models",
-      "Local-first Widget search (typing filters locally; online queries only on Enter), hardened StreamRelay (mpv only connects to loopback 127.0.0.1 with OS-user binding on Linux), ffmpeg fallback, and symlink/number-hardened podcast storage",
-      "Native Linux (AppImage, tar.gz) & Windows (x64 zip) releases with DPI scaling, dynamic window resizing, light/dark themes, glassy windows, bar icon/applet, and 8 languages (EN, DE, FR, ES, IT, PT, NL, PL)"
+      "Offline GPU speech-to-text via whisper.cpp (Vulkan)",
+      "Shared D-Bus service (com.maprisma.Voice1) for all Maprisma apps",
+      "Top-center aura pill overlay & 8 UI languages"
     ],
     "highlights_de": [
-      "Kompakter Widget-Player (v0.12.0): einspaltige Alltagsansicht (min. 340×420 unter Linux & Windows) mit pulsierendem Live-Signal, 4-Balken-Equalizer, barrierefreien Animationen, Mausrad-Lautstärke, ziehbarer Fortschrittsleiste, Sleep-Timer-Chip und Klick-zum-Kopieren",
-      "Direkte Zeitplan-Steuerung & Sender-Badges: Alarm-Chip in der Kopfzeile, Nächster-Start-Leiste mit Countdown, aufklappbare Liste (Schalter, Alle pausieren / Fortsetzen, Hinzufügen, Verwalten) und systemd-Hintergrundstarts unter Linux",
-      "Volle Podcast- & RSS-Unterstützung: Verzeichnissuche, RSS-Abos, Weiterhören-Fortschritt, ausklappbare Episodenlisten mit Warteschlangen-Toggle und violette Podcast-Studio-Hubs auf den 3D-/2D-Karten",
-      "Interaktiver 3D-Globus (GLSL-Raycast-Shader + Natural-Earth-50m-Küstenlinien) und 6 OpenStreetMap-Kontinentkarten mit nicht-unterbrechenden Sender-Vorschaukarten, Tag/Nacht-Grenze und 14 Genre-Filtern",
-      "Themen-Wissenspools & zeitgesteuerter Hörplaner (30 / 60 / 90 Minuten mit Rückgängig), sortierbare Warteschlange, optionales YouTube-Audio (yt-dlp) sowie optionale Live- & Podcast-Übersetzung mit lokalen Whisper-Modellen",
-      "Lokale Sofortsuche im Widget-Player (Online-Suche erst auf Enter), gehärtetes StreamRelay (mpv spricht nur lokal mit 127.0.0.1), ffmpeg-Fallback sowie gegen Symlinks und fehlerhafte Zahlen gehärteter Podcast-Speicher",
-      "Native Linux- (AppImage, tar.gz) & Windows-Releases (x64 zip) mit DPI-Skalierung, dynamischer Fenstergröße, hellen/dunklen Designs, transparenten Fenstern, Bar-Icon/Applet und 8 Sprachen (DE, EN, FR, ES, IT, PT, NL, PL)"
+      "Offline-Spracherkennung auf der GPU via whisper.cpp (Vulkan)",
+      "Gemeinsamer D-Bus-Dienst (com.maprisma.Voice1) für alle Maprisma-Apps",
+      "Aura-Overlay am oberen Bildschirmrand & 8 Oberflächensprachen"
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/radio-atlas-globe.webp",
-        "caption": "Explore 3D Earth globe with 5,200+ live radio beacons, violet podcast studio hubs, Navigation Rail, and Up Next queue badge",
-        "caption_de": "3D-Globus mit über 5.200 Live-Radiosendern, violetten Podcast-Studio-Hubs, Navigationsleiste und Warteschlangen-Zähler"
-      },
-      {
-        "src": "assets/screenshots/radio-atlas-widget.webp",
-        "caption": "New v0.12.0 compact Widget Player: live radio with inline schedule drawer alongside podcast resume, seek slider, and expandable RSS episodes",
-        "caption_de": "Neuer kompakter Widget-Player (v0.12.0): Live-Radio mit aufklappbarem Zeitplan neben Podcast-Resume, Fortschrittsregler und RSS-Folgen"
-      },
-      {
-        "src": "assets/screenshots/radio-atlas-library.webp",
-        "caption": "Unified Library combining Favorites (groups, drag-to-reorder, 1–9 quick-play), Continue Listening, Recent stations, and Heard Songs",
-        "caption_de": "Einheitliche Bibliothek mit Favoriten (Gruppen, Drag-and-Drop, 1–9 Schnellstart), Weiterhören, Zuletzt gehört und Song-Verlauf"
-      },
-      {
-        "src": "assets/screenshots/radio-atlas-podcasts.webp",
-        "caption": "Podcast discovery across shows and episodes with free directory search and public HTTPS RSS subscriptions",
-        "caption_de": "Podcast-Suche nach Shows und Episoden im freien Verzeichnis sowie öffentliche HTTPS-RSS-Abonnements"
-      },
-      {
-        "src": "assets/screenshots/radio-atlas-pools.webp",
-        "caption": "Topic Knowledge Pools with length filters and a 30/60/90-minute timed listening session planner",
-        "caption_de": "Themen-Wissenspools mit Längenfiltern und zeitgesteuertem 30/60/90-Minuten-Hörplaner"
-      }
-    ],
-    "windowsScreenshots": [
-      {
-        "src": "assets/screenshots/radio-win-globe.webp",
-        "caption": "Windows x64 Explore — interactive 3D Earth globe with 5,200+ live radio beacons, genre chips, and bottom transport bar",
-        "caption_de": "Windows-x64-Entdecken — interaktiver 3D-Globus mit über 5.200 Live-Sendern, Genre-Filtern und Player-Leiste"
-      },
-      {
-        "src": "assets/screenshots/radio-win-topics.webp",
-        "caption": "Windows x64 Topic Search — search on-demand radio reports and podcasts across ARD, Dlf, BBC, NPR, Radio France, ORF, SRF & CBC",
-        "caption_de": "Windows-x64-Themensuche — On-Demand-Radiobeiträge & Podcasts von ARD, Dlf, BBC, NPR, Radio France, ORF, SRF & CBC durchsuchen"
-      },
-      {
-        "src": "assets/screenshots/radio-win-pools.webp",
-        "caption": "Windows x64 Topic Knowledge Pools — build themed keyword and podcast pools for timed listening sessions",
-        "caption_de": "Windows-x64-Wissenspools — Themen- und Podcast-Pools für zeitgesteuerte Hörsitzungen zusammenstellen"
+        "src": "assets/screenshots/dictation-preview.svg",
+        "caption": "Top-center aura voice pill and session D-Bus voice service",
+        "caption_de": "Schwebendes Sprach-Overlay mit Aura-Ring und lokalem D-Bus-Sprachdienst"
       }
     ]
   },
@@ -796,10 +796,10 @@ window.MAPRISMA_APPS = [
     "name": "Maprisma Mail",
     "version": "v0.11.7",
     "repoSlug": "maprisma/mail",
-    "tagline": "Read, search and reply to IMAP and JMAP mail using keyboard shortcuts.",
-    "tagline_de": "Lies, durchsuche und beantworte IMAP- und JMAP-Mails per Tastenkürzel.",
-    "description": "A clean, privacy-first mail client for Linux and Windows built in Flutter on top of the Rust omamail engine. Supports Gmail, Microsoft, Fastmail (JMAP), iCloud, t-online.de, and any IMAP/SMTP server with remote image & tracker blocking, conversation threads, Reading/Original/Plain modes, attachments, 5-second Undo for send and folder actions, Vim-style keyboard shortcuts, Ask AI integration, and automatic light/dark desktop theme matching in 8 languages.",
-    "description_de": "Ein schlankes, datenschutzfreundliches Mail-Programm für Linux und Windows in Flutter auf Basis der Rust-Engine omamail. Unterstützt Gmail, Microsoft, Fastmail (JMAP), iCloud, t-online.de sowie beliebige IMAP/SMTP-Konten mit Nachlade-Schutz für Bilder & Tracker, Konversationsansicht, Lese-/Original-/Klartext-Modi, Anhängen, 5-Sekunden-Rückgängig für Senden und Verschieben, schneller Tastatursteuerung, Ask-AI-Integration und automatischem Hell-/Dunkel-Design in 8 Sprachen.",
+    "tagline": "A tiny, easy-to-use mail app.",
+    "tagline_de": "Eine kleine, einfach zu bedienende Mail-App.",
+    "description": "A tiny, easy-to-use mail app for Linux and Windows. Read, search and reply to messages across your accounts. Mail blocks remote images and trackers by default and gives you five seconds to undo a send.",
+    "description_de": "Eine kleine, einfach zu bedienende Mail-App für Linux und Windows. Lies, durchsuche und beantworte Nachrichten aus all deinen Konten. Mail blockiert externe Bilder und Tracker standardmäßig. Nach dem Senden hast du fünf Sekunden Zeit, den Versand rückgängig zu machen.",
     "category": "media",
     "categoryLabel": "Media & Mail",
     "categoryLabel_de": "Medien & Mail",

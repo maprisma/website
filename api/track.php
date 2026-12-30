@@ -25,8 +25,8 @@ const MAIL_CAP_PER_DAY = 20;
 const KEEP_DAYS        = 400;
 const MAX_UNIQUE_PER_DAY = 20000;
 const APP_IDS = [
-    'maprisma', 'ai-monitor', 'playground', 'llm-monitor', 'dictation', 'addons', 'hue-lights',
-    'wlan-monitor', 'bluetooth-monitor', 'chords', 'radio', 'mail', 'settings', 'presets',
+    'maprisma', 'ai-monitor', 'playground', 'llm-monitor', 'radio', 'addons', 'hue-lights',
+    'wlan-monitor', 'bluetooth-monitor', 'chords', 'dictation', 'mail', 'settings', 'presets',
     'theme', 'launcher', 'screenshot', 'notifier', 'shell', 'icons', 'video-translator',
     'narrator', 'control', 'home', 'tiling', 'price-watch',
 ];

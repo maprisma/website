@@ -92,13 +92,13 @@ $defaultSlugs = [
     'maprisma/ai-monitor',
     'maprisma/playground',
     'maprisma/llm-monitor',
-    'maprisma/dictation',
+    'maprisma/radio',
     'maprisma/maprisma-addons',
     'maprisma/hue-lights',
     'maprisma/wlan-monitor',
     'maprisma/bluetooth-monitor',
     'maprisma/chords',
-    'maprisma/radio',
+    'maprisma/dictation',
     'maprisma/mail',
     'maprisma/settings',
     'maprisma/presets',
@@ -309,7 +309,7 @@ function platformRelease(array $history): ?array {
     return $result;
 }
 
-$dualPlatformSlugs = ['maprisma/maprisma', 'maprisma/ai-monitor', 'maprisma/llm-monitor', 'maprisma/hue-lights', 'maprisma/wlan-monitor', 'maprisma/bluetooth-monitor', 'maprisma/chords', 'maprisma/radio', 'maprisma/mail', 'maprisma/settings', 'maprisma/presets'];
+$dualPlatformSlugs = ['maprisma/maprisma', 'maprisma/ai-monitor', 'maprisma/llm-monitor', 'maprisma/radio', 'maprisma/hue-lights', 'maprisma/wlan-monitor', 'maprisma/bluetooth-monitor', 'maprisma/chords', 'maprisma/mail', 'maprisma/settings', 'maprisma/presets'];
 
 // Fetch recent releases in parallel, reusing the existing ETag cache.
 if (!$rateLimited) {
