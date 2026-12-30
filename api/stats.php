@@ -111,11 +111,11 @@ header('Content-Type: text/html; charset=utf-8');
 <div class="tiles">
   <div class="tile"><b><?= $t30['visitors'] ?></b><span>visitors, last 30 days</span></div>
   <div class="tile"><b><?= $t30['views'] ?></b><span>page views, last 30 days</span></div>
-  <div class="tile"><b><?= $t30['installs'] ?></b><span>install clicks, last 30 days</span></div>
-  <div class="tile"><b><?= $tot['installs'] ?></b><span>install clicks, all time</span></div>
+  <div class="tile"><b><?= $t30['installs'] ?></b><span>download clicks, last 30 days</span></div>
+  <div class="tile"><b><?= $tot['installs'] ?></b><span>download clicks, all time</span></div>
 </div>
 
-<h2>Install clicks per app</h2>
+<h2>Download clicks per app</h2>
 <div class="wrap"><table>
 <tr><th>App</th><th class="n">Last 30 days</th><th class="n">All time</th></tr>
 <?php if (!$appsAll): ?><tr><td colspan="3">No clicks yet.</td></tr><?php endif; ?>
@@ -125,15 +125,16 @@ header('Content-Type: text/html; charset=utf-8');
 </table></div>
 
 <h2>Per day</h2>
+<p>Earlier install counts include dialog opens. New download clicks measure requests, not completed transfers.</p>
 <div class="wrap"><table>
-<tr><th>Date</th><th class="n">Visitors</th><th class="n">Views</th><th class="n">Installs</th><th>Apps</th></tr>
-<?php if (!$days): ?><tr><td colspan="5">No data yet.</td></tr><?php endif; ?>
+<tr><th>Date</th><th class="n">Visitors</th><th class="n">Views</th><th>Product views</th><th>Dialogs</th><th>Download clicks</th><th>Apps</th></tr>
+<?php if (!$days): ?><tr><td colspan="7">No data yet.</td></tr><?php endif; ?>
 <?php foreach (array_slice($days, 0, 60, true) as $date => $d):
     $inst = $d['installs'] ?? [];
     arsort($inst);
     $list = implode(', ', array_map(fn($a, $n) => "$a ×$n", array_keys($inst), $inst));
 ?>
-<tr><td><?= $h($date) ?></td><td class="n"><?= (int) ($d['visitors'] ?? 0) ?></td><td class="n"><?= (int) ($d['views'] ?? 0) ?></td><td class="n"><?= array_sum($inst) ?></td><td><?= $h($list) ?></td></tr>
+<tr><td><?= $h($date) ?></td><td class="n"><?= (int) ($d['visitors'] ?? 0) ?></td><td class="n"><?= (int) ($d['views'] ?? 0) ?></td><td class="n"><?= array_sum($d['product'] ?? []) ?></td><td class="n"><?= array_sum($d['dialog'] ?? []) ?></td><td class="n"><?= array_sum($inst) ?></td><td><?= $h($list) ?></td></tr>
 <?php endforeach; ?>
 </table></div>
 </main></body>

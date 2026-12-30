@@ -259,6 +259,7 @@
 
   function applyStaticTranslations() {
     document.documentElement.lang = state.lang;
+    window.maprismaDownloads?.render(state.ghMeta);
     document.title = t("pageTitle");
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -300,7 +301,7 @@
 
   function getEffectiveVersion(app) {
     const live = app.repoSlug && state.ghMeta[app.repoSlug];
-    return (live && live.version) || app.version || "";
+    return (live && live.version) || "";
   }
 
   function getEffectiveReleasesUrl(app) {
@@ -320,30 +321,7 @@
 
   function pickBestAsset(app, platform) {
     const live = app.repoSlug && state.ghMeta[app.repoSlug];
-    const assets = live && Array.isArray(live.assets) ? live.assets : [];
-    if (!assets.length) return null;
-    const usable = assets.filter((a) => a && a.name && a.url && !/\.(sha256|sig|asc|zsync)$/i.test(a.name));
-    if (platform === "windows") {
-      return (
-        usable.find((a) => /setup-windows-x64\.exe$/i.test(a.name)) ||
-        usable.find((a) => /win/i.test(a.name) && /\.(exe|msi)$/i.test(a.name)) ||
-        usable.find((a) => /win/i.test(a.name) && /\.zip$/i.test(a.name)) ||
-        null
-      );
-    }
-    const linuxAssets = usable.filter((a) => !/win|macos|darwin/i.test(a.name));
-    if (app.id === "maprisma") {
-      return (
-        linuxAssets.find((a) => /\.tar\.gz$/i.test(a.name)) ||
-        linuxAssets.find((a) => /\.appimage$/i.test(a.name)) ||
-        null
-      );
-    }
-    return (
-      linuxAssets.find((a) => /\.appimage$/i.test(a.name)) ||
-      linuxAssets.find((a) => /\.tar\.gz$/i.test(a.name)) ||
-      null
-    );
+    return window.maprismaDownloads?.pick(live, platform);
   }
 
   function hasWindowsShots(app) {
@@ -678,6 +656,7 @@
   // Apply repository metadata map from server-side cache or fallback sync
   function applyRepoMetaMap(reposMap) {
     if (!reposMap || typeof reposMap !== "object") return;
+    window.maprismaDownloads?.render(reposMap);
     Object.keys(reposMap).forEach((slug) => {
       const entry = reposMap[slug];
       if (entry && typeof entry === "object") {
@@ -843,7 +822,9 @@
     if (!heroApp) return;
     const useWin = state.os === "windows" && Boolean(siteCfg.heroScreenshotWindows) && hasWindowsShots(heroApp);
     const plat = useWin ? "windows" : "linux";
-    const targetSrc = useWin ? siteCfg.heroScreenshotWindows : siteCfg.heroScreenshot;
+    const demo = heroId === "maprisma" && !useWin &&
+      !matchMedia("(prefers-reduced-motion: reduce)").matches && siteCfg.motion !== "off";
+    const targetSrc = demo ? "assets/screenshots/maprisma-demo.gif" : useWin ? siteCfg.heroScreenshotWindows : siteCfg.heroScreenshot;
     const shots = getCardShots(heroApp, plat);
     const idx = targetSrc ? Math.max(0, shots.findIndex((s) => s && s.src === targetSrc)) : 0;
     openLightbox(heroId, idx, plat);
@@ -927,10 +908,10 @@
       });
     }
 
-    const ver = getEffectiveVersion(app);
     const relUrl = getEffectiveReleasesUrl(app) || (useWindows ? win.releases : null);
     const githubUrl = useWindows ? win.github : app.github;
     const directAsset = pickBestAsset(app, activePlatform);
+    const ver = directAsset?.tag || getEffectiveVersion(app);
     let installCmd = useWindows ? win.installCmd : app.installCmd;
     if (useWindows && directAsset && /\.zip$/i.test(directAsset.name) && win.zipCmd) {
       installCmd = win.zipCmd;
@@ -988,6 +969,9 @@
     }
   }
 
+  imDirectBtn?.addEventListener("click", () =>
+    track({ e: "install", app: installModalState.appId, lang: state.lang }));
+
   // Event listeners
   if (gridEl) {
     gridEl.addEventListener("click", (e) => {
@@ -1000,9 +984,7 @@
         openLightbox(appId);
       } else if (action === "open-install") {
         openInstallModal(appId);
-        track({ e: "install", app: appId, lang: state.lang });
-      } else if (action === "track-download") {
-        track({ e: "install", app: appId, lang: state.lang });
+        track({ e: "dialog", app: appId, lang: state.lang });
       }
     });
   }

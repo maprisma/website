@@ -88,8 +88,8 @@ if ($lockFp !== false) {
 
 // Known Maprisma catalog repositories (fallback & release check targets)
 $defaultSlugs = [
-    'maprisma/ai-monitor',
     'maprisma/maprisma',
+    'maprisma/ai-monitor',
     'maprisma/playground',
     'maprisma/llm-monitor',
     'maprisma/dictation',
@@ -282,12 +282,43 @@ if ($orgRes['status'] === 403 || $orgRes['status'] === 429) {
     }
 }
 
-// 2. Fetch latest release tag for each repository in parallel
+// Windows and Linux builds can ship on different tags. Keep the newest
+// stable release plus the first usable asset group for each missing OS.
+function platformRelease(array $history): ?array {
+    $stable = array_filter($history, static fn($r) =>
+        is_array($r) && empty($r['draft']) && empty($r['prerelease']) && !empty($r['tag_name']));
+    usort($stable, static fn($a, $b) => strcmp($b['published_at'] ?? '', $a['published_at'] ?? ''));
+    if (!$stable) return null;
+    $result = $stable[0];
+    $result['assets'] = [];
+    $found = [];
+    foreach ($stable as $index => $release) {
+        $current = [];
+        foreach ($release['assets'] ?? [] as $asset) {
+            $name = $asset['name'] ?? '';
+            $os = preg_match('/windows.*\.(exe|msi|zip)$/i', $name) ? 'windows'
+                : (preg_match('/\.(appimage|tar\.gz)$/i', $name) && !preg_match('/win|macos|darwin/i', $name) ? 'linux' : '');
+            if ($index && (!$os || isset($found[$os]))) continue;
+            $asset['releaseTag'] = $release['tag_name'];
+            $result['assets'][] = $asset;
+            if ($os) $current[$os] = true;
+        }
+        $found += $current;
+        if (count($found) === 2) break;
+    }
+    return $result;
+}
+
+$dualPlatformSlugs = ['maprisma/maprisma', 'maprisma/ai-monitor', 'maprisma/llm-monitor', 'maprisma/hue-lights', 'maprisma/wlan-monitor', 'maprisma/bluetooth-monitor', 'maprisma/chords', 'maprisma/radio', 'maprisma/mail', 'maprisma/settings', 'maprisma/presets'];
+
+// Fetch recent releases in parallel, reusing the existing ETag cache.
 if (!$rateLimited) {
     $releaseUrls = [];
     foreach ($slugsToCheck as $slug) {
         if (preg_match('#^maprisma/[A-Za-z0-9._-]+$#', $slug)) {
-            $releaseUrls[$slug] = "https://api.github.com/repos/{$slug}/releases/latest";
+            $path = in_array($slug, $dualPlatformSlugs, true)
+                ? 'releases?per_page=30' : 'releases/latest';
+            $releaseUrls[$slug] = "https://api.github.com/repos/{$slug}/{$path}";
         }
     }
 
@@ -296,6 +327,9 @@ if (!$rateLimited) {
         if ($res['status'] === 403 || $res['status'] === 429) {
             $rateLimited = true;
             break;
+        }
+        if ($res['status'] === 200 && is_array($res['data']) && isset($res['data'][0])) {
+            $res['data'] = platformRelease($res['data']);
         }
         if ($res['status'] === 200 && is_array($res['data']) && !empty($res['data']['tag_name'])) {
             $tag = (string) $res['data']['tag_name'];
@@ -316,6 +350,7 @@ if (!$rateLimited) {
             } elseif (!empty($res['data']['html_url'])) {
                 $reposMeta[$slug]['releaseUrl'] = (string) $res['data']['html_url'];
             }
+            $reposMeta[$slug]['assets'] = [];
             if (!empty($res['data']['assets']) && is_array($res['data']['assets'])) {
                 $assetsOut = [];
                 foreach ($res['data']['assets'] as $asset) {
@@ -323,6 +358,7 @@ if (!$rateLimited) {
                         continue;
                     }
                     $entry = [
+                        'tag' => (string) ($asset['releaseTag'] ?? $tag),
                         'name' => (string) $asset['name'],
                         'size' => isset($asset['size']) ? (int) $asset['size'] : 0,
                         'url'  => (string) $asset['browser_download_url'],

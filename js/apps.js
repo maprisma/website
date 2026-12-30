@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:fd4b7889d1d3)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:f28e902e0814)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -9,11 +9,8 @@ window.MAPRISMA_SITE = {
   "pageSize": 6,
   "layoutStyle": "classic",
   "motion": "subtle",
-  "heroAppId": "ai-monitor",
-  "heroScreenshot": "assets/screenshots/ai-monitor-history.webp",
-  "heroScreenshotWindows": "assets/screenshots/ai-monitor-win-map.webp",
-  "heroCaptionTextWindows": "AI Journal · Agent map",
-  "heroCaptionTextWindows_de": "AI Journal · Agentenkarte",
+  "heroAppId": "maprisma",
+  "heroScreenshot": "assets/screenshots/maprisma-map.webp",
   "categories": [
     {
       "id": "all",
@@ -49,6 +46,106 @@ window.MAPRISMA_SITE = {
 };
 
 window.MAPRISMA_APPS = [
+  {
+    "id": "maprisma",
+    "name": "Maprisma",
+    "version": "v2.3.0",
+    "repoSlug": "maprisma/maprisma",
+    "tagline": "Connect AI coding agents to local models and MCP servers on an interactive map.",
+    "tagline_de": "Verbinde KI-Agenten auf einer interaktiven Karte mit lokalen Modellen und MCP-Servern.",
+    "description": "See which tools each coding agent can use without opening separate configuration files. Draw a connection, review the change and confirm it. Undo it if you change your mind.",
+    "description_de": "Sieh direkt, welche Werkzeuge jeder KI-Agent nutzen kann, ohne einzelne Konfigurationsdateien zu öffnen. Ziehe eine Verbindung, prüfe die Änderung und bestätige sie. Du kannst sie wieder rückgängig machen.",
+    "category": "ai",
+    "categoryLabel": "AI & Agents",
+    "categoryLabel_de": "KI & Agenten",
+    "featured": true,
+    "tech": "Flutter · Dart",
+    "desktops": [
+      "COSMIC",
+      "KDE Plasma",
+      "Hyprland",
+      "Linux",
+      "Windows",
+      "GNOME"
+    ],
+    "icon": "assets/icons/maprisma.svg",
+    "github": "https://github.com/maprisma/maprisma",
+    "releases": "https://github.com/maprisma/maprisma/releases",
+    "installCmd": "# Download the latest release archive from GitHub Releases, verify & install:\nsha256sum -c maprisma-*-x86_64.tar.gz.sha256\ntar -xzf maprisma-*-x86_64.tar.gz && cd maprisma-*\n./install.sh",
+    "highlights": [
+      "Check how much of your usage limit is left before starting a task.",
+      "Choose a local model and adjust its context to fit your GPU memory.",
+      "Find missing tools and see how to fix setup problems.",
+      "Review what each agent can do without asking permission.",
+      "Run agents in separate Git worktrees to keep changes apart."
+    ],
+    "highlights_de": [
+      "Prüfe vor dem Start, wie viel von deinem Nutzungslimit übrig ist.",
+      "Wähle ein lokales Modell und passe den Kontext an deinen Grafikspeicher an.",
+      "Finde fehlende Werkzeuge und erfahre, wie du Einrichtungsprobleme behebst.",
+      "Prüfe, was jeder Agent ohne Rückfrage tun darf.",
+      "Trenne Änderungen durch eigene Git-Worktrees für einzelne Agenten."
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/maprisma-projects-tab-v3.webp",
+        "caption": "The Projects tab showing Needs permission, worktree & budget status next to AI Map",
+        "caption_de": "Der Projekte-Tab mit Status „Berechtigung nötig“, Worktree- und Budget-Überblick neben der KI-Karte"
+      },
+      {
+        "src": "assets/screenshots/maprisma-project-center-v3.webp",
+        "caption": "AI Project Center: live ACP permission brokering (Allow once, Allow for run, Deny)",
+        "caption_de": "AI Project Center: Live-ACP-Berechtigungssteuerung (Einmal erlauben, Für Lauf erlauben, Ablehnen)"
+      },
+      {
+        "src": "assets/screenshots/maprisma-acp-details-v3.webp",
+        "caption": "Agent Details: ACP readiness badge and detected editor clients (Zed, Neovim, VS Code)",
+        "caption_de": "Agenten-Details: ACP-Status-Badge und erkannte Editor-Clients (Zed, Neovim, VS Code)"
+      },
+      {
+        "src": "assets/screenshots/maprisma-map.webp",
+        "caption": "Visual map connecting MCP servers, coding agents, providers, and local models",
+        "caption_de": "Visuelle Karte für MCP-Server, Coding-Agenten, Anbieter und lokale Modelle"
+      },
+      {
+        "src": "assets/screenshots/maprisma-demo.gif",
+        "caption": "Animated demo: wire an agent to a local LLM, model, MCP server, and skill folder",
+        "caption_de": "Animierte Demo: Agent per Linie mit lokalem LLM, Modell, MCP-Server und Skills verbinden"
+      },
+      {
+        "src": "assets/screenshots/maprisma-connect.webp",
+        "caption": "Preview every connection before applying, with one-click Undo",
+        "caption_de": "Jede Änderung vorab prüfen und jederzeit mit einem Klick rückgängig machen"
+      },
+      {
+        "src": "assets/screenshots/maprisma-ask-ai.webp",
+        "caption": "Ask AI assistant: configure MCP servers and skills through reviewed proposals",
+        "caption_de": "Ask-AI-Assistent: MCP-Server und Skills über geprüfte Vorschläge einrichten"
+      }
+    ],
+    "windowsScreenshots": [
+      {
+        "src": "assets/screenshots/maprisma-win-map.webp",
+        "caption": "Windows x64 AI Map — visual workspace for connecting coding agents, local LLM providers, MCP servers, and models",
+        "caption_de": "Windows-x64-KI-Karte — visueller Arbeitsbereich für Coding-Agenten, lokale LLM-Anbieter, MCP-Server und Modelle"
+      },
+      {
+        "src": "assets/screenshots/maprisma-win-projects.webp",
+        "caption": "Windows x64 Projects — filterable project board with Cards/Phases views, status pills, and + New project flow",
+        "caption_de": "Windows-x64-Projekte — filterbare Projektübersicht mit Karten-/Phasenansicht, Status-Tags und + Neues Projekt"
+      },
+      {
+        "src": "assets/screenshots/maprisma-win-askai.webp",
+        "caption": "Windows x64 Ask AI — built-in assistant overlay for hardware-matched local model and setup guidance",
+        "caption_de": "Windows-x64-Ask-AI — integrierter Assistent für passende lokale Modelle und Einrichtungshilfe"
+      },
+      {
+        "src": "assets/screenshots/maprisma-win-agents.webp",
+        "caption": "Windows x64 Agents & Add-ons — signed add-on discovery and local installation directly on Windows",
+        "caption_de": "Windows-x64-Agenten & Add-ons — signierte Add-on-Erkennung und lokale Installation direkt unter Windows"
+      }
+    ]
+  },
   {
     "id": "ai-monitor",
     "name": "Maprisma AI Journal",
@@ -129,110 +226,6 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/ai-monitor-win-settings.webp",
         "caption": "Windows x64 Settings — language, Everyday/Developer mode, App skin, history retention & assistant access controls",
         "caption_de": "Windows-x64-Einstellungen — Sprache, Alltags-/Entwicklermodus, App-Skin, Verlaufsdauer & Assistenten-Freigaben"
-      }
-    ]
-  },
-  {
-    "id": "maprisma",
-    "name": "Maprisma",
-    "version": "v2.3.0",
-    "repoSlug": "maprisma/maprisma",
-    "tagline": "See which AI agents, local models and MCP servers work together on an interactive map.",
-    "tagline_de": "Sieh auf einer interaktiven Karte, welche KI-Agenten, lokalen Modelle und MCP-Server zusammenarbeiten.",
-    "description": "See, connect and put to work your entire local and cloud AI setup. Draw a line to wire coding agents (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) to local LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP servers, and skill folders — with read-only Agent Client Protocol (ACP) readiness & editor client detection across Zed, Neovim, JetBrains, VS Code, and Cursor. Plan and run projects in the AI Project Center with isolated per-run Git worktrees, cross-agent USD budgets, interactive ACP live permission brokering architecture, SHA-256 verified installs, security checks, and full Undo.",
-    "description_de": "Sieh, verbinde und nutze dein gesamtes lokales und Cloud-KI-Setup. Ziehe eine Linie, um Coding-Agenten (Claude Code, Codex, Copilot, Gemini, Antigravity, OpenCode, Pi) mit lokalen LLMs (llama.cpp, Ollama, LM Studio, vLLM), MCP-Servern und Skill-Ordnern zu verknüpfen — inklusive reiner Lese-Erkennung für Agent Client Protocol (ACP) und konfigurierte Editor-Clients wie Zed, Neovim, JetBrains, VS Code und Cursor. Plane und starte Projekte im AI Project Center mit isolierten Git-Worktrees pro Lauf, Budget-Limits in USD, interaktiver ACP-Live-Berechtigungssteuerung, SHA-256-geprüften Installationen, Sicherheitscheck und vollem Undo.",
-    "category": "ai",
-    "categoryLabel": "AI & Agents",
-    "categoryLabel_de": "KI & Agenten",
-    "featured": true,
-    "tech": "Flutter · Dart",
-    "desktops": [
-      "COSMIC",
-      "KDE Plasma",
-      "Hyprland",
-      "Linux",
-      "Windows",
-      "GNOME"
-    ],
-    "icon": "assets/icons/maprisma.svg",
-    "github": "https://github.com/maprisma/maprisma",
-    "releases": "https://github.com/maprisma/maprisma/releases",
-    "installCmd": "# Download the latest release archive from GitHub Releases, verify & install:\nsha256sum -c maprisma-*-x86_64.tar.gz.sha256\ntar -xzf maprisma-*-x86_64.tar.gz && cd maprisma-*\n./install.sh",
-    "highlights": [
-      "New in 2.3.0: Agent Client Protocol (ACP) readiness & editor client detection (Zed, Neovim, JetBrains, VS Code, Cursor) plus hardened live permission broker architecture",
-      "New in 2.3.0: per-run isolated Git worktrees, cross-agent USD budgets, and modal keyboard & WCAG accessibility improvements",
-      "AI Project Center: plan & run projects with a team of agents on a schedule or interactively, approved by you",
-      "Draw-to-connect 2D/3D map with live preview & Undo",
-      "Live agent activity reports & opt-in local activity log (TXT/JSON/MCP)",
-      "SHA-256 verified local LLM downloads & per-agent security check",
-      "Available as Linux tarball & AppImage, plus Windows (x64)"
-    ],
-    "highlights_de": [
-      "Neu in 2.3.0: Erkennung für Agent Client Protocol (ACP) und Editor-Clients (Zed, Neovim, JetBrains, VS Code, Cursor) sowie gehärtete Live-Berechtigungssteuerung",
-      "Neu in 2.3.0: isolierte Git-Worktrees pro Lauf, projektweite USD-Budgets und Verbesserungen bei Fokusführung & WCAG-Barrierefreiheit",
-      "AI Project Center: Projekte mit einem Agenten-Team nach Zeitplan oder interaktiv planen & ausführen, mit deiner Freigabe",
-      "Verbinden per Linie auf der 2D-/3D-Karte mit Vorschau & Undo",
-      "Live-Aktivitätsberichte & optionales lokales Aktivitätsprotokoll (TXT/JSON/MCP)",
-      "SHA-256-geprüfte lokale LLM-Downloads & Sicherheitscheck pro Agent",
-      "Verfügbar als Linux-Archiv & AppImage sowie für Windows (x64)"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/maprisma-projects-tab-v3.webp",
-        "caption": "The Projects tab showing Needs permission, worktree & budget status next to AI Map",
-        "caption_de": "Der Projekte-Tab mit Status „Berechtigung nötig“, Worktree- und Budget-Überblick neben der KI-Karte"
-      },
-      {
-        "src": "assets/screenshots/maprisma-project-center-v3.webp",
-        "caption": "AI Project Center: live ACP permission brokering (Allow once, Allow for run, Deny)",
-        "caption_de": "AI Project Center: Live-ACP-Berechtigungssteuerung (Einmal erlauben, Für Lauf erlauben, Ablehnen)"
-      },
-      {
-        "src": "assets/screenshots/maprisma-acp-details-v3.webp",
-        "caption": "Agent Details: ACP readiness badge and detected editor clients (Zed, Neovim, VS Code)",
-        "caption_de": "Agenten-Details: ACP-Status-Badge und erkannte Editor-Clients (Zed, Neovim, VS Code)"
-      },
-      {
-        "src": "assets/screenshots/maprisma-map.webp",
-        "caption": "Visual map connecting MCP servers, coding agents, providers, and local models",
-        "caption_de": "Visuelle Karte für MCP-Server, Coding-Agenten, Anbieter und lokale Modelle"
-      },
-      {
-        "src": "assets/screenshots/maprisma-demo.gif",
-        "caption": "Animated demo: wire an agent to a local LLM, model, MCP server, and skill folder",
-        "caption_de": "Animierte Demo: Agent per Linie mit lokalem LLM, Modell, MCP-Server und Skills verbinden"
-      },
-      {
-        "src": "assets/screenshots/maprisma-connect.webp",
-        "caption": "Preview every connection before applying, with one-click Undo",
-        "caption_de": "Jede Änderung vorab prüfen und jederzeit mit einem Klick rückgängig machen"
-      },
-      {
-        "src": "assets/screenshots/maprisma-ask-ai.webp",
-        "caption": "Ask AI assistant: configure MCP servers and skills through reviewed proposals",
-        "caption_de": "Ask-AI-Assistent: MCP-Server und Skills über geprüfte Vorschläge einrichten"
-      }
-    ],
-    "windowsScreenshots": [
-      {
-        "src": "assets/screenshots/maprisma-win-map.webp",
-        "caption": "Windows x64 AI Map — visual workspace for connecting coding agents, local LLM providers, MCP servers, and models",
-        "caption_de": "Windows-x64-KI-Karte — visueller Arbeitsbereich für Coding-Agenten, lokale LLM-Anbieter, MCP-Server und Modelle"
-      },
-      {
-        "src": "assets/screenshots/maprisma-win-projects.webp",
-        "caption": "Windows x64 Projects — filterable project board with Cards/Phases views, status pills, and + New project flow",
-        "caption_de": "Windows-x64-Projekte — filterbare Projektübersicht mit Karten-/Phasenansicht, Status-Tags und + Neues Projekt"
-      },
-      {
-        "src": "assets/screenshots/maprisma-win-askai.webp",
-        "caption": "Windows x64 Ask AI — built-in assistant overlay for hardware-matched local model and setup guidance",
-        "caption_de": "Windows-x64-Ask-AI — integrierter Assistent für passende lokale Modelle und Einrichtungshilfe"
-      },
-      {
-        "src": "assets/screenshots/maprisma-win-agents.webp",
-        "caption": "Windows x64 Agents & Add-ons — signed add-on discovery and local installation directly on Windows",
-        "caption_de": "Windows-x64-Agenten & Add-ons — signierte Add-on-Erkennung und lokale Installation direkt unter Windows"
       }
     ]
   },
@@ -890,10 +883,10 @@ window.MAPRISMA_APPS = [
     "name": "Maprisma Settings",
     "version": "v0.24.2",
     "repoSlug": "maprisma/settings",
-    "tagline": "Manage Maprisma apps on Linux and Windows, and bring Omarchy colors and wallpapers to your Windows desktop.",
-    "tagline_de": "Verwalte Maprisma-Apps unter Linux und Windows und nutze Omarchy-Farben und -Hintergrundbilder auf deinem Windows-Desktop.",
-    "description": "In the Windows preview, create and edit workspace layouts in Settings and apply them to open windows without installing Maprisma Presets. The Apps page lists installed Windows software and lets you manage keyboard shortcuts for apps you can launch. On Windows, browse Omarchy themes by name, preview their palettes and wallpapers, and download a theme to your library. Choose which parts to apply, including the wallpaper, light or dark mode and window accents. Settings also manages Maprisma app installs and updates with backups, tray icons, launch hotkeys and shortcuts. The Windows overview shows CPU, memory and storage, with controls for audio, displays, input and power plans. On Linux, manage apps and desktop shortcuts across COSMIC, KDE Plasma, Hyprland and GNOME, customize the sidebar and app skins, and arrange displays on Hyprland.",
-    "description_de": "In der Windows-Vorschau lassen sich Fensterlayouts direkt in Settings erstellen, bearbeiten und auf offene Fenster anwenden. Eine separate Installation von Maprisma Presets ist dafür nicht erforderlich. Unter Apps findest du installierte Windows-Programme und kannst Tastenkombinationen für startbare Apps verwalten. Unter Windows kannst du Omarchy-Themes nach Namen suchen, Farbpaletten und Hintergrundbilder ansehen und Themes in deine Bibliothek laden. Wähle aus, was du anwenden möchtest, etwa Hintergrundbild, Hell- oder Dunkelmodus und Fensterakzente. In Settings verwaltest du außerdem Maprisma-Apps, Updates mit Sicherungskopien, Tray-Icons, Start-Tastenkürzel und Verknüpfungen. Die Windows-Übersicht zeigt CPU, Arbeitsspeicher und Laufwerke. Dazu kommen Einstellungen für Audio, Anzeige, Eingabe und Energiesparpläne. Unter Linux verwaltest du Apps und Desktop-Tastenkürzel für COSMIC, KDE Plasma, Hyprland und GNOME, passt Seitenleiste und App-Skins an und ordnest unter Hyprland Bildschirme an.",
+    "tagline": "Manage Maprisma apps on Linux and Windows, and bring colors and wallpapers to your Windows desktop.",
+    "tagline_de": "Verwalte Maprisma-Apps unter Linux und Windows und nutze Farben und Hintergrundbilder auf deinem Windows-Desktop.",
+    "description": "In the Windows preview, create and edit workspace layouts in Settings and apply them to open windows without installing Maprisma Presets. The Apps page lists installed Windows software and lets you manage keyboard shortcuts for apps you can launch. On Windows, browse themes by name, preview their palettes and wallpapers, and download a theme to your library. Choose which parts to apply, including the wallpaper, light or dark mode and window accents. Settings also manages Maprisma app installs and updates with backups, tray icons, launch hotkeys and shortcuts. The Windows overview shows CPU, memory and storage, with controls for audio, displays, input and power plans. On Linux, manage apps and desktop shortcuts across COSMIC, KDE Plasma, Hyprland and GNOME, customize the sidebar and app skins, and arrange displays on Hyprland.",
+    "description_de": "In der Windows-Vorschau lassen sich Fensterlayouts direkt in Settings erstellen, bearbeiten und auf offene Fenster anwenden. Eine separate Installation von Maprisma Presets ist dafür nicht erforderlich. Unter Apps findest du installierte Windows-Programme und kannst Tastenkombinationen für startbare Apps verwalten. Unter Windows kannst du Themes nach Namen suchen, Farbpaletten und Hintergrundbilder ansehen und Themes in deine Bibliothek laden. Wähle aus, was du anwenden möchtest, etwa Hintergrundbild, Hell- oder Dunkelmodus und Fensterakzente. In Settings verwaltest du außerdem Maprisma-Apps, Updates mit Sicherungskopien, Tray-Icons, Start-Tastenkürzel und Verknüpfungen. Die Windows-Übersicht zeigt CPU, Arbeitsspeicher und Laufwerke. Dazu kommen Einstellungen für Audio, Anzeige, Eingabe und Energiesparpläne. Unter Linux verwaltest du Apps und Desktop-Tastenkürzel für COSMIC, KDE Plasma, Hyprland und GNOME, passt Seitenleiste und App-Skins an und ordnest unter Hyprland Bildschirme an.",
     "category": "desktop",
     "categoryLabel": "Desktop & System",
     "categoryLabel_de": "Desktop & System",
@@ -912,14 +905,14 @@ window.MAPRISMA_APPS = [
     "releases": "https://github.com/maprisma/settings/releases",
     "installCmd": "# AppImage from GitHub Releases (github.com/maprisma/settings/releases):\nsha256sum -c Maprisma-Settings-*-x86_64.AppImage.sha256\nchmod +x Maprisma-Settings-*-x86_64.AppImage\n./Maprisma-Settings-*-x86_64.AppImage\n# Or from source, with bar icon and desktop integration:\ngit clone https://github.com/maprisma/settings.git maprisma-settings\ncd maprisma-settings\n./tools/install-local",
     "highlights": [
-      "Browse Omarchy palettes and wallpapers, import a local theme folder and choose which Windows appearance settings to apply",
+      "Browse palettes and wallpapers, import a local theme folder and choose which Windows appearance settings to apply",
       "Native Windows (x64) control hub: install, batch-update with backups, remove & launch portable Maprisma Windows apps",
       "Independent Windows system tray icons with themed menus, sign-in autostart, global launch hotkeys & Start menu/Desktop shortcuts",
       "Windows Overview dashboard, per-device audio & microphone sliders, display/input tuning, power plans & Windows Settings quick links",
       "Linux desktop hub (COSMIC, KDE Plasma, Hyprland, GNOME): Display arrangement canvas, Storage Overview, unified Shortcuts, App Skins & bar icons"
     ],
     "highlights_de": [
-      "Omarchy-Farbpaletten und Hintergrundbilder durchsuchen, lokale Theme-Ordner importieren und die gewünschten Windows-Designoptionen auswählen",
+      "Farbpaletten und Hintergrundbilder durchsuchen, lokale Theme-Ordner importieren und die gewünschten Windows-Designoptionen auswählen",
       "Native Windows-x64-Steuerzentrale: portable Maprisma-Windows-Apps installieren, im Stapel samt Backups aktualisieren, entfernen & starten",
       "Eigenständige Windows-Tray-Icons mit passenden Menüs, Autostart beim Anmelden, globalen Start-Hotkeys sowie Startmenü-/Desktop-Verknüpfungen",
       "Windows-Übersicht, Audio-/Mikrofonregler pro Gerät, Anzeige-/Eingabe-Optionen, Energiepläne & Direktlinks zu Windows-Einstellungen",
@@ -960,8 +953,8 @@ window.MAPRISMA_APPS = [
       },
       {
         "src": "assets/screenshots/settings-win-omarchy-discovery.webp",
-        "caption": "Omarchy discovery on Windows · Compare palettes, filter light or dark themes, then download a theme or apply it immediately.",
-        "caption_de": "Omarchy-Themes unter Windows · Farbpaletten vergleichen, nach hellen oder dunklen Themes filtern und Themes herunterladen oder sofort anwenden."
+        "caption": "Theme browser on Windows · Compare palettes, filter light or dark themes, then download a theme or apply it immediately.",
+        "caption_de": "Themes unter Windows · Farbpaletten vergleichen, nach hellen oder dunklen Themes filtern und Themes herunterladen oder sofort anwenden."
       },
       {
         "src": "assets/screenshots/settings-win-overview.webp",

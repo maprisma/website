@@ -1652,3 +1652,21 @@ body:has(.modal-backdrop.open) { overflow: hidden; }
   .toolbar-meta { gap: .3rem; }
   .lb-head-left { flex-wrap: wrap; }
 }
+
+/* Flagship overview */
+.hero .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
+.hero h1 span { display: block; }
+.hero .hero-showcase { display: block; width: 100%; }
+.hero .hero-showcase img { width: 100%; height: auto; max-height: 390px; }
+.hero-benefits { padding: 0; list-style: none; margin: 1rem 0 1.3rem; line-height: 1.65; }
+.hero-benefits li::before { content: "✓"; color: var(--accent-cyan); margin-right: .55rem; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.hero-actions a { color: #b7c8db; font-size: .88rem; }
+.hero-actions .download { background: #81ecdf; color: #092237; font-weight: 700; padding: .8rem 1rem; border-radius: .6rem; text-decoration: none; }
+.hero-actions .download:hover { background: white; }
+@media (max-width: 860px) {
+  .hero-lines { opacity: .22; }
+  .hero-benefits li { display: flex; }
+  .hero .hero-grid { grid-template-columns: minmax(0,1fr); gap: 1.3rem; }
+  .hero .hero-showcase { max-width: 530px; justify-self: center; }
+}

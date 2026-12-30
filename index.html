@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Maprisma — Local-First AI Agents, MCP &amp; Linux / Windows Desktop Suite</title>
+  <title>Maprisma — Connect AI agents, local models and MCP servers</title>
   <meta
     name="description"
     content="Maprisma is an open-source suite of local-first AI agent tools, MCP server workflows, and native desktop utilities for Linux (Hyprland, COSMIC, KDE Plasma, GNOME) and Windows (x64)."
@@ -13,12 +13,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Maprisma" />
   <meta property="og:url" content="https://maprisma.com/" />
-  <meta property="og:title" content="Maprisma — Local-First AI Agents, MCP &amp; Linux / Windows Desktop Suite" />
+  <meta property="og:title" content="Maprisma — Connect AI agents, local models and MCP servers" />
   <meta
     property="og:description"
     content="Maprisma is an open-source suite of local-first AI agent tools, MCP server workflows, and native desktop utilities for Linux (Hyprland, COSMIC, KDE Plasma, GNOME) and Windows (x64)."
   />
-  <meta property="og:image" content="https://maprisma.com/assets/screenshots/ai-monitor-history.webp" />
+  <meta property="og:image" content="https://maprisma.com/assets/screenshots/maprisma-map.webp" />
   <meta property="og:image:type" content="image/webp" />
   <meta property="og:image:width" content="1400" />
   <meta property="og:image:height" content="720" />
@@ -26,12 +26,12 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="de_DE" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Maprisma — Local-First AI Agents, MCP &amp; Linux / Windows Desktop Suite" />
+  <meta name="twitter:title" content="Maprisma — Connect AI agents, local models and MCP servers" />
   <meta
     name="twitter:description"
     content="Maprisma is an open-source suite of local-first AI agent tools, MCP server workflows, and native desktop utilities for Linux (Hyprland, COSMIC, KDE Plasma, GNOME) and Windows (x64)."
   />
-  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/ai-monitor-history.webp" />
+  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/maprisma-map.webp" />
   <meta name="twitter:image:alt" content="Maprisma visual map connecting coding agents, local LLMs, MCP servers, and models" />
   <!-- netcup-control:seo-jsonld:start -->
   <script type="application/ld+json">
@@ -54,7 +54,7 @@
           },
           "sameAs": [
             "https://github.com/maprisma",
-            "https://github.com/maprisma/ai-monitor",
+            "https://github.com/maprisma/maprisma",
             "https://github.com/maprisma/website"
           ]
         },
@@ -64,7 +64,7 @@
           "name": "Maprisma",
           "alternateName": "Maprisma Apps",
           "url": "https://maprisma.com/",
-          "description": "An Omarchy-style open-source desktop suite built on CachyOS for Linux (Hyprland, COSMIC, KDE, GNOME) and Windows — local-first AI agents, MCP tools & native apps.",
+          "description": "An open-source desktop suite for Windows and Linux — local-first AI agents, MCP tools & native apps.",
           "inLanguage": [
             "en",
             "de"
@@ -79,22 +79,22 @@
         },
         {
           "@type": "SoftwareApplication",
-          "@id": "https://maprisma.com/#app-ai-monitor",
-          "name": "Maprisma AI Journal",
+          "@id": "https://maprisma.com/#app-maprisma",
+          "name": "Maprisma",
           "applicationCategory": "DeveloperApplication",
+          "applicationSubCategory": "Local-First AI Agent & MCP Server Orchestration",
           "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-          "softwareVersion": "0.3.8",
           "license": "https://opensource.org/licenses/MIT",
           "url": "https://maprisma.com/",
-          "downloadUrl": "https://github.com/maprisma/ai-monitor/releases",
-          "codeRepository": "https://github.com/maprisma/ai-monitor",
-          "screenshot": "https://maprisma.com/assets/screenshots/ai-monitor-history.webp",
-          "description": "A standalone Linux and Windows desktop journal and MCP server for your AI assistants (Claude Code, Antigravity, Pi, Gemini CLI, OpenCode, Codex, Goose, Copilot CLI, and LM Studio). Connect agents by dragging them onto the live Map with green data-reception indicators, log browser AIs with Quick Note & backdating, edit or delete finished entries safely, drill into exact calendar days with multi-lane Task Spans, switch Stats between Time, Tokens, and Cost (with per-agent opt-out and Pi/Claude session log import), opt in to transparent Energy & Water scenario estimates with primary sources, and inspect startup Rules, Skills, and MCP tools in the read-only Analyze tab.",
+          "downloadUrl": "https://github.com/maprisma/maprisma/releases",
+          "codeRepository": "https://github.com/maprisma/maprisma",
+          "screenshot": "https://maprisma.com/assets/screenshots/maprisma-map.webp",
+          "description": "See which tools each coding agent can use without opening separate configuration files. Draw a connection, review the change and confirm it. Undo it if you change your mind.",
           "author": {
             "@id": "https://maprisma.com/#organization"
           },
           "sameAs": [
-            "https://github.com/maprisma/ai-monitor",
+            "https://github.com/maprisma/maprisma",
             "https://github.com/maprisma"
           ],
           "offers": {
@@ -103,10 +103,11 @@
             "priceCurrency": "EUR"
           },
           "featureList": [
-            "See which agents are sending updates, review work by day and edit or delete finished entries.",
-            "Optional per-agent token collection (plus Pi & Claude session log import) and unified Time / Tokens / Cost Stats chart",
-            "Opt-in Energy & Water scenario estimates in Developer mode with primary sources, cache-overlap caveats & JSON factor updates",
-            "Linux & Windows support, Everyday / Developer modes, read-only Analyze tab, 8 languages, and zero network calls"
+            "Check how much of your usage limit is left before starting a task.",
+            "Choose a local model and adjust its context to fit your GPU memory.",
+            "Find missing tools and see how to fix setup problems.",
+            "Review what each agent can do without asking permission.",
+            "Run agents in separate Git worktrees to keep changes apart."
           ]
         },
         {
@@ -119,7 +120,7 @@
               "@type": "ListItem",
               "position": 1,
               "item": {
-                "@id": "https://maprisma.com/#app-ai-monitor"
+                "@id": "https://maprisma.com/#app-maprisma"
               }
             },
             {
@@ -127,13 +128,12 @@
               "position": 2,
               "item": {
                 "@type": "SoftwareApplication",
-                "name": "Maprisma",
+                "name": "Maprisma AI Journal",
                 "applicationCategory": "DeveloperApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "2.3.0",
-                "url": "https://maprisma.com/apps/maprisma/",
-                "codeRepository": "https://github.com/maprisma/maprisma",
-                "sameAs": "https://github.com/maprisma/maprisma",
+                "url": "https://maprisma.com/apps/ai-monitor/",
+                "codeRepository": "https://github.com/maprisma/ai-monitor",
+                "sameAs": "https://github.com/maprisma/ai-monitor",
                 "offers": {
                   "@type": "Offer",
                   "price": "0",
@@ -149,7 +149,6 @@
                 "name": "Maprisma Playground",
                 "applicationCategory": "DeveloperApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, GNOME)",
-                "softwareVersion": "0.3.1",
                 "url": "https://maprisma.com/apps/playground/",
                 "codeRepository": "https://github.com/maprisma/playground",
                 "sameAs": "https://github.com/maprisma/playground",
@@ -168,7 +167,6 @@
                 "name": "Maprisma LLM Monitor",
                 "applicationCategory": "DeveloperApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "0.2.0",
                 "url": "https://maprisma.com/apps/llm-monitor/",
                 "codeRepository": "https://github.com/maprisma/llm-monitor",
                 "sameAs": "https://github.com/maprisma/llm-monitor",
@@ -187,7 +185,6 @@
                 "name": "Maprisma Dictation",
                 "applicationCategory": "DeveloperApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland)",
-                "softwareVersion": "0.1.0",
                 "url": "https://maprisma.com/apps/dictation/",
                 "codeRepository": "https://github.com/maprisma/dictation",
                 "sameAs": "https://github.com/maprisma/dictation",
@@ -206,7 +203,6 @@
                 "name": "Maprisma Add-ons",
                 "applicationCategory": "DeveloperApplication",
                 "operatingSystem": "Linux",
-                "softwareVersion": "2.1.5",
                 "url": "https://maprisma.com/apps/addons/",
                 "codeRepository": "https://github.com/maprisma/maprisma-addons",
                 "sameAs": "https://github.com/maprisma/maprisma-addons",
@@ -225,7 +221,6 @@
                 "name": "Maprisma Lights",
                 "applicationCategory": "UtilitiesApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "0.6.1",
                 "url": "https://maprisma.com/apps/hue-lights/",
                 "codeRepository": "https://github.com/maprisma/hue-lights",
                 "sameAs": "https://github.com/maprisma/hue-lights",
@@ -244,7 +239,6 @@
                 "name": "Maprisma WLAN Monitor",
                 "applicationCategory": "UtilitiesApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "0.2.0",
                 "url": "https://maprisma.com/apps/wlan-monitor/",
                 "codeRepository": "https://github.com/maprisma/wlan-monitor",
                 "sameAs": "https://github.com/maprisma/wlan-monitor",
@@ -263,7 +257,6 @@
                 "name": "Maprisma Bluetooth Monitor",
                 "applicationCategory": "UtilitiesApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "0.2.0",
                 "url": "https://maprisma.com/apps/bluetooth-monitor/",
                 "codeRepository": "https://github.com/maprisma/bluetooth-monitor",
                 "sameAs": "https://github.com/maprisma/bluetooth-monitor",
@@ -282,7 +275,6 @@
                 "name": "Maprisma Chords",
                 "applicationCategory": "MultimediaApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "1.7.24",
                 "url": "https://maprisma.com/apps/chords/",
                 "codeRepository": "https://github.com/maprisma/chords",
                 "sameAs": "https://github.com/maprisma/chords",
@@ -301,7 +293,6 @@
                 "name": "Maprisma Radio",
                 "applicationCategory": "MultimediaApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "0.12.0",
                 "url": "https://maprisma.com/apps/radio/",
                 "codeRepository": "https://github.com/maprisma/radio",
                 "sameAs": "https://github.com/maprisma/radio",
@@ -320,7 +311,6 @@
                 "name": "Maprisma Mail",
                 "applicationCategory": "MultimediaApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "0.11.7",
                 "url": "https://maprisma.com/apps/mail/",
                 "codeRepository": "https://github.com/maprisma/mail",
                 "sameAs": "https://github.com/maprisma/mail",
@@ -339,7 +329,6 @@
                 "name": "Maprisma Settings",
                 "applicationCategory": "UtilitiesApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME), Windows",
-                "softwareVersion": "0.24.2",
                 "url": "https://maprisma.com/apps/settings/",
                 "codeRepository": "https://github.com/maprisma/settings",
                 "sameAs": "https://github.com/maprisma/settings",
@@ -358,7 +347,6 @@
                 "name": "Maprisma Presets",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "operatingSystem": "Windows",
-                "softwareVersion": "0.1.0",
                 "url": "https://maprisma.com/apps/presets/",
                 "codeRepository": "https://github.com/maprisma/presets",
                 "sameAs": "https://github.com/maprisma/presets",
@@ -377,7 +365,6 @@
                 "name": "Maprisma Theme",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME)",
-                "softwareVersion": "0.6.2",
                 "url": "https://maprisma.com/apps/theme/",
                 "codeRepository": "https://github.com/maprisma/theme",
                 "sameAs": "https://github.com/maprisma/theme",
@@ -396,7 +383,6 @@
                 "name": "Maprisma Launcher",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland)",
-                "softwareVersion": "0.4.1",
                 "url": "https://maprisma.com/apps/launcher/",
                 "codeRepository": "https://github.com/maprisma/launcher",
                 "sameAs": "https://github.com/maprisma/launcher",
@@ -415,7 +401,6 @@
                 "name": "Maprisma Screenshot",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland, GNOME)",
-                "softwareVersion": "0.1.0",
                 "url": "https://maprisma.com/apps/screenshot/",
                 "codeRepository": "https://github.com/maprisma/screenshot",
                 "sameAs": "https://github.com/maprisma/screenshot",
@@ -434,7 +419,6 @@
                 "name": "Maprisma Notifier",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "operatingSystem": "Linux (COSMIC, KDE Plasma, Hyprland)",
-                "softwareVersion": "0.1.0",
                 "url": "https://maprisma.com/apps/notifier/",
                 "codeRepository": "https://github.com/maprisma/notifier",
                 "sameAs": "https://github.com/maprisma/notifier",
@@ -453,7 +437,6 @@
                 "name": "Maprisma Shell",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "operatingSystem": "Linux (Hyprland)",
-                "softwareVersion": "1.0",
                 "url": "https://maprisma.com/apps/shell/",
                 "codeRepository": "https://github.com/maprisma/shell",
                 "sameAs": "https://github.com/maprisma/shell",
@@ -472,7 +455,6 @@
                 "name": "Maprisma Icons",
                 "applicationCategory": "DesktopEnhancementApplication",
                 "operatingSystem": "Linux (KDE Plasma)",
-                "softwareVersion": "1.0",
                 "url": "https://maprisma.com/apps/icons/",
                 "codeRepository": "https://github.com/maprisma/icons",
                 "sameAs": "https://github.com/maprisma/icons",
@@ -492,7 +474,7 @@
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#0a0e17" />
   <link rel="icon" type="image/svg+xml" href="assets/icons/maprisma.svg" />
-  <link rel="stylesheet" href="css/styles.css?v=20261225b" />
+  <link rel="stylesheet" href="css/styles.css?v=20261230a" />
   <!-- netcup-control:layout-css -->
   <style id="maprisma-motion-guard">
     html[data-motion="off"],
@@ -601,13 +583,22 @@
         <div>
           <div class="eyebrow">
             <span class="eyebrow-dot"></span>
-            <span data-i18n="eyebrow">Omarchy-style · CachyOS, Linux &amp; Windows</span>
+            <span data-i18n="eyebrow">Free and open source · Windows &amp; Linux</span>
           </div>
           <h1>
-            <span data-i18n="heroTitleLead">Apps for your </span>
-            <span class="gradient-text" data-i18n="heroTitleAccent">desktop.</span>
+            <span data-i18n="heroTitleLead">Your AI tools. </span>
+            <span class="gradient-text" data-i18n="heroTitleAccent">One interactive map.</span>
           </h1>
-          <p class="hero-lead" data-i18n="heroLead">An Omarchy-style desktop suite for CachyOS, any Linux (Hyprland, COSMIC, KDE, GNOME) &amp; Windows — local-first AI tools, device controls, and everyday apps.</p>
+          <p class="hero-lead" data-i18n="heroLead">Tired of switching between terminals and config files? Maprisma shows Claude Code, Codex, Ollama and your MCP servers together. Draw a line to connect them.</p>
+          <ul class="hero-benefits">
+            <li data-i18n="limits">Check agent usage limits and free GPU memory.</li>
+            <li data-i18n="fixes">Find missing tools and fix setup problems.</li>
+            <li data-i18n="access">Review permissions before agents run.</li>
+            <li data-i18n="models">Install and run local models.</li>
+          </ul>
+          <div class="hero-actions" data-downloads="maprisma" data-repo="https://github.com/maprisma/maprisma">
+            <a href="https://github.com/maprisma/maprisma/releases" data-i18n="allReleases">All releases ↗</a>
+          </div>
           <div class="hero-stats">
             <div class="stat-item">
               <strong>20</strong>
@@ -622,11 +613,11 @@
           id="hero-showcase"
         >
           <img
-            src="assets/screenshots/ai-monitor-history.webp"
+            src="assets/screenshots/maprisma-map.webp"
             alt=""
           />
           <span class="hero-showcase-caption">
-            <span data-i18n="heroCaptionText">AI Journal · Activity history</span>
+            <span data-i18n="heroCaptionText">Watch how to connect an agent to a model</span>
             <span aria-hidden="true">⤢</span>
           </span>
         </button>
@@ -696,8 +687,8 @@
           <!-- netcup-control:noscript-catalog:start -->
           <noscript>
             <ul class="noscript-catalog">
+              <li><a href="/apps/maprisma/">Maprisma</a> — Connect AI coding agents to local models and MCP servers on an interactive map. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
               <li><a href="/apps/ai-monitor/">Maprisma AI Journal</a> — Review what your AI assistants did, grouped by topic, and see how many tokens they used. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
-              <li><a href="/apps/maprisma/">Maprisma</a> — See which AI agents, local models and MCP servers work together on an interactive map. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
               <li><a href="/apps/playground/">Maprisma Playground</a> — Compare AI assistants on the same task, run benchmarks or watch them play chess. (COSMIC, KDE Plasma, Linux, GNOME).</li>
               <li><a href="/apps/llm-monitor/">Maprisma LLM Monitor</a> — Track memory use, remaining context and generation speed as your local model runs. (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
               <li><a href="/apps/dictation/">Maprisma Dictation</a> — Dictate text into your apps with Whisper running locally on Linux. (COSMIC, KDE Plasma, Hyprland).</li>
@@ -708,7 +699,7 @@
               <li><a href="/apps/chords/">Maprisma Chords</a> — Follow chords and tabs, practice rhythm and tune your guitar, violin or bass. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
               <li><a href="/apps/radio/">Maprisma Radio</a> — Explore stations on a globe, listen to podcasts and translate broadcasts live. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
               <li><a href="/apps/mail/">Maprisma Mail</a> — Read, search and reply to IMAP and JMAP mail using keyboard shortcuts. (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
-              <li><a href="/apps/settings/">Maprisma Settings</a> — Manage Maprisma apps on Linux and Windows, and bring Omarchy colors and wallpapers to your Windows desktop. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
+              <li><a href="/apps/settings/">Maprisma Settings</a> — Manage Maprisma apps on Linux and Windows, and bring colors and wallpapers to your Windows desktop. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
               <li><a href="/apps/presets/">Maprisma Presets</a> — Save your Windows workspace and restore it at sign-in. (Windows).</li>
               <li><a href="/apps/theme/">Maprisma Theme</a> — Build a color palette and switch your desktop theme and workspace presets together. (COSMIC, KDE Plasma, Hyprland, GNOME).</li>
               <li><a href="/apps/launcher/">Maprisma Launcher</a> — Find and launch apps, look up shortcuts and keep favorites in a dock. (COSMIC, KDE Plasma, Hyprland).</li>
@@ -900,8 +891,9 @@ cd wlan-monitor
     </div>
   </div>
 
-  <script src="js/i18n.js?v=20261226a"></script>
+  <script src="js/i18n.js?v=20261230a"></script>
   <script src="js/apps.js?v=c8df73276c38"></script>
-  <script src="js/main.js?v=20261226a"></script>
+  <script src="js/downloads.js?v=1"></script>
+  <script src="js/main.js?v=20261230a"></script>
 </body>
 </html>

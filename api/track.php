@@ -25,7 +25,7 @@ const MAIL_CAP_PER_DAY = 20;
 const KEEP_DAYS        = 400;
 const MAX_UNIQUE_PER_DAY = 20000;
 const APP_IDS = [
-    'ai-monitor', 'maprisma', 'playground', 'llm-monitor', 'dictation', 'addons', 'hue-lights',
+    'maprisma', 'ai-monitor', 'playground', 'llm-monitor', 'dictation', 'addons', 'hue-lights',
     'wlan-monitor', 'bluetooth-monitor', 'chords', 'radio', 'mail', 'settings', 'presets',
     'theme', 'launcher', 'screenshot', 'notifier', 'shell', 'icons', 'video-translator',
     'narrator', 'control', 'home', 'tiling', 'price-watch',
@@ -62,7 +62,7 @@ $event = $body['e'] ?? '';
 $app   = is_string($body['app'] ?? null) ? $body['app'] : '';
 $lang  = ($body['lang'] ?? '') === 'de' ? 'de' : 'en';
 
-if ($event === 'install') {
+if (in_array($event, ['install', 'dialog', 'product'], true)) {
     if (!in_array($app, APP_IDS, true)) {
         done(400);
     }
@@ -96,6 +96,8 @@ if ($event === 'visit') {
     if (isUniqueVisitorToday($cacheDir, $today, $ua)) {
         $day['visitors']++;
     }
+} elseif ($event === 'dialog' || $event === 'product') {
+    $day[$event][$app] = ($day[$event][$app] ?? 0) + 1;
 } else {
     $day['installs'][$app] = ($day['installs'][$app] ?? 0) + 1;
     if ($day['mails'] < MAIL_CAP_PER_DAY) {
