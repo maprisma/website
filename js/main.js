@@ -299,12 +299,26 @@
     }
   }
 
-  function getEffectiveVersion(app) {
+  function getEffectiveVersion(app, platform) {
+    if (platform && getWindowsInfo(app.id)) {
+      return pickBestAsset(app, platform)?.tag || "";
+    }
     const live = app.repoSlug && state.ghMeta[app.repoSlug];
     return (live && live.version) || "";
   }
 
-  function getEffectiveReleasesUrl(app) {
+  function getEffectiveReleasesUrl(app, asset, useWindows) {
+    // A Linux-only release may be newer than the Windows installer.
+    const win = getWindowsInfo(app.id);
+    if (win) {
+      const repository = useWindows ? win.github : app.github;
+      const tag = asset?.tag;
+      if (typeof asset?.url === "string" && typeof tag === "string" && /^v?\d+\.\d+\.\d+$/.test(tag) &&
+          asset.url.startsWith(repository + "/releases/download/" + tag + "/")) {
+        return repository + "/releases/tag/" + tag;
+      }
+      return (useWindows && win.releases) || app.releases || null;
+    }
     const live = app.repoSlug && state.ghMeta[app.repoSlug];
     return (live && live.releaseUrl) || app.releases || null;
   }
@@ -607,7 +621,7 @@
       .map((app, cardIdx) => {
         const shots = getCardShots(app);
         const shot = shots[0];
-        const ver = getEffectiveVersion(app);
+        const ver = getEffectiveVersion(app, resolvePreferredPlatform(app));
         const id = escapeHtml(app.id);
         const name = escapeHtml(app.name);
         const platforms = getWindowsInfo(app.id) ? "Linux · Windows" : "Linux";
@@ -851,7 +865,7 @@
     const shot = shots[idx];
 
     const platSuffix = dual && plat === "windows" ? " · Windows" : "";
-    lbTitle.textContent = `${app.name}${platSuffix} ${getEffectiveVersion(app)}`.trim();
+    lbTitle.textContent = `${app.name}${platSuffix} ${getEffectiveVersion(app, plat)}`.trim();
     lbImg.src = shot.src;
     lbImg.alt = shotCaption(shot, app);
     lbCaption.textContent = shotCaption(shot, app);
@@ -908,10 +922,10 @@
       });
     }
 
-    const relUrl = getEffectiveReleasesUrl(app) || (useWindows ? win.releases : null);
     const githubUrl = useWindows ? win.github : app.github;
     const directAsset = pickBestAsset(app, activePlatform);
-    const ver = directAsset?.tag || getEffectiveVersion(app);
+    const relUrl = getEffectiveReleasesUrl(app, directAsset, useWindows);
+    const ver = directAsset?.tag || (win ? "" : getEffectiveVersion(app));
     let installCmd = useWindows ? win.installCmd : app.installCmd;
     if (useWindows && directAsset && /\.zip$/i.test(directAsset.name) && win.zipCmd) {
       installCmd = win.zipCmd;

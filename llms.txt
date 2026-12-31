@@ -1,6 +1,6 @@
 # Maprisma
 
-> Tired of switching between terminals and config files? Maprisma shows Claude Code, Codex, Ollama and your MCP servers together. Draw a line to connect them.
+> See how Claude Code, Codex and Ollama connect to your tools. Draw a line to change a connection. With Maprisma 3.0 for Linux, test which local setup works best for your tasks.
 
 ## Core Links
 
@@ -11,7 +11,7 @@
 
 ## Apps
 
-- [Maprisma](https://maprisma.com/apps/maprisma/) (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME): Connect AI coding agents to local models and MCP servers on an interactive map. — [GitHub](https://github.com/maprisma/maprisma)
+- [Maprisma](https://maprisma.com/apps/maprisma/) (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME): Connect your AI tools on a map and compare local models on your PC. — [GitHub](https://github.com/maprisma/maprisma)
 - [Maprisma AI Journal](https://maprisma.com/apps/ai-monitor/) (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME): Review what your AI assistants did, grouped by topic, and see how many tokens they used. — [GitHub](https://github.com/maprisma/ai-monitor)
 - [Maprisma Playground](https://maprisma.com/apps/playground/) (COSMIC, KDE Plasma, Linux, GNOME): Compare AI assistants on the same task, run benchmarks or watch them play chess. — [GitHub](https://github.com/maprisma/playground)
 - [Maprisma LLM Monitor](https://maprisma.com/apps/llm-monitor/) (COSMIC, KDE Plasma, Hyprland, Windows, GNOME): Track memory use, remaining context and generation speed as your local model runs. — [GitHub](https://github.com/maprisma/llm-monitor)
