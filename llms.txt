@@ -1,6 +1,6 @@
 # Maprisma
 
-> Maprisma 3.0 is here for Windows and Linux. Follow a line to see which tools an agent can use. Draw a new connection, review the change and decide whether to save it.
+> Maprisma 3.1 for Windows and Linux helps you find tools and skills for your agents. Try “invoices” in Discover, then check which folders an agent could read before you connect it.
 
 ## Core Links
 

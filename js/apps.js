@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:482c42ffafa9)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:b3bdebe0dc30)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -49,12 +49,12 @@ window.MAPRISMA_APPS = [
   {
     "id": "maprisma",
     "name": "Maprisma",
-    "version": "v3.0.0",
+    "version": "v3.1.0",
     "repoSlug": "maprisma/maprisma",
     "tagline": "See which tools and models your AI agents can use.",
     "tagline_de": "Sieh, welche Werkzeuge und Modelle deine KI-Agenten nutzen können.",
-    "description": "Maprisma 3.0 for Windows and Linux maps your agents, models and tools. Review connections, ask for help choosing a model and check provider settings.",
-    "description_de": "Maprisma 3.0 für Windows und Linux zeigt deine Agenten, Modelle und Werkzeuge auf einer Karte. Prüfe Verbindungen, lass dir bei der Modellwahl helfen und sieh dir die Einstellungen deiner Anbieter an.",
+    "description": "Maprisma 3.1 maps your agents, models and tools on Windows and Linux. Discover searches locally first. You choose when to search online and which agents get access.",
+    "description_de": "Maprisma 3.1 zeigt deine Agenten, Modelle und Werkzeuge unter Windows und Linux auf einer Karte. „Entdecken“ sucht zuerst lokal. Du entscheidest, wann du online suchst und welche Agenten Zugriff erhalten.",
     "category": "ai",
     "categoryLabel": "AI & Agents",
     "categoryLabel_de": "KI & Agenten",
@@ -71,8 +71,9 @@ window.MAPRISMA_APPS = [
     "icon": "assets/icons/maprisma.svg",
     "github": "https://github.com/maprisma/maprisma",
     "releases": "https://github.com/maprisma/maprisma/releases",
-    "installCmd": "# Linux x86_64 · Download the 3.0.0 archive and its .sha256 file first\nsha256sum -c maprisma-3.0.0-x86_64.tar.gz.sha256 &&\ntar -xzf maprisma-3.0.0-x86_64.tar.gz &&\ncd maprisma-3.0.0 &&\n./install.sh",
+    "installCmd": "# Linux x86_64 · Download the 3.1.0 archive and its .sha256 file first\nsha256sum -c maprisma-3.1.0-x86_64.tar.gz.sha256 &&\ntar -xzf maprisma-3.1.0-x86_64.tar.gz &&\ncd maprisma-3.1.0 &&\n./install.sh",
     "highlights": [
+      "Search for a task in Discover. Review folder permissions for an MCP server or inspect a skill’s files and instructions before installing it.",
       "On Windows, choose the x64 installer or extract the portable ZIP. Launch an agent in a terminal tab or a separate window. Close to the tray to keep Maprisma within reach.",
       "In Ask AI, choose a question such as “Find a model that fits my PC”. Edit it before you send it to your selected helper.",
       "An MCP server lets an agent use tools. For example, give it access to a project folder so it can sort files. Check the publisher and access first.",
@@ -82,6 +83,7 @@ window.MAPRISMA_APPS = [
       "Try a local Ollama model in a compatible Codex CLI or Claude Code session on Linux while keeping your usual defaults."
     ],
     "highlights_de": [
+      "Suche unter „Entdecken“ nach einer Aufgabe. Prüfe die Ordnerrechte eines MCP-Servers oder lies vor der Installation eines Skills seine Dateien und Anweisungen.",
       "Wähle unter Windows das x64-Installationsprogramm oder entpacke die portable ZIP-Datei. Starte Agenten in einem Terminal-Tab oder einem eigenen Fenster. Über das Symbol im Infobereich öffnest du Maprisma wieder.",
       "Wähle in Ask AI eine Beispielfrage zur Modellwahl für deinen PC. Bearbeite sie, bevor du sie an den ausgewählten Assistenten sendest.",
       "Ein MCP-Server stellt einem Agenten Werkzeuge bereit. Gib ihm zum Beispiel Zugriff auf einen Projektordner, damit er Dateien sortieren kann. Prüfe vorher Anbieter und Zugriffsrechte.",
