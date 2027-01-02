@@ -1,6 +1,6 @@
 # Maprisma
 
-> Maprisma 3.1 for Windows and Linux helps you find tools and skills for your agents. Try “invoices” in Discover, then check which folders an agent could read before you connect it.
+> Maprisma 3.2 for Windows and Linux shows which tools your agents can use. Try a connection with sample data, then check access before you connect your own files.
 
 ## Core Links
 
@@ -11,7 +11,7 @@
 
 ## Apps
 
-- [Maprisma](https://maprisma.com/apps/maprisma/) (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME): See which tools and models your AI agents can use. — [GitHub](https://github.com/maprisma/maprisma)
+- [Maprisma](https://maprisma.com/apps/maprisma/) (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME): See what your agents can access before you connect them. — [GitHub](https://github.com/maprisma/maprisma)
 - [Maprisma AI Journal](https://maprisma.com/apps/ai-monitor/) (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME): Review what your AI assistants did, grouped by topic, and see how many tokens they used. — [GitHub](https://github.com/maprisma/ai-monitor)
 - [Maprisma Playground](https://maprisma.com/apps/playground/) (COSMIC, KDE Plasma, Linux, GNOME): Compare AI assistants on the same task, run benchmarks or watch them play chess. — [GitHub](https://github.com/maprisma/playground)
 - [Maprisma LLM Monitor](https://maprisma.com/apps/llm-monitor/) (COSMIC, KDE Plasma, Hyprland, Windows, GNOME): Track memory use, remaining context and generation speed as your local model runs. — [GitHub](https://github.com/maprisma/llm-monitor)

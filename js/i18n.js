@@ -19,7 +19,7 @@ window.MAPRISMA_I18N = {
     eyebrow: "Free and open source · Windows & Linux",
     heroTitleLead: "Your AI tools. ",
     heroTitleAccent: "One interactive map.",
-    heroLead: "Maprisma 3.1 for Windows and Linux helps you find tools and skills for your agents. Try “invoices” in Discover, then check which folders an agent could read before you connect it.",
+    heroLead: "Maprisma 3.2 for Windows and Linux shows which tools your agents can use. Try a connection with sample data, then check access before you connect your own files.",
     ctaBrowse: "Browse All 20 Apps",
     ctaReleases: "Download Maprisma Releases",
     ctaInstall: "How to Install",
@@ -71,6 +71,7 @@ window.MAPRISMA_I18N = {
     windowsBtn: "Windows",
 
     installHeading: "Download & Install from GitHub",
+    linuxSupport: "We develop and release our Linux apps on CachyOS. Other distributions can run them when the architecture and libraries match. Check each app’s requirements. Desktop features vary. Maprisma Icons needs KDE Plasma 6, and Maprisma Shell needs Hyprland. The AI Map works without either.",
     installSubheading:
       'Every Maprisma app lives in the <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a> organization. On Linux, download AppImages or archives, manage everything via <strong>Maprisma Settings</strong>, or run local installers — and on <strong>Windows (x64)</strong>, run self-installing <code>*-Setup-Windows-x64.exe</code> installers (plus portable <code>.zip</code> archives) for Maprisma, AI Journal, Mail, Settings, Chords, Radio, LLM Monitor, Lights, Bluetooth Monitor, and WLAN Monitor.',
     step1Title: "AppImage or Release Archive",
@@ -119,7 +120,7 @@ window.MAPRISMA_I18N = {
     eyebrow: "Kostenlos und quelloffen · Windows & Linux",
     heroTitleLead: "Deine KI-Tools. ",
     heroTitleAccent: "Eine interaktive Karte.",
-    heroLead: "Mit Maprisma 3.1 für Windows und Linux findest du Werkzeuge und Skills für deine Agenten. Suche unter „Entdecken“ nach „Rechnungen“ und prüfe vor dem Verbinden, welche Ordner ein Agent lesen könnte.",
+    heroLead: "Maprisma 3.2 für Windows und Linux zeigt dir, welche Werkzeuge deine Agenten nutzen können. Probiere eine Verbindung mit Beispieldaten aus und prüfe die Zugriffsrechte, bevor du eigene Dateien freigibst.",
     ctaBrowse: "Alle 20 Apps entdecken",
     ctaReleases: "Maprisma Releases laden",
     ctaInstall: "Installationsanleitung",
@@ -171,6 +172,7 @@ window.MAPRISMA_I18N = {
     windowsBtn: "Windows",
 
     installHeading: "Download & Installation von GitHub",
+    linuxSupport: "Wir entwickeln und veröffentlichen unsere Linux-Apps auf CachyOS. Auf anderen Distributionen müssen Architektur und Bibliotheken zur jeweiligen App passen. Manche Funktionen hängen vom Desktop ab. Maprisma Icons benötigt KDE Plasma 6, Maprisma Shell braucht Hyprland. Die KI-Karte funktioniert auch ohne beide.",
     installSubheading:
       'Alle Maprisma-Apps sind unter <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a> verfügbar. Unter Linux gibt es AppImages, Archive, <strong>Maprisma Settings</strong> und lokale Skripte — und für <strong>Windows (x64)</strong> selbstinstallierende <code>*-Setup-Windows-x64.exe</code>-Installer (sowie portable <code>.zip</code>-Archive) für Maprisma, AI Journal, Mail, Settings, Chords, Radio, LLM Monitor, Lights, Bluetooth Monitor und WLAN Monitor.',
     step1Title: "AppImage oder Release-Archiv",

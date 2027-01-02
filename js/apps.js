@@ -1,5 +1,5 @@
 /**
- * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:b3bdebe0dc30)
+ * Maprisma App Catalog & Layout Config (Managed by Netcup Control · sha256:df51c01ada5f)
  * -----------------------------------------------------------------------------------
  * Source of truth: /mnt/Data/Projects/netcup-control/state/site-control.json
  * Regenerate via: netcup-control-core apply
@@ -10,7 +10,7 @@ window.MAPRISMA_SITE = {
   "layoutStyle": "classic",
   "motion": "subtle",
   "heroAppId": "maprisma",
-  "heroScreenshot": "assets/screenshots/maprisma-300-map.webp",
+  "heroScreenshot": "assets/screenshots/maprisma-320-map.webp",
   "categories": [
     {
       "id": "all",
@@ -49,12 +49,12 @@ window.MAPRISMA_APPS = [
   {
     "id": "maprisma",
     "name": "Maprisma",
-    "version": "v3.1.0",
+    "version": "v3.2.0",
     "repoSlug": "maprisma/maprisma",
-    "tagline": "See which tools and models your AI agents can use.",
-    "tagline_de": "Sieh, welche Werkzeuge und Modelle deine KI-Agenten nutzen können.",
-    "description": "Maprisma 3.1 maps your agents, models and tools on Windows and Linux. Discover searches locally first. You choose when to search online and which agents get access.",
-    "description_de": "Maprisma 3.1 zeigt deine Agenten, Modelle und Werkzeuge unter Windows und Linux auf einer Karte. „Entdecken“ sucht zuerst lokal. Du entscheidest, wann du online suchst und welche Agenten Zugriff erhalten.",
+    "tagline": "See what your agents can access before you connect them.",
+    "tagline_de": "Prüfe vor dem Verbinden, worauf deine Agenten zugreifen können.",
+    "description": "Maprisma 3.2 maps your AI tools on Windows and Linux. Try a connection in Quick start, find running agents and see how much context their tools use.",
+    "description_de": "Maprisma 3.2 zeigt deine KI-Werkzeuge unter Windows und Linux. Teste im Schnellstart eine Verbindung, finde aktive Agenten und prüfe den Kontextverbrauch.",
     "category": "ai",
     "categoryLabel": "AI & Agents",
     "categoryLabel_de": "KI & Agenten",
@@ -71,32 +71,52 @@ window.MAPRISMA_APPS = [
     "icon": "assets/icons/maprisma.svg",
     "github": "https://github.com/maprisma/maprisma",
     "releases": "https://github.com/maprisma/maprisma/releases",
-    "installCmd": "# Linux x86_64 · Download the 3.1.0 archive and its .sha256 file first\nsha256sum -c maprisma-3.1.0-x86_64.tar.gz.sha256 &&\ntar -xzf maprisma-3.1.0-x86_64.tar.gz &&\ncd maprisma-3.1.0 &&\n./install.sh",
+    "installCmd": "# Linux x86_64 · Download the 3.2.0 archive and its .sha256 file first\nsha256sum -c maprisma-3.2.0-x86_64.tar.gz.sha256 &&\ntar -xzf maprisma-3.2.0-x86_64.tar.gz &&\ncd maprisma-3.2.0 &&\n./install.sh",
     "highlights": [
-      "Search for a task in Discover. Review folder permissions for an MCP server or inspect a skill’s files and instructions before installing it.",
-      "On Windows, choose the x64 installer or extract the portable ZIP. Launch an agent in a terminal tab or a separate window. Close to the tray to keep Maprisma within reach.",
-      "In Ask AI, choose a question such as “Find a model that fits my PC”. Edit it before you send it to your selected helper.",
-      "An MCP server lets an agent use tools. For example, give it access to a project folder so it can sort files. Check the publisher and access first.",
-      "A skill gives an agent instructions for a recurring task, such as reviewing a pull request. Read the instructions before connecting it.",
-      "Check which agents can work with an editor through the Agent Client Protocol (ACP).",
-      "Compare two to six local setups on Linux. Check file tasks, response times and GPU power when available. Review settings before applying them.",
-      "Try a local Ollama model in a compatible Codex CLI or Claude Code session on Linux while keeping your usual defaults."
+      "Choose “Organize my documents” in Discover. In Quick start, try Preview, Connect and Undo without changing your files.",
+      "Press Ctrl+Shift+L for Live agents. See who is working, check a subscription or return to an open terminal.",
+      "Open Context usage for an estimate of the space taken by tool and skill descriptions. Inspect a server or skill before changing access.",
+      "Drag to pan and use Ctrl+wheel to zoom. Ctrl+0 fits the visible cards. Choose 3D effects and hover colors in Settings.",
+      "On Linux, replay a task with two to six loaded local models. Compare answers and response times. Remove private details first because servers may log prompts.",
+      "The interface and PDF Help are available in English, German, Spanish, French, Italian, Dutch, Polish and Portuguese.",
+      "Windows x64 offers an installer and a portable ZIP. On Linux, use the AppImage for a portable copy or the archive for the background model service.",
+      "Linux 3.2.0 was tested on CachyOS x86_64 with KWin on Wayland. It requires glibc 2.34+, GLib 2.68+, GTK 3, SQLite, zstd, EGL/GLES and a font. Without FUSE 3, run the AppImage with --appimage-extract-and-run."
     ],
     "highlights_de": [
-      "Suche unter „Entdecken“ nach einer Aufgabe. Prüfe die Ordnerrechte eines MCP-Servers oder lies vor der Installation eines Skills seine Dateien und Anweisungen.",
-      "Wähle unter Windows das x64-Installationsprogramm oder entpacke die portable ZIP-Datei. Starte Agenten in einem Terminal-Tab oder einem eigenen Fenster. Über das Symbol im Infobereich öffnest du Maprisma wieder.",
-      "Wähle in Ask AI eine Beispielfrage zur Modellwahl für deinen PC. Bearbeite sie, bevor du sie an den ausgewählten Assistenten sendest.",
-      "Ein MCP-Server stellt einem Agenten Werkzeuge bereit. Gib ihm zum Beispiel Zugriff auf einen Projektordner, damit er Dateien sortieren kann. Prüfe vorher Anbieter und Zugriffsrechte.",
-      "Ein Skill gibt einem Agenten eine Anleitung für wiederkehrende Aufgaben wie die Prüfung eines Pull Requests. Lies die Anleitung, bevor du den Skill verbindest.",
-      "Prüfe, welche Agenten über das Agent Client Protocol (ACP) mit einem Editor zusammenarbeiten können.",
-      "Vergleiche unter Linux zwei bis sechs lokale Setups. Prüfe Dateiaufgaben, Antwortzeiten und, falls verfügbar, die Leistungsaufnahme der GPU. Prüfe die Einstellungen vor dem Übernehmen.",
-      "Teste unter Linux ein lokales Ollama-Modell in einer kompatiblen Sitzung mit Codex CLI oder Claude Code. Deine Standardeinstellungen bleiben erhalten."
+      "Wähle unter „Entdecken“ die Aufgabe „Meine Dokumente sortieren“. Im Schnellstart kannst du Vorschau, Verbinden und Rückgängig ausprobieren, ohne deine Dateien zu ändern.",
+      "Öffne „Aktive Agenten“ mit Strg+Umschalt+L. Sieh nach, wer gerade arbeitet, prüfe dein Abo oder kehre zu einem offenen Terminal zurück.",
+      "Der Kontextverbrauch schätzt, wie viel Platz Werkzeug- und Skill-Beschreibungen beanspruchen. Prüfe einen Server oder Skill, bevor du den Zugriff änderst.",
+      "Ziehe die Karte zum Verschieben und zoome mit Strg+Mausrad. Strg+0 passt alle sichtbaren Karten ins Fenster ein. In den Einstellungen wählst du 3D-Effekte und die Farbe beim Überfahren von Symbolen.",
+      "Führe unter Linux dieselbe Aufgabe mit zwei bis sechs geladenen lokalen Modellen aus. Vergleiche Antworten und Laufzeiten. Entferne vorher private Angaben, da Server Eingaben protokollieren können.",
+      "Oberfläche und PDF-Hilfe gibt es auf Englisch, Deutsch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch und Portugiesisch.",
+      "Für Windows x64 gibt es ein Installationsprogramm und ein portables ZIP-Archiv. Unter Linux eignet sich das AppImage für den portablen Einsatz und das Archiv für den Hintergrunddienst für lokale Modelle.",
+      "Linux 3.2.0 wurde auf CachyOS x86_64 mit KWin unter Wayland getestet. Erforderlich sind glibc ab 2.34, GLib ab 2.68, GTK 3, SQLite, zstd, EGL/GLES und eine Schriftart. Ohne FUSE 3 starte das AppImage mit --appimage-extract-and-run."
     ],
     "screenshots": [
       {
-        "src": "assets/screenshots/maprisma-300-map.webp",
-        "caption": "Follow the lines from an agent to its tools and models.",
-        "caption_de": "Folge den Linien vom Agenten zu seinen Werkzeugen und Modellen."
+        "src": "assets/screenshots/maprisma-320-map.webp",
+        "caption": "Follow the lines from four sample agents to their tools, providers and local models.",
+        "caption_de": "Folge den Linien von vier Beispielagenten zu ihren Werkzeugen, Anbietern und lokalen Modellen."
+      },
+      {
+        "src": "assets/screenshots/maprisma-320-guide.webp",
+        "caption": "Quick start shows what a connection to Filesystem would allow. The example uses sample data.",
+        "caption_de": "Der Schnellstart zeigt mit Beispieldaten, was eine Verbindung zu Filesystem erlauben würde."
+      },
+      {
+        "src": "assets/screenshots/maprisma-320-live.webp",
+        "caption": "Live agents shows who is working and who is idle. Expand an agent to see its plan.",
+        "caption_de": "Unter „Aktive Agenten“ siehst du, wer gerade arbeitet. Klappe einen Agenten auf, um sein Abo zu sehen."
+      },
+      {
+        "src": "assets/screenshots/maprisma-320-context.webp",
+        "caption": "Context usage estimates the space that tool and skill descriptions take. This sample has partial data.",
+        "caption_de": "Der Kontextverbrauch schätzt den Platzbedarf von Werkzeug- und Skill-Beschreibungen. Hier liegen nur Teildaten vor."
+      },
+      {
+        "src": "assets/screenshots/maprisma-demo.gif",
+        "caption": "Animated demo: wire an agent to a local LLM, model, MCP server, and skill folder",
+        "caption_de": "Animierte Demo: Agent per Linie mit lokalem LLM, Modell, MCP-Server und Skills verbinden"
       },
       {
         "src": "assets/screenshots/maprisma-300-win-ollama.png",
@@ -124,11 +144,6 @@ window.MAPRISMA_APPS = [
         "caption_de": "Prüfe Anbieter, Ordner und ausgewählte Agenten, bevor du den Dateiserver verbindest."
       },
       {
-        "src": "assets/screenshots/maprisma-demo.gif",
-        "caption": "Animated demo: wire an agent to a local LLM, model, MCP server, and skill folder",
-        "caption_de": "Animierte Demo: Agent per Linie mit lokalem LLM, Modell, MCP-Server und Skills verbinden"
-      },
-      {
         "src": "assets/screenshots/maprisma-project-center-v3.webp",
         "caption": "AI Project Center: live ACP permission brokering (Allow once, Allow for run, Deny)",
         "caption_de": "AI Project Center: Live-ACP-Berechtigungssteuerung (Einmal erlauben, Für Lauf erlauben, Ablehnen)"
@@ -141,6 +156,16 @@ window.MAPRISMA_APPS = [
     ],
     "windowsScreenshots": [
       {
+        "src": "assets/screenshots/maprisma-320-guide.webp",
+        "caption": "Quick start shows what a connection to Filesystem would allow. The example uses sample data.",
+        "caption_de": "Der Schnellstart zeigt mit Beispieldaten, was eine Verbindung zu Filesystem erlauben würde."
+      },
+      {
+        "src": "assets/screenshots/maprisma-320-map.webp",
+        "caption": "Follow the lines from four sample agents to their tools, providers and local models.",
+        "caption_de": "Folge den Linien von vier Beispielagenten zu ihren Werkzeugen, Anbietern und lokalen Modellen."
+      },
+      {
         "src": "assets/screenshots/maprisma-300-win-ollama.png",
         "caption": "Ollama on Windows. Compare current and recommended settings for the example PC.",
         "caption_de": "Ollama unter Windows. Vergleiche die aktuellen und empfohlenen Einstellungen für den Beispiel-PC."
@@ -149,11 +174,6 @@ window.MAPRISMA_APPS = [
         "src": "assets/screenshots/maprisma-300-win-ask.png",
         "caption": "Ask AI on Windows. Edit a sample question before sending it to the selected helper.",
         "caption_de": "Ask AI unter Windows. Bearbeite die Beispielfrage, bevor du sie an den ausgewählten Assistenten sendest."
-      },
-      {
-        "src": "assets/screenshots/maprisma-win-map.webp",
-        "caption": "Windows x64 AI Map — visual workspace for connecting coding agents, local LLM providers, MCP servers, and models",
-        "caption_de": "Windows-x64-KI-Karte — visueller Arbeitsbereich für Coding-Agenten, lokale LLM-Anbieter, MCP-Server und Modelle"
       },
       {
         "src": "assets/screenshots/maprisma-win-projects.webp",

@@ -18,7 +18,7 @@
     property="og:description"
     content="Maprisma is an open-source suite of local-first AI agent tools, MCP server workflows, and native desktop utilities for Linux (Hyprland, COSMIC, KDE Plasma, GNOME) and Windows (x64)."
   />
-  <meta property="og:image" content="https://maprisma.com/assets/screenshots/maprisma-300-map.webp" />
+  <meta property="og:image" content="https://maprisma.com/assets/screenshots/maprisma-320-map.webp" />
   <meta property="og:image:type" content="image/webp" />
   <meta property="og:image:width" content="1720" />
   <meta property="og:image:height" content="1180" />
@@ -31,7 +31,7 @@
     name="twitter:description"
     content="Maprisma is an open-source suite of local-first AI agent tools, MCP server workflows, and native desktop utilities for Linux (Hyprland, COSMIC, KDE Plasma, GNOME) and Windows (x64)."
   />
-  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/maprisma-300-map.webp" />
+  <meta name="twitter:image" content="https://maprisma.com/assets/screenshots/maprisma-320-map.webp" />
   <meta name="twitter:image:alt" content="Maprisma visual map connecting coding agents, local LLMs, MCP servers, and models" />
   <!-- netcup-control:seo-jsonld:start -->
   <script type="application/ld+json">
@@ -88,8 +88,8 @@
           "url": "https://maprisma.com/",
           "downloadUrl": "https://github.com/maprisma/maprisma/releases",
           "codeRepository": "https://github.com/maprisma/maprisma",
-          "screenshot": "https://maprisma.com/assets/screenshots/maprisma-300-map.webp",
-          "description": "Maprisma 3.1 maps your agents, models and tools on Windows and Linux. Discover searches locally first. You choose when to search online and which agents get access.",
+          "screenshot": "https://maprisma.com/assets/screenshots/maprisma-320-map.webp",
+          "description": "Maprisma 3.2 maps your AI tools on Windows and Linux. Try a connection in Quick start, find running agents and see how much context their tools use.",
           "author": {
             "@id": "https://maprisma.com/#organization"
           },
@@ -103,14 +103,14 @@
             "priceCurrency": "EUR"
           },
           "featureList": [
-            "Search for a task in Discover. Review folder permissions for an MCP server or inspect a skill’s files and instructions before installing it.",
-            "On Windows, choose the x64 installer or extract the portable ZIP. Launch an agent in a terminal tab or a separate window. Close to the tray to keep Maprisma within reach.",
-            "In Ask AI, choose a question such as “Find a model that fits my PC”. Edit it before you send it to your selected helper.",
-            "An MCP server lets an agent use tools. For example, give it access to a project folder so it can sort files. Check the publisher and access first.",
-            "A skill gives an agent instructions for a recurring task, such as reviewing a pull request. Read the instructions before connecting it.",
-            "Check which agents can work with an editor through the Agent Client Protocol (ACP).",
-            "Compare two to six local setups on Linux. Check file tasks, response times and GPU power when available. Review settings before applying them.",
-            "Try a local Ollama model in a compatible Codex CLI or Claude Code session on Linux while keeping your usual defaults."
+            "Choose “Organize my documents” in Discover. In Quick start, try Preview, Connect and Undo without changing your files.",
+            "Press Ctrl+Shift+L for Live agents. See who is working, check a subscription or return to an open terminal.",
+            "Open Context usage for an estimate of the space taken by tool and skill descriptions. Inspect a server or skill before changing access.",
+            "Drag to pan and use Ctrl+wheel to zoom. Ctrl+0 fits the visible cards. Choose 3D effects and hover colors in Settings.",
+            "On Linux, replay a task with two to six loaded local models. Compare answers and response times. Remove private details first because servers may log prompts.",
+            "The interface and PDF Help are available in English, German, Spanish, French, Italian, Dutch, Polish and Portuguese.",
+            "Windows x64 offers an installer and a portable ZIP. On Linux, use the AppImage for a portable copy or the archive for the background model service.",
+            "Linux 3.2.0 was tested on CachyOS x86_64 with KWin on Wayland. It requires glibc 2.34+, GLib 2.68+, GTK 3, SQLite, zstd, EGL/GLES and a font. Without FUSE 3, run the AppImage with --appimage-extract-and-run."
           ]
         },
         {
@@ -592,7 +592,7 @@
             <span data-i18n="heroTitleLead">Your AI tools. </span>
             <span class="gradient-text" data-i18n="heroTitleAccent">One interactive map.</span>
           </h1>
-          <p class="hero-lead" data-i18n="heroLead">Maprisma 3.1 for Windows and Linux helps you find tools and skills for your agents. Try “invoices” in Discover, then check which folders an agent could read before you connect it.</p>
+          <p class="hero-lead" data-i18n="heroLead">Maprisma 3.2 for Windows and Linux shows which tools your agents can use. Try a connection with sample data, then check access before you connect your own files.</p>
           <ul class="hero-benefits">
             <li data-i18n="limits">Check agent usage limits and free GPU memory.</li>
             <li data-i18n="fixes">Find missing tools and fix setup problems.</li>
@@ -616,7 +616,7 @@
           id="hero-showcase"
         >
           <img
-            src="assets/screenshots/maprisma-300-map.webp"
+            src="assets/screenshots/maprisma-320-map.webp"
             alt=""
           />
           <span class="hero-showcase-caption">
@@ -690,7 +690,7 @@
           <!-- netcup-control:noscript-catalog:start -->
           <noscript>
             <ul class="noscript-catalog">
-              <li><a href="/apps/maprisma/">Maprisma</a> — See which tools and models your AI agents can use. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
+              <li><a href="/apps/maprisma/">Maprisma</a> — See what your agents can access before you connect them. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
               <li><a href="/apps/ai-monitor/">Maprisma AI Journal</a> — Review what your AI assistants did, grouped by topic, and see how many tokens they used. (COSMIC, KDE Plasma, Hyprland, Linux, Windows, GNOME).</li>
               <li><a href="/apps/playground/">Maprisma Playground</a> — Compare AI assistants on the same task, run benchmarks or watch them play chess. (COSMIC, KDE Plasma, Linux, GNOME).</li>
               <li><a href="/apps/llm-monitor/">Maprisma LLM Monitor</a> — Track memory use, remaining context and generation speed as your local model runs. (COSMIC, KDE Plasma, Hyprland, Windows, GNOME).</li>
@@ -729,6 +729,7 @@
             <a href="https://github.com/maprisma" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan); text-decoration: underline;">github.com/maprisma</a>
             organization. On Linux, download AppImages or archives, manage everything via <strong>Maprisma Settings</strong>, or run local installers — and on <strong>Windows (x64)</strong>, run self-installing <code>*-Setup-Windows-x64.exe</code> installers (plus portable <code>.zip</code> archives) for Maprisma, AI Journal, Mail, Settings, Chords, Radio, LLM Monitor, Lights, Bluetooth Monitor, and WLAN Monitor.
           </p>
+          <p data-i18n="linuxSupport">We develop and release our Linux apps on CachyOS. Other distributions can run them when the architecture and libraries match. Check each app’s requirements. Desktop features vary. Maprisma Icons needs KDE Plasma 6, and Maprisma Shell needs Hyprland. The AI Map works without either.</p>
         </div>
 
         <div class="install-grid">
@@ -894,8 +895,8 @@ cd wlan-monitor
     </div>
   </div>
 
-  <script src="js/i18n.js?v=20261230a"></script>
-  <script src="js/apps.js?v=c8df73276c38"></script>
+  <script src="js/i18n.js?v=20270102a"></script>
+  <script src="js/apps.js?v=a99e0d8ca7fe"></script>
   <script src="js/downloads.js?v=1"></script>
   <script src="js/main.js?v=20261231a"></script>
 </body>
